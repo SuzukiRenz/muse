@@ -1,16 +1,21 @@
 #!/usr/bin/env python3
-"""每日安全与热榜简报。
+"""每日简报：漏洞泄露与 GitHub 热榜分开两份。
 
-抓取来源（全部免密钥、仅标准库）：
+用法：python3 scripts/daily_digest.py security|trending
+
+security（漏洞与泄露，全部免密钥、仅标准库）：
 - CISA KEV：已被在野利用的漏洞，附厂商修复期限，最高优先级升级提醒
 - GitHub Advisory Database：近 48 小时 critical / high 漏洞公告，附修复版本
 - Have I Been Pwned：新收录的数据泄露事件
 - BleepingComputer / The Hacker News RSS：安全新闻头条
-- GitHub Trending：每日热榜 Top 25
+输出 reports/security/YYYY-MM-DD.md；当天有新增 KEV 或 critical 公告时
+另开一个 GitHub Issue 做升级提醒（需要 GITHUB_TOKEN 与 GITHUB_REPOSITORY，
+Actions 里自动提供）。
 
-输出 reports/YYYY-MM-DD.md，并更新 README 里的最新简报与索引。
-若当天有新增 KEV 或 critical 公告，另开一个 GitHub Issue 做升级提醒
-（需要环境变量 GITHUB_TOKEN 与 GITHUB_REPOSITORY，Actions 里自动提供）。
+trending（GitHub 每日热榜 Top 20）：
+输出 reports/trending/YYYY-MM-DD.md。
+
+两份简报各自更新 README 里自己的区块，互不覆盖。
 单个来源抓取失败只会在简报里标注，不会让整份简报失败。
 """
 
@@ -26,7 +31,8 @@ from html import unescape
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-REPORTS = ROOT / "reports"
+SECURITY_REPORTS = ROOT / "reports" / "security"
+TRENDING_REPORTS = ROOT / "reports" / "trending"
 STATE_FILE = ROOT / "data" / "state.json"
 README = ROOT / "README.md"
 
@@ -227,10 +233,10 @@ def md_escape(text):
     return str(text or "").replace("|", "\\|").replace("\n", " ").strip()
 
 
-def render(kev, advisories, breaches, news, trending, errors):
-    lines = [f"# 每日简报 · {TODAY}", "",
+def render_security(kev, advisories, breaches, news, errors):
+    lines = [f"# 漏洞与泄露简报 · {TODAY}", "",
              f"> 生成于 {NOW.strftime('%Y-%m-%d %H:%M')}（北京时间）· "
-             "漏洞与泄露情报 + GitHub 每日热榜", ""]
+             "计算机与互联网漏洞、数据泄露情报", ""]
 
     lines += ["## 🚨 已被在野利用的漏洞（CISA KEV，优先升级）", ""]
     if kev:
@@ -281,7 +287,21 @@ def render(kev, advisories, breaches, news, trending, errors):
     else:
         lines += ["今天没有抓到相关头条。", ""]
 
-    lines += ["## ⭐ GitHub 每日热榜 Top 20", ""]
+    if errors:
+        lines += ["## ⚠️ 本次抓取失败的来源", ""]
+        lines += [f"- {e}" for e in errors]
+        lines.append("")
+
+    lines += ["---", "",
+              "来源：CISA KEV · GitHub Advisory Database · Have I Been Pwned · "
+              "BleepingComputer · The Hacker News", ""]
+    return "\n".join(lines)
+
+
+def render_trending(trending, errors):
+    lines = [f"# GitHub 每日热榜 · {TODAY}", "",
+             f"> 生成于 {NOW.strftime('%Y-%m-%d %H:%M')}（北京时间）· "
+             "GitHub Trending 每日热榜 Top 20", ""]
     if trending:
         lines += ["| # | 仓库 | 语言 | 总 Star | 今日新增 | 简介 |",
                   "|---|---|---|---|---|---|"]
@@ -291,50 +311,61 @@ def render(kev, advisories, breaches, news, trending, errors):
                          f"| {('+' + r['today']) if r['today'] else ''} "
                          f"| {md_escape(r['description'])[:90]} |")
         lines.append("")
-
+    else:
+        lines += ["今天热榜抓取失败，见下方说明。", ""]
     if errors:
         lines += ["## ⚠️ 本次抓取失败的来源", ""]
         lines += [f"- {e}" for e in errors]
         lines.append("")
-
-    lines += ["---", "",
-              "来源：CISA KEV · GitHub Advisory Database · Have I Been Pwned · "
-              "BleepingComputer · The Hacker News · GitHub Trending", ""]
+    lines += ["---", "", "来源：GitHub Trending（since=daily）", ""]
     return "\n".join(lines)
 
 
-def update_readme(report_rel, summary_lines):
-    reports = sorted(REPORTS.glob("*.md"), reverse=True)
-    index = "\n".join(f"- [{p.stem}](reports/{p.name})" for p in reports[:30])
-    content = f"""# Muse 每日简报
+README_SKELETON = """# Muse 每日简报
 
-计算机与互联网漏洞、数据泄露报告与 GitHub 每日热榜，每天北京时间 09:00 由 GitHub Actions 自动抓取并推送到本仓库。
+漏洞泄露简报与 GitHub 每日热榜分开两份，由 GitHub Actions 每天自动抓取并推送到本仓库。
 
-- 🚨 **已被在野利用的漏洞**（CISA KEV）：附厂商修复期限，优先升级
-- 🔐 **高危漏洞公告**（GitHub Advisory）：critical / high，附修复版本
-- 💧 **数据泄露事件**（Have I Been Pwned）：新收录的泄露与影响范围
-- 📰 **安全新闻头条**（BleepingComputer / The Hacker News）
-- ⭐ **GitHub 每日热榜** Top 25
+## 🚨 漏洞与泄露简报
 
-当天若有新增 KEV 或 critical 公告，会另开一个 Issue 做升级提醒。
+每天北京时间 09:00 更新：已被在野利用的漏洞（CISA KEV，附修复期限）、
+高危漏洞公告（GitHub Advisory，附修复版本）、数据泄露事件
+（Have I Been Pwned）与安全新闻头条。当天有新增在野利用漏洞或 Critical
+公告时，会另开一个 Issue 做升级提醒。
 
-## 最新简报
+<!-- SECURITY:START -->
+（等待首次生成）
+<!-- SECURITY:END -->
 
-{summary_lines}
+## ⭐ GitHub 每日热榜
 
-完整版：[{TODAY}]({report_rel})
+每天北京时间 09:10 更新：GitHub Trending 每日热榜 Top 20。
 
-## 历史简报
-
-{index}
+<!-- TRENDING:START -->
+（等待首次生成）
+<!-- TRENDING:END -->
 
 ## 说明
 
-- 抓取脚本：`scripts/daily_digest.py`（仅 Python 标准库，来源全部免密钥）
-- 工作流：`.github/workflows/daily-digest.yml`，每天 09:00（北京时间）定时，也可在 Actions 页面手动触发
+- 抓取脚本：`scripts/daily_digest.py security|trending`（仅 Python 标准库，来源全部免密钥）
+- 工作流：`.github/workflows/daily-security.yml` 与 `.github/workflows/daily-trending.yml`，也可在 Actions 页面手动触发
 - 单个来源抓取失败只会在简报里标注，不会让整份简报失败
 """
-    README.write_text(content, encoding="utf-8")
+
+
+def update_readme(section, body):
+    """只替换 README 里自己那一节的标记区块，另一节原样保留。"""
+    start, end = f"<!-- {section}:START -->", f"<!-- {section}:END -->"
+    content = README.read_text(encoding="utf-8") if README.exists() else ""
+    if start not in content or end not in content:
+        content = README_SKELETON
+    before, rest = content.split(start, 1)
+    _, after = rest.split(end, 1)
+    README.write_text(f"{before}{start}\n{body}\n{end}{after}", encoding="utf-8")
+
+
+def history_index(reports_dir, rel_prefix):
+    reports = sorted(reports_dir.glob("*.md"), reverse=True)
+    return "\n".join(f"- [{p.stem}]({rel_prefix}/{p.name})" for p in reports[:30])
 
 
 def maybe_open_issue(new_kev, new_critical):
@@ -362,8 +393,8 @@ def maybe_open_issue(new_kev, new_critical):
             body.append(f"- [ ] **{a['cve'] or a['ghsa']}** {a['summary']}"
                         + (f"（{pkgs}）" if pkgs else "") + f" {a['url']}")
         body.append("")
-    body += [f"完整简报：[reports/{TODAY}.md](../blob/main/reports/{TODAY}.md)", "",
-             "处理完可直接关闭本 Issue。"]
+    body += [f"完整简报：[reports/security/{TODAY}.md](../blob/main/reports/security/{TODAY}.md)",
+             "", "处理完可直接关闭本 Issue。"]
     payload = json.dumps({"title": title, "body": "\n".join(body)}).encode()
     req = urllib.request.Request(
         f"https://api.github.com/repos/{GITHUB_REPO}/issues",
@@ -377,7 +408,7 @@ def maybe_open_issue(new_kev, new_critical):
         print(f"[提醒] 开 Issue 失败：{exc}")
 
 
-def main():
+def main_security():
     state = {}
     if STATE_FILE.exists():
         try:
@@ -385,12 +416,8 @@ def main():
         except json.JSONDecodeError:
             state = {}
     first_run = not state
-
     errors = []
-    kev, new_kev = [], []
-    advisories, new_critical = [], []
-    breaches, news, trending = [], [], []
-
+    kev, new_kev, advisories, new_critical, breaches, news = [], [], [], [], [], []
     for name, fn in [("CISA KEV", lambda: source_kev(state)),
                      ("GitHub Advisory", lambda: source_advisories(state)),
                      ("Have I Been Pwned", lambda: source_breaches(state))]:
@@ -412,6 +439,32 @@ def main():
         print(f"[安全新闻] OK，{len(news)} 条")
     except Exception as exc:
         errors.append(f"安全新闻：{exc}")
+    if first_run:
+        new_kev, new_critical = [], []
+        print("[基线] 首次运行，不开提醒 Issue")
+
+    SECURITY_REPORTS.mkdir(parents=True, exist_ok=True)
+    report_path = SECURITY_REPORTS / f"{TODAY}.md"
+    report_path.write_text(
+        render_security(kev, advisories, breaches, news, errors), encoding="utf-8")
+    print(f"[漏洞简报] 已写入 {report_path}")
+
+    summary = (f"最新一期：[{TODAY}](reports/security/{TODAY}.md)\n\n"
+               f"- 🚨 近 7 天 KEV 在野利用漏洞：**{len(kev)}** 个\n"
+               f"- 🔐 近 48 小时 critical / high 公告：**{len(advisories)}** 条\n"
+               f"- 💧 近 30 天新收录泄露事件：**{len(breaches)}** 起\n\n"
+               f"历史简报：\n\n{history_index(SECURITY_REPORTS, 'reports/security')}")
+    update_readme("SECURITY", summary)
+
+    STATE_FILE.parent.mkdir(parents=True, exist_ok=True)
+    STATE_FILE.write_text(json.dumps(state, ensure_ascii=False, indent=2),
+                          encoding="utf-8")
+    maybe_open_issue(new_kev, new_critical)
+    return 0
+
+
+def main_trending():
+    errors, trending = [], []
     try:
         trending = source_trending()
         print(f"[GitHub 热榜] OK，{len(trending)} 个")
@@ -419,30 +472,30 @@ def main():
         errors.append(f"GitHub 热榜：{exc}")
         print(f"[GitHub 热榜] 失败：{exc}")
 
-    if first_run:
-        # 首跑只建基线，不把历史存量当成「新增」去开提醒 Issue
-        new_kev, new_critical = [], []
-        print("[基线] 首次运行，不开提醒 Issue")
+    TRENDING_REPORTS.mkdir(parents=True, exist_ok=True)
+    report_path = TRENDING_REPORTS / f"{TODAY}.md"
+    report_path.write_text(render_trending(trending, errors), encoding="utf-8")
+    print(f"[热榜] 已写入 {report_path}")
 
-    REPORTS.mkdir(parents=True, exist_ok=True)
-    report_path = REPORTS / f"{TODAY}.md"
-    report_path.write_text(
-        render(kev, advisories, breaches, news, trending, errors), encoding="utf-8")
-    print(f"[简报] 已写入 {report_path}")
-
-    summary = (f"- 🚨 近 7 天 KEV 在野利用漏洞：**{len(kev)}** 个\n"
-               f"- 🔐 近 48 小时 critical / high 公告：**{len(advisories)}** 条\n"
-               f"- 💧 近 30 天新收录泄露事件：**{len(breaches)}** 起\n"
-               f"- ⭐ GitHub 热榜第一："
-               + (f"[{trending[0]['full_name']}]({trending[0]['url']})"
-                  f"（今日 +{trending[0]['today']}）" if trending else "抓取失败"))
-    update_readme(f"reports/{TODAY}.md", summary)
-
-    STATE_FILE.parent.mkdir(parents=True, exist_ok=True)
-    STATE_FILE.write_text(json.dumps(state, ensure_ascii=False, indent=2),
-                          encoding="utf-8")
-    maybe_open_issue(new_kev, new_critical)
+    top = "\n".join(
+        f"{i}. [{r['full_name']}]({r['url']})"
+        + (f"（{r['language']}，今日 +{r['today']}）" if r["today"] else "")
+        for i, r in enumerate(trending[:5], 1)) or "抓取失败"
+    summary = (f"最新一期：[{TODAY}](reports/trending/{TODAY}.md)\n\n"
+               f"今日 Top 5：\n\n{top}\n\n"
+               f"历史热榜：\n\n{history_index(TRENDING_REPORTS, 'reports/trending')}")
+    update_readme("TRENDING", summary)
     return 0
+
+
+def main():
+    mode = sys.argv[1] if len(sys.argv) > 1 else ""
+    if mode == "security":
+        return main_security()
+    if mode == "trending":
+        return main_trending()
+    print("用法：python3 scripts/daily_digest.py security|trending", file=sys.stderr)
+    return 2
 
 
 if __name__ == "__main__":
