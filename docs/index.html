@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Muse 每日简报 · 漏洞与热榜</title>
+<title>Muse 每日简报</title>
 <meta name="description" content="计算机与互联网漏洞、数据泄露简报与 GitHub 每日热榜，每天自动更新。">
 <style>
 :root{
@@ -60,8 +60,9 @@ button{font-family:inherit;cursor:pointer;border:none;background:none;color:inhe
 .subtitle{color:var(--label2);font-size:15px;padding-bottom:18px}
 
 /* 分段控件 */
-.segmented{display:flex;background:var(--fill);border-radius:11px;padding:2px;margin-bottom:18px}
-.segmented button{flex:1;padding:7px 0;border-radius:9px;font-size:15px;font-weight:600;color:var(--label)}
+.segmented{display:flex;background:var(--fill);border-radius:11px;padding:2px;margin-bottom:18px;overflow-x:auto;scrollbar-width:none}
+.segmented::-webkit-scrollbar{display:none}
+.segmented button{flex:1 0 auto;padding:7px 14px;white-space:nowrap;border-radius:9px;font-size:15px;font-weight:600;color:var(--label)}
 .segmented button.active{background:var(--grouped);box-shadow:0 2px 8px rgba(0,0,0,.12),0 0 0 .5px rgba(0,0,0,.04)}
 
 /* 统计小组件 */
@@ -125,8 +126,11 @@ button{font-family:inherit;cursor:pointer;border:none;background:none;color:inhe
   <div class="subtitle" id="subtitle">加载中…</div>
 
   <div class="segmented" role="tablist">
-    <button id="tabSecurity" role="tab">🚨 漏洞简报</button>
-    <button id="tabTrending" role="tab">⭐ 每日热榜</button>
+    <button data-tab="security" role="tab">🚨 漏洞简报</button>
+    <button data-tab="trending" role="tab">⭐ 每日热榜</button>
+    <button data-tab="radar" role="tab">🔥 热点雷达</button>
+    <button data-tab="ai" role="tab">🤖 AI 日报</button>
+    <button data-tab="releases" role="tab">📦 星标动态</button>
   </div>
 
   <div class="stats" id="stats"></div>
@@ -140,7 +144,9 @@ button{font-family:inherit;cursor:pointer;border:none;background:none;color:inhe
 
 <script>
 "use strict";
-var APP = {tab: location.hash === "#trending" ? "trending" : "security",
+var TABS = ["security","trending","radar","ai","releases"];
+var APP = {tab: TABS.indexOf(location.hash.slice(1)) >= 0
+             ? location.hash.slice(1) : "security",
            index: null, cache: {}, date: null, data: null, q: ""};
 var LANG_COLORS = {Python:"#3572A5",JavaScript:"#f1e05a",TypeScript:"#3178c6",
   Go:"#00ADD8",Rust:"#dea584","C++":"#f34b7d",C:"#555555",Java:"#b07219",
@@ -240,7 +246,7 @@ function renderSecurity(d){
       "BleepingComputer / The Hacker News", news);
   $("content").innerHTML = html || '<div class="empty">没有匹配的内容</div>';
   $("footer").innerHTML = "来源：CISA KEV · GitHub Advisory Database · Have I Been Pwned · " +
-    "BleepingComputer · The Hacker News<br>每天北京时间 09:00 自动更新 · " +
+    "BleepingComputer · The Hacker News<br>每天北京时间 09:00 统一更新 · " +
     '<a href="https://github.com/SuzukiRenz/muse">SuzukiRenz/muse</a>';
 }
 
@@ -279,15 +285,131 @@ function renderTrending(d){
     ? '<div class="group" style="margin-top:6px">'+rows+"</div>"
     : '<div class="empty">没有匹配的仓库</div>';
   $("footer").innerHTML = "来源：GitHub Trending（since=daily）<br>" +
-    "每天北京时间 09:10 自动更新 · " +
+    "每天北京时间 09:00 统一更新 · " +
+    '<a href="https://github.com/SuzukiRenz/muse">SuzukiRenz/muse</a>';
+}
+
+
+function renderRadar(d){
+  $("largeTitle").textContent = "全网热点雷达";
+  $("subtitle").textContent = d.date + " · 生成于 " + d.generated_at +
+    "（北京时间）· 多平台热榜聚合";
+  $("search").placeholder = "搜索热点、平台";
+  var total = 0, hits = [];
+  d.platforms.forEach(function(p){ total += p.items.length;
+    p.items.forEach(function(it){ if (it.keywords.length)
+      hits.push({platform:p.name, it:it}) }) });
+  statHtml([[d.platforms.length,"聚合平台","var(--red)"],
+            [total,"热点条目","var(--orange)"],
+            [hits.length,"关键词命中","var(--purple)"],
+            [d.keywords.length,"监控关键词","var(--blue)"]]);
+  var hitRows = hits.filter(function(h){return matchQ(h.it.title+" "+h.platform)})
+    .map(function(h){
+      return '<a class="row" href="'+esc(h.it.url)+'" target="_blank" rel="noopener">'+
+        '<div class="main"><div class="t" style="font-weight:500">🎯 '+esc(h.it.title)+"</div>"+
+        '<div class="meta"><span class="badge red">'+esc(h.it.keywords.join("、"))+"</span>"+
+        "<span>"+esc(h.platform)+"</span></div></div>"+
+        '<span class="chev">›</span></a>'}).join("");
+  var html = sectionHtml("🎯","var(--red)","关键词命中",
+    "监控：" + d.keywords.join("、"), hitRows);
+  d.platforms.forEach(function(p){
+    var rows = p.items.map(function(it,i){return {it:it,i:i}})
+      .filter(function(x){return matchQ(x.it.title+" "+p.name)})
+      .map(function(x){
+        return '<a class="row" href="'+esc(x.it.url)+'" target="_blank" rel="noopener">'+
+          '<div class="rank'+(x.i<3?" top":"")+'" style="font-size:16px;padding-top:2px">'+
+          (x.i+1)+"</div>"+
+          '<div class="main"><div class="t" style="font-weight:500">'+
+          (x.it.keywords.length?"🎯 ":"")+esc(x.it.title)+"</div></div>"+
+          '<span class="chev">›</span></a>'}).join("");
+    html += sectionHtml(p.icon,"var(--orange)",p.name,"热榜 Top " + p.items.length, rows);
+  });
+  $("content").innerHTML = html || '<div class="empty">没有匹配的热点</div>';
+  $("footer").innerHTML = "来源：newsnow 热榜聚合<br>每天北京时间 09:00 统一更新 · " +
+    '<a href="https://github.com/SuzukiRenz/muse">SuzukiRenz/muse</a>';
+}
+
+function renderAI(d){
+  $("largeTitle").textContent = "AI 生态日报";
+  $("subtitle").textContent = d.date + " · 生成于 " + d.generated_at + "（北京时间）";
+  $("search").placeholder = "搜索标题、模型、论文";
+  statHtml([[d.hn.length,"HN 头版","var(--orange)"],
+            [d.models.length,"热门模型","var(--yellow)"],
+            [d.papers.length + d.arxiv.length,"论文","var(--blue)"],
+            [d.producthunt.length,"Product Hunt 新品","var(--red)"]]);
+  function simple(items, fmt){
+    return items.filter(function(it){return matchQ(fmt.text(it))}).map(function(it){
+      return '<a class="row" href="'+esc(it.url)+'" target="_blank" rel="noopener">'+
+        '<div class="main"><div class="t" style="font-weight:500">'+esc(fmt.title(it))+"</div>"+
+        (fmt.meta(it)?'<div class="meta">'+fmt.meta(it)+"</div>":"")+
+        '</div><span class="chev">›</span></a>'}).join("");
+  }
+  var html =
+    sectionHtml("🟠","var(--orange)","Hacker News 头版","科技与 AI 社区热帖",
+      simple(d.hn,{text:function(i){return i.title},title:function(i){return i.title},
+        meta:function(i){return "<span>"+i.points+" 分 · "+i.comments+" 评论</span>"}})) +
+    sectionHtml("🤗","var(--yellow)","HuggingFace 热门模型","按趋势热度排序",
+      simple(d.models,{text:function(m){return m.name+" "+m.pipeline},
+        title:function(m){return m.name},
+        meta:function(m){return (m.pipeline?'<span class="badge blue">'+esc(m.pipeline)+
+          "</span>":"")+"<span>下载 "+Number(m.downloads).toLocaleString()+
+          " · ❤️ "+Number(m.likes).toLocaleString()+"</span>"}})) +
+    sectionHtml("📄","var(--blue)","HuggingFace 每日论文","社区精选",
+      simple(d.papers,{text:function(p){return p.title},title:function(p){return p.title},
+        meta:function(p){return "<span>👍 "+p.upvotes+"</span>"}})) +
+    sectionHtml("🎓","var(--purple)","arXiv cs.AI 最新论文","按提交时间",
+      simple(d.arxiv,{text:function(p){return p.title},title:function(p){return p.title},
+        meta:function(){return ""}})) +
+    sectionHtml("🚀","var(--red)","Product Hunt 每日新品","",
+      simple(d.producthunt,{text:function(p){return p.title},
+        title:function(p){return p.title},meta:function(){return ""}}));
+  $("content").innerHTML = html || '<div class="empty">没有匹配的内容</div>';
+  $("footer").innerHTML = "来源：Hacker News · HuggingFace · arXiv · Product Hunt<br>" +
+    "每天北京时间 09:00 统一更新 · " +
+    '<a href="https://github.com/SuzukiRenz/muse">SuzukiRenz/muse</a>';
+}
+
+function renderReleases(d){
+  $("largeTitle").textContent = "星标 Release 雷达";
+  $("subtitle").textContent = d.date + " · 生成于 " + d.generated_at +
+    "（北京时间）· 近 7 天发新版的星标仓库";
+  $("search").placeholder = "搜索仓库、版本、语言";
+  var pre = d.releases.filter(function(r){return r.prerelease}).length;
+  statHtml([[d.starred_count,"星标仓库","var(--orange)"],
+            [d.releases.length,"近 7 天新版","var(--green)"],
+            [d.releases.length - pre,"正式版","var(--blue)"],
+            [pre,"预发布","var(--purple)"]]);
+  var rows = d.releases.filter(function(r){return matchQ(
+      r.repo+" "+r.tag+" "+r.language+" "+r.description+" "+r.name)})
+    .map(function(r){
+      var owner = r.repo.split("/")[0];
+      return '<a class="row" href="'+esc(r.url)+'" target="_blank" rel="noopener">'+
+        '<img class="avatar" loading="lazy" alt="" src="https://github.com/'+
+          encodeURIComponent(owner)+'.png?size=88">'+
+        '<div class="main"><div class="t">'+esc(r.repo)+"</div>"+
+        (r.description?'<div class="d">'+esc(r.description)+"</div>":"")+
+        (r.notes?'<div class="d">'+esc(r.notes)+"</div>":"")+
+        '<div class="meta"><span class="badge green">'+esc(r.tag)+"</span>"+
+        (r.prerelease?'<span class="badge gray">预发布</span>':"")+
+        "<span>"+esc(r.published)+"</span>"+
+        (r.language?'<span><span class="lang-dot" style="background:'+
+          (LANG_COLORS[r.language]||"#8e8e93")+'"></span>'+esc(r.language)+"</span>":"")+
+        "<span>⭐ "+Number(r.stars).toLocaleString()+"</span>"+
+        '</div></div><span class="chev">›</span></a>'}).join("");
+  $("content").innerHTML = rows
+    ? '<div class="group" style="margin-top:6px">'+rows+"</div>"
+    : '<div class="empty">近 7 天没有星标仓库发新版</div>';
+  $("footer").innerHTML = "来源：GitHub API（星标列表 + 最新 Release）<br>" +
+    "每天北京时间 09:00 统一更新 · " +
     '<a href="https://github.com/SuzukiRenz/muse">SuzukiRenz/muse</a>';
 }
 
 function render(){
-  $("tabSecurity").classList.toggle("active", APP.tab === "security");
-  $("tabTrending").classList.toggle("active", APP.tab === "trending");
+  document.querySelectorAll("[data-tab]").forEach(function(b){
+    b.classList.toggle("active", b.dataset.tab === APP.tab)});
   if (!APP.data) return;
-  if (APP.tab === "security") renderSecurity(APP.data); else renderTrending(APP.data);
+  ({security:renderSecurity, trending:renderTrending, radar:renderRadar,
+    ai:renderAI, releases:renderReleases})[APP.tab](APP.data);
 }
 
 function fillDates(){
@@ -322,8 +444,8 @@ function switchTab(tab){
   history.replaceState(null, "", "#" + tab);
   load();
 }
-$("tabSecurity").onclick = function(){switchTab("security")};
-$("tabTrending").onclick = function(){switchTab("trending")};
+document.querySelectorAll("[data-tab]").forEach(function(b){
+  b.onclick = function(){switchTab(b.dataset.tab)}});
 $("dateSelect").onchange = function(){APP.date = this.value; APP.data = null; load()};
 $("search").oninput = function(){APP.q = this.value.trim().toLowerCase(); render()};
 

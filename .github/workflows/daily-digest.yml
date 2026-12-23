@@ -1,8 +1,8 @@
-name: 🚨 每日漏洞与泄露简报
+name: 📰 每日简报统一更新
 
 on:
   schedule:
-    # 每天北京时间 09:00（UTC 01:00）
+    # 每天北京时间 09:00（UTC 01:00）五份简报统一更新
     - cron: "0 1 * * *"
   workflow_dispatch:
 
@@ -11,34 +11,35 @@ permissions:
   issues: write
 
 concurrency:
-  group: daily-security
+  group: daily-digest
   cancel-in-progress: false
 
 jobs:
-  security:
+  daily-digest:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 20
 
     steps:
       - name: 📥 检出仓库
         uses: actions/checkout@v4
 
-      - name: 🚨 抓取漏洞与泄露并生成简报
+      - name: 📰 统一抓取五份简报
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        # 漏洞简报 / 每日热榜 / 热点雷达 / AI 日报 / 星标 Release 雷达
         # 只用 Python 标准库，来源全部免密钥；
         # 有新增在野利用漏洞 / Critical 公告时会自动开 Issue 提醒升级
-        run: python3 scripts/daily_digest.py security
+        run: python3 scripts/daily_digest.py all
 
-      - name: 💾 推送简报
+      - name: 💾 推送简报与页面数据
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add README.md reports/security data docs/data
+          git add README.md reports data docs/data
           if git diff --staged --quiet; then
             echo "✓ 无变化，跳过提交" >> "$GITHUB_STEP_SUMMARY"
           else
-            git commit -m "🚨 漏洞与泄露简报 $(TZ=Asia/Shanghai date '+%Y-%m-%d')"
+            git commit -m "📰 每日简报 $(TZ=Asia/Shanghai date '+%Y-%m-%d')"
             git pull --rebase origin main
             git push
             echo "✓ 简报已推送" >> "$GITHUB_STEP_SUMMARY"

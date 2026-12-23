@@ -1,6 +1,6 @@
 # Muse 每日简报
 
-漏洞泄露简报与 GitHub 每日热榜分开两份，由 GitHub Actions 每天自动抓取并推送到本仓库。
+五份简报分开存放，由 GitHub Actions 每天北京时间 09:00 统一抓取更新并推送到本仓库。
 
 ## 🚨 漏洞与泄露简报
 
@@ -23,7 +23,7 @@
 
 ## ⭐ GitHub 每日热榜
 
-每天北京时间 09:10 更新：GitHub Trending 每日热榜 Top 20。
+GitHub Trending 每日热榜 Top 20。
 
 <!-- TRENDING:START -->
 最新一期：[2026-12-23](reports/trending/2026-12-23.md)
@@ -41,8 +41,58 @@
 - [2026-12-23](reports/trending/2026-12-23.md)
 <!-- TRENDING:END -->
 
+## 🔥 全网热点雷达
+
+微博 / 知乎 / B站 / 抖音 / 头条 / 百度 / 澎湃 / IT之家热榜聚合，关键词命中高亮。
+
+<!-- RADAR:START -->
+最新一期：[2026-12-23](reports/radar/2026-12-23.md)
+
+- 🔥 聚合平台：**8** 个
+- 🎯 关键词命中：**7** 条
+
+历史雷达：
+
+- [2026-12-23](reports/radar/2026-12-23.md)
+<!-- RADAR:END -->
+
+## 🤖 AI 生态日报
+
+Hacker News 头版、HuggingFace 热门模型与每日论文、arXiv cs.AI、Product Hunt 新品。
+
+<!-- AI:START -->
+最新一期：[2026-12-23](reports/ai/2026-12-23.md)
+
+- 🟠 Hacker News 头版：**15** 条
+- 🤗 热门模型：**10** 个 · 每日论文：**10** 篇
+
+历史日报：
+
+- [2026-12-23](reports/ai/2026-12-23.md)
+<!-- AI:END -->
+
+## 📦 星标 Release 雷达
+
+星标仓库近 7 天发布的新版本汇总。
+
+<!-- RELEASES:START -->
+最新一期：[2026-12-23](reports/releases/2026-12-23.md)
+
+- 📦 近 7 天发新版：**56** 个（星标共 254 个）
+
+- [Renly1994/xiaotang-daozai](https://github.com/Renly1994/xiaotang-daozai/releases/tag/v0.6.80) v0.6.80（2026-12-23）
+- [yizhixiaoheigou/10RemoteHub](https://github.com/yizhixiaoheigou/10RemoteHub/releases/tag/v1.1.4) v1.1.4（2026-12-23）
+- [Kianuni/Erosion-CN](https://github.com/Kianuni/Erosion-CN/releases/tag/v1.0.12) v1.0.12（2026-12-23）
+- [yetone/magpie](https://github.com/yetone/magpie/releases/tag/v0.1.7211) v0.1.7211（2026-12-23）
+- [czg86389-hub/muse2api](https://github.com/czg86389-hub/muse2api/releases/tag/v1.6.19) v1.6.19（2026-12-23）
+
+历史雷达：
+
+- [2026-12-23](reports/releases/2026-12-23.md)
+<!-- RELEASES:END -->
+
 ## 说明
 
-- 抓取脚本：`scripts/daily_digest.py security|trending`（仅 Python 标准库，来源全部免密钥）
-- 工作流：`.github/workflows/daily-security.yml` 与 `.github/workflows/daily-trending.yml`，也可在 Actions 页面手动触发
+- 抓取脚本：`scripts/daily_digest.py all`（仅 Python 标准库，来源全部免密钥）
+- 工作流：`.github/workflows/daily-digest.yml`，每天北京时间 09:00 统一更新五份简报，也可在 Actions 页面手动触发
 - 单个来源抓取失败只会在简报里标注，不会让整份简报失败

@@ -324,11 +324,11 @@ def render_trending(trending, errors):
 
 README_SKELETON = """# Muse 每日简报
 
-漏洞泄露简报与 GitHub 每日热榜分开两份，由 GitHub Actions 每天自动抓取并推送到本仓库。\n\n📱 静态页面：https://suzukirenz.github.io/muse/
+五份简报分开存放，由 GitHub Actions 每天北京时间 09:00 统一抓取更新并推送到本仓库。\n\n📱 静态页面：https://suzukirenz.github.io/muse/
 
 ## 🚨 漏洞与泄露简报
 
-每天北京时间 09:00 更新：已被在野利用的漏洞（CISA KEV，附修复期限）、
+每天 09:00 统一更新：已被在野利用的漏洞（CISA KEV，附修复期限）、
 高危漏洞公告（GitHub Advisory，附修复版本）、数据泄露事件
 （Have I Been Pwned）与安全新闻头条。当天有新增在野利用漏洞或 Critical
 公告时，会另开一个 Issue 做升级提醒。
@@ -339,16 +339,40 @@ README_SKELETON = """# Muse 每日简报
 
 ## ⭐ GitHub 每日热榜
 
-每天北京时间 09:10 更新：GitHub Trending 每日热榜 Top 20。
+GitHub Trending 每日热榜 Top 20。
 
 <!-- TRENDING:START -->
 （等待首次生成）
 <!-- TRENDING:END -->
 
+## 🔥 全网热点雷达
+
+微博 / 知乎 / B站 / 抖音 / 头条 / 百度 / 澎湃 / IT之家热榜聚合，关键词命中高亮。
+
+<!-- RADAR:START -->
+（等待首次生成）
+<!-- RADAR:END -->
+
+## 🤖 AI 生态日报
+
+Hacker News 头版、HuggingFace 热门模型与每日论文、arXiv cs.AI、Product Hunt 新品。
+
+<!-- AI:START -->
+（等待首次生成）
+<!-- AI:END -->
+
+## 📦 星标 Release 雷达
+
+星标仓库近 7 天发布的新版本汇总。
+
+<!-- RELEASES:START -->
+（等待首次生成）
+<!-- RELEASES:END -->
+
 ## 说明
 
-- 抓取脚本：`scripts/daily_digest.py security|trending`（仅 Python 标准库，来源全部免密钥）
-- 工作流：`.github/workflows/daily-security.yml` 与 `.github/workflows/daily-trending.yml`，也可在 Actions 页面手动触发
+- 抓取脚本：`scripts/daily_digest.py all`（仅 Python 标准库，来源全部免密钥）
+- 工作流：`.github/workflows/daily-digest.yml`，每天北京时间 09:00 统一更新五份简报，也可在 Actions 页面手动触发
 - 单个来源抓取失败只会在简报里标注，不会让整份简报失败
 """
 
@@ -358,7 +382,20 @@ def update_readme(section, body):
     start, end = f"<!-- {section}:START -->", f"<!-- {section}:END -->"
     content = README.read_text(encoding="utf-8") if README.exists() else ""
     if start not in content or end not in content:
-        content = README_SKELETON
+        if "## 说明" in content:
+            headings = {
+                "RADAR": "## 🔥 全网热点雷达\n\n微博 / 知乎 / B站 / 抖音 / "
+                         "头条 / 百度 / 澎湃 / IT之家热榜聚合，关键词命中高亮。\n",
+                "AI": "## 🤖 AI 生态日报\n\nHacker News 头版、HuggingFace "
+                      "热门模型与每日论文、arXiv cs.AI、Product Hunt 新品。\n",
+                "RELEASES": "## 📦 星标 Release 雷达\n\n星标仓库近 7 天"
+                            "发布的新版本汇总。\n"}
+            heading = headings.get(section, "")
+            content = content.replace(
+                "## 说明",
+                f"{heading}\n{start}\n（等待首次生成）\n{end}\n\n## 说明", 1)
+        else:
+            content = README_SKELETON
     before, rest = content.split(start, 1)
     _, after = rest.split(end, 1)
     README.write_text(f"{before}{start}\n{body}\n{end}{after}", encoding="utf-8")
@@ -371,7 +408,8 @@ def write_page_data(section, payload):
     (folder / f"{TODAY}.json").write_text(
         json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
     index_file = DATA_DIR / "index.json"
-    index = {"security": [], "trending": []}
+    index = {"security": [], "trending": [], "radar": [], "ai": [],
+             "releases": []}
     if index_file.exists():
         try:
             index.update(json.loads(index_file.read_text(encoding="utf-8")))
@@ -516,13 +554,366 @@ def main_trending():
     return 0
 
 
+# ── 热点雷达 ──────────────────────────────────────────────────────────────────
+RADAR_PLATFORMS = [
+    ("weibo", "微博热搜", "🔴"), ("zhihu", "知乎热榜", "🔵"),
+    ("bilibili-hot-search", "B站热搜", "🩷"), ("douyin", "抖音热点", "⚫"),
+    ("toutiao", "今日头条", "📰"), ("baidu", "百度热搜", "🔍"),
+    ("thepaper", "澎湃新闻", "🌊"), ("ithome", "IT之家", "💻"),
+]
+RADAR_KEYWORDS = ["绝区零", "原神", "米哈游", "崩坏", "GitHub", "漏洞", "Epic",
+                  "英伟达", "NVIDIA", "苹果", "iPhone", "OpenAI", "AI", "芯片",
+                  "黑客", "泄露", "Steam", "游戏"]
+
+
+def source_radar():
+    platforms, errors = [], []
+    for pid, name, icon in RADAR_PLATFORMS:
+        try:
+            data = fetch_json(f"https://newsnow.busiyi.world/api/s?id={pid}")
+            items = []
+            for it in (data.get("items") or [])[:10]:
+                title = (it.get("title") or "").strip()
+                if not title:
+                    continue
+                hits = [k for k in RADAR_KEYWORDS
+                        if k.lower() in title.lower()]
+                items.append({"title": title, "url": it.get("url") or "",
+                              "keywords": hits})
+            platforms.append({"id": pid, "name": name, "icon": icon,
+                              "items": items})
+            print(f"[热点雷达:{name}] OK，{len(items)} 条")
+        except Exception as exc:
+            errors.append(f"{name}：{exc}")
+            print(f"[热点雷达:{name}] 失败：{exc}")
+    return platforms, errors
+
+
+def render_radar(platforms, errors):
+    hits = [(p["name"], it) for p in platforms for it in p["items"]
+            if it["keywords"]]
+    lines = [f"# 全网热点雷达 · {TODAY}", "",
+             f"> 生成于 {NOW.strftime('%Y-%m-%d %H:%M')}（北京时间）· "
+             "多平台热榜聚合", ""]
+    if hits:
+        lines += ["## 🎯 关键词命中", ""]
+        for pname, it in hits:
+            lines.append(f"- [{md_escape(it['title'])}]({it['url']}) · {pname}"
+                         f"（{'、'.join(it['keywords'])}）")
+        lines.append("")
+    for p in platforms:
+        lines += [f"## {p['icon']} {p['name']}", ""]
+        for i, it in enumerate(p["items"], 1):
+            mark = " 🎯" if it["keywords"] else ""
+            lines.append(f"{i}. [{md_escape(it['title'])}]({it['url']}){mark}")
+        lines.append("")
+    if errors:
+        lines += ["## ⚠️ 本次抓取失败的平台", ""]
+        lines += [f"- {e}" for e in errors]
+        lines.append("")
+    lines += ["---", "", "来源：newsnow 热榜聚合（微博/知乎/B站/抖音/头条/"
+              "百度/澎湃/IT之家）", ""]
+    return "\n".join(lines)
+
+
+def main_radar():
+    platforms, errors = source_radar()
+    report_dir = ROOT / "reports" / "radar"
+    report_dir.mkdir(parents=True, exist_ok=True)
+    (report_dir / f"{TODAY}.md").write_text(
+        render_radar(platforms, errors), encoding="utf-8")
+    hits = sum(1 for p in platforms for it in p["items"] if it["keywords"])
+    write_page_data("radar", {
+        "date": TODAY, "generated_at": NOW.strftime("%Y-%m-%d %H:%M"),
+        "platforms": platforms, "keywords": RADAR_KEYWORDS, "errors": errors})
+    summary = (f"最新一期：[{TODAY}](reports/radar/{TODAY}.md)\n\n"
+               f"- 🔥 聚合平台：**{len(platforms)}** 个\n"
+               f"- 🎯 关键词命中：**{hits}** 条\n\n"
+               f"历史雷达：\n\n{history_index(report_dir, 'reports/radar')}")
+    update_readme("RADAR", summary)
+    return 0
+
+
+# ── AI 生态日报 ───────────────────────────────────────────────────────────────
+def source_hn():
+    data = fetch_json("https://hn.algolia.com/api/v1/search?tags=front_page"
+                      "&hitsPerPage=15")
+    items = []
+    for h in data.get("hits", []):
+        items.append({
+            "title": h.get("title") or "",
+            "url": h.get("url") or
+                   f"https://news.ycombinator.com/item?id={h.get('objectID')}",
+            "points": h.get("points") or 0,
+            "comments": h.get("num_comments") or 0})
+    return items
+
+
+def source_hf_models():
+    data = fetch_json("https://huggingface.co/api/models"
+                      "?sort=trendingScore&direction=-1&limit=10")
+    return [{"name": m.get("id", ""),
+             "url": f"https://huggingface.co/{m.get('id', '')}",
+             "downloads": m.get("downloads") or 0,
+             "likes": m.get("likes") or 0,
+             "pipeline": m.get("pipeline_tag") or ""} for m in data]
+
+
+def source_hf_papers():
+    data = fetch_json("https://huggingface.co/api/daily_papers")
+    items = []
+    for entry in data[:10]:
+        paper = entry.get("paper") or {}
+        items.append({
+            "title": paper.get("title") or entry.get("title") or "",
+            "url": f"https://huggingface.co/papers/{paper.get('id', '')}",
+            "upvotes": paper.get("upvotes") or 0})
+    return items
+
+
+def source_arxiv():
+    raw = fetch("https://export.arxiv.org/api/query?search_query=cat:cs.AI"
+                "&start=0&max_results=10&sortBy=submittedDate"
+                "&sortOrder=descending").decode("utf-8", "replace")
+    ns = {"a": "http://www.w3.org/2005/Atom"}
+    root = ET.fromstring(raw)
+    items = []
+    for entry in root.findall("a:entry", ns):
+        title = " ".join((entry.findtext("a:title", "", ns) or "").split())
+        items.append({"title": title,
+                      "url": entry.findtext("a:id", "", ns) or ""})
+    return items
+
+
+def source_producthunt():
+    root = ET.fromstring(fetch("https://www.producthunt.com/feed"))
+    ns = {"a": "http://www.w3.org/2005/Atom"}
+    items = []
+    for entry in root.findall("a:entry", ns)[:10]:
+        link = entry.find("a:link", ns)
+        items.append({
+            "title": (entry.findtext("a:title", "", ns) or "").strip(),
+            "url": link.get("href") if link is not None else ""})
+    if not items:  # 兜底 RSS 结构
+        for item in root.iter("item"):
+            items.append({"title": (item.findtext("title") or "").strip(),
+                          "url": (item.findtext("link") or "").strip()})
+            if len(items) >= 10:
+                break
+    return items
+
+
+def render_ai(hn, models, papers, arxiv, ph, errors):
+    lines = [f"# AI 生态日报 · {TODAY}", "",
+             f"> 生成于 {NOW.strftime('%Y-%m-%d %H:%M')}（北京时间）", ""]
+    if hn:
+        lines += ["## 🟠 Hacker News 头版", ""]
+        for it in hn:
+            lines.append(f"- [{md_escape(it['title'])}]({it['url']})"
+                         f"（{it['points']} 分 · {it['comments']} 评论）")
+        lines.append("")
+    if models:
+        lines += ["## 🤗 HuggingFace 热门模型", ""]
+        for m in models:
+            lines.append(f"- [{m['name']}]({m['url']})"
+                         + (f" · {m['pipeline']}" if m["pipeline"] else "")
+                         + f"（下载 {m['downloads']:,} · ❤️ {m['likes']:,}）")
+        lines.append("")
+    if papers:
+        lines += ["## 📄 HuggingFace 每日论文", ""]
+        for p in papers:
+            lines.append(f"- [{md_escape(p['title'])}]({p['url']})"
+                         f"（👍 {p['upvotes']}）")
+        lines.append("")
+    if arxiv:
+        lines += ["## 🎓 arXiv cs.AI 最新论文", ""]
+        for p in arxiv:
+            lines.append(f"- [{md_escape(p['title'])}]({p['url']})")
+        lines.append("")
+    if ph:
+        lines += ["## 🚀 Product Hunt 每日新品", ""]
+        for p in ph:
+            lines.append(f"- [{md_escape(p['title'])}]({p['url']})")
+        lines.append("")
+    if errors:
+        lines += ["## ⚠️ 本次抓取失败的来源", ""]
+        lines += [f"- {e}" for e in errors]
+        lines.append("")
+    lines += ["---", "", "来源：Hacker News · HuggingFace · arXiv · "
+              "Product Hunt", ""]
+    return "\n".join(lines)
+
+
+def main_ai():
+    errors = []
+    hn, models, papers, arxiv, ph = [], [], [], [], []
+    for name, fn in [("Hacker News", source_hn),
+                     ("HuggingFace 模型", source_hf_models),
+                     ("HuggingFace 论文", source_hf_papers),
+                     ("arXiv", source_arxiv),
+                     ("Product Hunt", source_producthunt)]:
+        try:
+            result = fn()
+            print(f"[AI 日报:{name}] OK，{len(result)} 条")
+            if name == "Hacker News":
+                hn = result
+            elif name == "HuggingFace 模型":
+                models = result
+            elif name == "HuggingFace 论文":
+                papers = result
+            elif name == "arXiv":
+                arxiv = result
+            else:
+                ph = result
+        except Exception as exc:
+            errors.append(f"{name}：{exc}")
+            print(f"[AI 日报:{name}] 失败：{exc}")
+    report_dir = ROOT / "reports" / "ai"
+    report_dir.mkdir(parents=True, exist_ok=True)
+    (report_dir / f"{TODAY}.md").write_text(
+        render_ai(hn, models, papers, arxiv, ph, errors), encoding="utf-8")
+    write_page_data("ai", {
+        "date": TODAY, "generated_at": NOW.strftime("%Y-%m-%d %H:%M"),
+        "hn": hn, "models": models, "papers": papers, "arxiv": arxiv,
+        "producthunt": ph, "errors": errors})
+    summary = (f"最新一期：[{TODAY}](reports/ai/{TODAY}.md)\n\n"
+               f"- 🟠 Hacker News 头版：**{len(hn)}** 条\n"
+               f"- 🤗 热门模型：**{len(models)}** 个 · 每日论文："
+               f"**{len(papers)}** 篇\n\n"
+               f"历史日报：\n\n{history_index(report_dir, 'reports/ai')}")
+    update_readme("AI", summary)
+    return 0
+
+
+# ── 星标 Release 雷达 ─────────────────────────────────────────────────────────
+STAR_USER = os.environ.get("STAR_USER", "SuzukiRenz")
+
+
+def source_releases():
+    starred, page = [], 1
+    while page <= 5:
+        batch = fetch_json(
+            f"https://api.github.com/users/{STAR_USER}/starred"
+            f"?per_page=100&page={page}", headers=gh_headers())
+        if not batch:
+            break
+        starred += batch
+        if len(batch) < 100:
+            break
+        page += 1
+    cutoff = NOW - timedelta(days=8)
+    candidates = []
+    for repo in starred:
+        pushed = repo.get("pushed_at") or ""
+        try:
+            when = datetime.fromisoformat(pushed.replace("Z", "+00:00"))
+        except ValueError:
+            continue
+        if when >= cutoff and not repo.get("archived"):
+            candidates.append(repo)
+    print(f"[Release 雷达] 星标 {len(starred)} 个，近 8 天有推送的 "
+          f"{len(candidates)} 个，逐个查最新 Release")
+    releases, errors = [], []
+    week_ago = NOW - timedelta(days=7)
+    for repo in candidates:
+        full = repo["full_name"]
+        try:
+            rel = fetch_json(
+                f"https://api.github.com/repos/{full}/releases/latest",
+                headers=gh_headers())
+        except Exception:
+            continue  # 没有 Release 或查不到，跳过
+        published = rel.get("published_at") or ""
+        try:
+            when = datetime.fromisoformat(published.replace("Z", "+00:00"))
+        except ValueError:
+            continue
+        if when < week_ago:
+            continue
+        body = re.sub(r"\s+", " ", rel.get("body") or "").strip()
+        releases.append({
+            "repo": full,
+            "repo_url": repo.get("html_url") or f"https://github.com/{full}",
+            "description": repo.get("description") or "",
+            "language": repo.get("language") or "",
+            "stars": repo.get("stargazers_count") or 0,
+            "tag": rel.get("tag_name") or "",
+            "name": rel.get("name") or "",
+            "url": rel.get("html_url") or "",
+            "published": published[:10],
+            "prerelease": bool(rel.get("prerelease")),
+            "notes": body[:220]})
+    releases.sort(key=lambda r: r["published"], reverse=True)
+    return starred, releases, errors
+
+
+def render_releases(starred_count, releases, errors):
+    lines = [f"# 星标 Release 雷达 · {TODAY}", "",
+             f"> 生成于 {NOW.strftime('%Y-%m-%d %H:%M')}（北京时间）· "
+             f"{STAR_USER} 的 {starred_count} 个星标中，近 7 天发新版的仓库",
+             ""]
+    if releases:
+        lines += ["| 仓库 | 版本 | 发布日期 | 说明 |", "|---|---|---|---|"]
+        for r in releases:
+            pre = "（预发布）" if r["prerelease"] else ""
+            lines.append(f"| [{r['repo']}]({r['repo_url']}) "
+                         f"| [{r['tag']}]({r['url']}){pre} "
+                         f"| {r['published']} "
+                         f"| {md_escape(r['name'] or r['description'])[:70]} |")
+        lines.append("")
+    else:
+        lines += ["近 7 天没有星标仓库发新版。", ""]
+    if errors:
+        lines += ["## ⚠️ 说明", ""] + [f"- {e}" for e in errors] + [""]
+    lines += ["---", "", "来源：GitHub API（星标列表 + 最新 Release）", ""]
+    return "\n".join(lines)
+
+
+def main_releases():
+    starred, releases, errors = source_releases()
+    print(f"[Release 雷达] 近 7 天新版 {len(releases)} 个")
+    report_dir = ROOT / "reports" / "releases"
+    report_dir.mkdir(parents=True, exist_ok=True)
+    (report_dir / f"{TODAY}.md").write_text(
+        render_releases(len(starred), releases, errors), encoding="utf-8")
+    write_page_data("releases", {
+        "date": TODAY, "generated_at": NOW.strftime("%Y-%m-%d %H:%M"),
+        "starred_count": len(starred), "releases": releases,
+        "errors": errors})
+    top = "\n".join(f"- [{r['repo']}]({r['url']}) {r['tag']}"
+                    f"（{r['published']}）" for r in releases[:5]) or "- 暂无"
+    summary = (f"最新一期：[{TODAY}](reports/releases/{TODAY}.md)\n\n"
+               f"- 📦 近 7 天发新版：**{len(releases)}** 个"
+               f"（星标共 {len(starred)} 个）\n\n{top}\n\n"
+               f"历史雷达：\n\n{history_index(report_dir, 'reports/releases')}")
+    update_readme("RELEASES", summary)
+    return 0
+
+
 def main():
     mode = sys.argv[1] if len(sys.argv) > 1 else ""
     if mode == "security":
         return main_security()
     if mode == "trending":
         return main_trending()
-    print("用法：python3 scripts/daily_digest.py security|trending", file=sys.stderr)
+    if mode == "radar":
+        return main_radar()
+    if mode == "ai":
+        return main_ai()
+    if mode == "releases":
+        return main_releases()
+    if mode == "all":
+        rc = 0
+        for fn in (main_security, main_trending, main_radar, main_ai,
+                   main_releases):
+            try:
+                rc = fn() or rc
+            except Exception as exc:
+                print(f"[统一更新] {fn.__name__} 失败：{exc}")
+                rc = 1
+        return rc
+    print("用法：python3 scripts/daily_digest.py "
+          "security|trending|radar|ai|releases|all", file=sys.stderr)
     return 2
 
 
