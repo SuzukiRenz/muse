@@ -31,7 +31,7 @@
       "url": "https://github.com/google/skills",
       "description": "Agent Skills for Google products and technologies",
       "language": "Python",
-      "stars": "26,944",
+      "stars": "26,945",
       "today": "117"
     },
     {
@@ -71,7 +71,7 @@
       "url": "https://github.com/alibaba/open-code-review",
       "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
       "language": "Go",
-      "stars": "60,194",
+      "stars": "60,195",
       "today": "63"
     },
     {
@@ -79,7 +79,7 @@
       "url": "https://github.com/openhackai/OpenHack",
       "description": "The #1 Open Source Pentest Harness",
       "language": "TypeScript",
-      "stars": "5,370",
+      "stars": "5,371",
       "today": "1,089"
     },
     {
@@ -95,7 +95,7 @@
       "url": "https://github.com/1jehuang/jcode",
       "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
       "language": "Rust",
-      "stars": "23,852",
+      "stars": "23,853",
       "today": "338"
     },
     {
@@ -103,7 +103,7 @@
       "url": "https://github.com/twbs/bootstrap",
       "description": "The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.",
       "language": "JavaScript",
-      "stars": "175,526",
+      "stars": "175,527",
       "today": "22"
     },
     {
@@ -111,7 +111,7 @@
       "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
       "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
       "language": "Python",
-      "stars": "167,886",
+      "stars": "167,887",
       "today": "432"
     },
     {
@@ -119,7 +119,7 @@
       "url": "https://github.com/fastrepl/anarlog",
       "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
       "language": "Rust",
-      "stars": "13,526",
+      "stars": "13,527",
       "today": "802"
     },
     {
@@ -151,7 +151,7 @@
       "url": "https://github.com/Leonxlnx/cinetic",
       "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "language": "TypeScript",
-      "stars": "11,034",
+      "stars": "11,035",
       "today": "1,949"
     },
     {
