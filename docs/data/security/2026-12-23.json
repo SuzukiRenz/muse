@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "generated_at": "2026-12-23 19:02",
+  "generated_at": "2026-12-23 20:43",
   "kev": [
     {
       "cve": "CVE-2026-138442",
@@ -463,6 +463,11 @@
     },
     {
       "source": "The Hacker News",
+      "title": "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets",
+      "url": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html"
+    },
+    {
+      "source": "The Hacker News",
       "title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
       "url": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html"
     },
@@ -495,11 +500,6 @@
       "source": "The Hacker News",
       "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
       "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html"
-    },
-    {
-      "source": "The Hacker News",
-      "title": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
-      "url": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html"
     }
   ],
   "errors": []

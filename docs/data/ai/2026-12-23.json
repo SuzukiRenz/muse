@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "generated_at": "2026-12-23 20:41",
+  "generated_at": "2026-12-23 20:43",
   "hn": [
     {
       "title": "Starship Caught",
@@ -261,20 +261,36 @@
   ],
   "producthunt": [
     {
-      "title": "Devin for iPhone and iPad",
-      "url": "https://www.producthunt.com/products/devin-bots"
-    },
-    {
       "title": "RunEvr Collaborative Boards",
       "url": "https://www.producthunt.com/products/runevr"
     },
     {
-      "title": "Playyy",
-      "url": "https://www.producthunt.com/products/playyy"
-    },
-    {
       "title": "Claude 3D Builds",
       "url": "https://www.producthunt.com/products/claude"
+    },
+    {
+      "title": "Browser use Permission Layer for agents",
+      "url": "https://www.producthunt.com/products/browser-use-permission-layer-for-agents"
+    },
+    {
+      "title": "Snugward",
+      "url": "https://www.producthunt.com/products/snugward"
+    },
+    {
+      "title": "Statefold",
+      "url": "https://www.producthunt.com/products/statefold-2"
+    },
+    {
+      "title": "Things MCP",
+      "url": "https://www.producthunt.com/products/things"
+    },
+    {
+      "title": "Lelu",
+      "url": "https://www.producthunt.com/products/lelu-ai"
+    },
+    {
+      "title": "Devin for iPhone and iPad",
+      "url": "https://www.producthunt.com/products/devin-bots"
     },
     {
       "title": "Bob",
@@ -283,22 +299,6 @@
     {
       "title": "Tesla Dive",
       "url": "https://www.producthunt.com/products/tesla-dive"
-    },
-    {
-      "title": "YoLearn Live Tutor",
-      "url": "https://www.producthunt.com/products/yolearn-voice-tutor"
-    },
-    {
-      "title": "Speechless",
-      "url": "https://www.producthunt.com/products/speechless-2"
-    },
-    {
-      "title": "Things MCP",
-      "url": "https://www.producthunt.com/products/things"
-    },
-    {
-      "title": "Browser use Permission Layer for agents",
-      "url": "https://www.producthunt.com/products/browser-use-permission-layer-for-agents"
     }
   ],
   "errors": []
