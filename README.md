@@ -48,7 +48,7 @@ GitHub Trending 每日热榜 Top 20。
 <!-- RADAR:START -->
 最新一期：[2026-12-23](reports/radar/2026-12-23.md)
 
-- 🔥 聚合平台：**7** 个
+- 🔥 聚合平台：**8** 个
 - 🎯 关键词命中：**7** 条
 
 历史雷达：
@@ -78,12 +78,12 @@ Hacker News 头版、HuggingFace 热门模型与每日论文、arXiv cs.AI、Pro
 <!-- RELEASES:START -->
 最新一期：[2026-12-23](reports/releases/2026-12-23.md)
 
-- 📦 近 7 天发新版：**56** 个（星标共 254 个）
+- 📦 近 7 天发新版：**55** 个（星标共 254 个）
 
 - [Renly1994/xiaotang-daozai](https://github.com/Renly1994/xiaotang-daozai/releases/tag/v0.6.80) v0.6.80（2026-12-23）
 - [yizhixiaoheigou/10RemoteHub](https://github.com/yizhixiaoheigou/10RemoteHub/releases/tag/v1.1.4) v1.1.4（2026-12-23）
 - [Kianuni/Erosion-CN](https://github.com/Kianuni/Erosion-CN/releases/tag/v1.0.12) v1.0.12（2026-12-23）
-- [yetone/magpie](https://github.com/yetone/magpie/releases/tag/v0.1.7212) v0.1.7212（2026-12-23）
+- [yetone/magpie](https://github.com/yetone/magpie/releases/tag/v0.1.7214) v0.1.7214（2026-12-23）
 - [czg86389-hub/muse2api](https://github.com/czg86389-hub/muse2api/releases/tag/v1.6.19) v1.6.19（2026-12-23）
 
 历史雷达：

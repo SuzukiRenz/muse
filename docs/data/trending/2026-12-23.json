@@ -1,13 +1,13 @@
 {
   "date": "2026-12-23",
-  "generated_at": "2026-12-23 20:43",
+  "generated_at": "2026-12-23 20:58",
   "trending": [
     {
       "full_name": "NVIDIA/NOCA",
       "url": "https://github.com/NVIDIA/NOCA",
       "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
       "language": "Python",
-      "stars": "10,154",
+      "stars": "10,185",
       "today": "2,976"
     },
     {
@@ -15,7 +15,7 @@
       "url": "https://github.com/google/GNM",
       "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
       "language": "Python",
-      "stars": "8,708",
+      "stars": "8,715",
       "today": "1,059"
     },
     {
@@ -23,7 +23,7 @@
       "url": "https://github.com/deepseek-ai/3FS",
       "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
       "language": "C++",
-      "stars": "12,397",
+      "stars": "12,399",
       "today": "494"
     },
     {
@@ -31,7 +31,7 @@
       "url": "https://github.com/google/skills",
       "description": "Agent Skills for Google products and technologies",
       "language": "Python",
-      "stars": "26,978",
+      "stars": "26,980",
       "today": "430"
     },
     {
@@ -39,7 +39,7 @@
       "url": "https://github.com/sickn33/agentic-awesome-skills",
       "description": "3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
       "language": "Python",
-      "stars": "54,527",
+      "stars": "54,537",
       "today": "539"
     },
     {
@@ -47,7 +47,7 @@
       "url": "https://github.com/HKUDS/Vibe-Trading",
       "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
       "language": "Python",
-      "stars": "42,842",
+      "stars": "42,843",
       "today": "744"
     },
     {
@@ -55,7 +55,7 @@
       "url": "https://github.com/NVIDIA/garak",
       "description": "the LLM vulnerability scanner",
       "language": "Python",
-      "stars": "12,753",
+      "stars": "12,757",
       "today": "508"
     },
     {
@@ -63,7 +63,7 @@
       "url": "https://github.com/google-research/harness2",
       "description": "",
       "language": "Python",
-      "stars": "32,799",
+      "stars": "32,802",
       "today": "839"
     },
     {
@@ -79,7 +79,7 @@
       "url": "https://github.com/openhackai/OpenHack",
       "description": "The #1 Open Source Pentest Harness",
       "language": "TypeScript",
-      "stars": "5,425",
+      "stars": "5,434",
       "today": "821"
     },
     {
@@ -87,7 +87,7 @@
       "url": "https://github.com/MengTo/Skills",
       "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
       "language": "HTML",
-      "stars": "13,430",
+      "stars": "13,433",
       "today": "571"
     },
     {
@@ -95,7 +95,7 @@
       "url": "https://github.com/1jehuang/jcode",
       "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
       "language": "Rust",
-      "stars": "23,862",
+      "stars": "23,863",
       "today": "269"
     },
     {
@@ -111,7 +111,7 @@
       "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
       "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
       "language": "Python",
-      "stars": "167,969",
+      "stars": "167,984",
       "today": "1,255"
     },
     {
@@ -119,7 +119,7 @@
       "url": "https://github.com/fastrepl/anarlog",
       "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
       "language": "Rust",
-      "stars": "13,565",
+      "stars": "13,568",
       "today": "648"
     },
     {
@@ -127,7 +127,7 @@
       "url": "https://github.com/earendil-works/pi",
       "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
       "language": "TypeScript",
-      "stars": "128,799",
+      "stars": "128,804",
       "today": "534"
     },
     {
@@ -143,7 +143,7 @@
       "url": "https://github.com/vitejs/vite",
       "description": "Next generation frontend tooling. It's fast!",
       "language": "TypeScript",
-      "stars": "84,931",
+      "stars": "84,932",
       "today": "291"
     },
     {
@@ -151,7 +151,7 @@
       "url": "https://github.com/Leonxlnx/cinetic",
       "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "language": "TypeScript",
-      "stars": "11,097",
+      "stars": "11,109",
       "today": "1,287"
     },
     {
@@ -159,7 +159,7 @@
       "url": "https://github.com/hacksider/Deep-Live-Cam",
       "description": "real time face swap and one-click video deepfake with only a single image",
       "language": "Python",
-      "stars": "101,188",
+      "stars": "101,193",
       "today": "858"
     }
   ],

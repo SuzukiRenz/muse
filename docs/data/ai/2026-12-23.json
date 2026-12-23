@@ -1,96 +1,96 @@
 {
   "date": "2026-12-23",
-  "generated_at": "2026-12-23 20:43",
+  "generated_at": "2026-12-23 20:58",
   "hn": [
     {
       "title": "Starship Caught",
       "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
-      "points": 1556,
-      "comments": 822
+      "points": 1558,
+      "comments": 825
     },
     {
       "title": "Mistral Discovery: Frontier AI in the hands of scientists",
       "url": "https://mistral.ai/news/mistral-discovery/",
-      "points": 1519,
+      "points": 1523,
       "comments": 311
     },
     {
       "title": "Tell HN: Upvote interesting stories on /newest",
       "url": "https://news.ycombinator.com/item?id=51008888",
-      "points": 918,
+      "points": 924,
       "comments": 104
     },
     {
       "title": "Clint Eastwood has died",
       "url": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
-      "points": 784,
-      "comments": 174
+      "points": 789,
+      "comments": 176
     },
     {
       "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
       "url": "https://news.ycombinator.com/item?id=51016411",
-      "points": 608,
-      "comments": 64
+      "points": 617,
+      "comments": 66
     },
     {
       "title": "Tell HN: Claude Is Stopping My Everything",
       "url": "https://news.ycombinator.com/item?id=51019938",
-      "points": 539,
-      "comments": 195
+      "points": 581,
+      "comments": 208
     },
     {
       "title": "The Blood programming language",
       "url": "https://github.com/anomalyco/blood",
-      "points": 527,
-      "comments": 265
+      "points": 529,
+      "comments": 268
     },
     {
       "title": "Verified ZDR",
       "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
-      "points": 494,
-      "comments": 216
+      "points": 498,
+      "comments": 217
     },
     {
       "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
       "url": "https://mistral.ai/pricing/",
-      "points": 362,
-      "comments": 100
+      "points": 368,
+      "comments": 101
     },
     {
       "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
       "url": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
-      "points": 240,
-      "comments": 20
+      "points": 242,
+      "comments": 21
     },
     {
       "title": "Moonshot Kimi 3.2 Flash",
       "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
-      "points": 233,
-      "comments": 58
+      "points": 236,
+      "comments": 62
     },
     {
       "title": "The bitter lesson is still upon us",
       "url": "https://plicara.ai/essays/bitter-lesson-still-upon-us/",
-      "points": 225,
-      "comments": 122
+      "points": 229,
+      "comments": 125
     },
     {
       "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
       "url": "https://news.ycombinator.com/item?id=51020354",
-      "points": 165,
-      "comments": 93
+      "points": 179,
+      "comments": 103
     },
     {
       "title": "A woman who mapped the moon",
       "url": "https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/",
-      "points": 141,
+      "points": 144,
       "comments": 10
     },
     {
       "title": "Baldur's Gate II",
       "url": "https://www.filfre.net/2026/12/baldurs-gate-ii/",
-      "points": 131,
-      "comments": 57
+      "points": 140,
+      "comments": 58
     }
   ],
   "models": [
@@ -98,7 +98,7 @@
       "name": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
       "downloads": 34632,
-      "likes": 2462,
+      "likes": 2463,
       "pipeline": "image-text-to-text"
     },
     {
@@ -112,42 +112,42 @@
       "name": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
       "downloads": 175509,
-      "likes": 4791,
+      "likes": 4794,
       "pipeline": "image-text-to-text"
     },
     {
       "name": "Qwen/Qwen4-35B-A3B",
       "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
       "downloads": 496288,
-      "likes": 11382,
+      "likes": 11384,
       "pipeline": "image-text-to-text"
     },
     {
       "name": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
       "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
       "downloads": 14012,
-      "likes": 879,
+      "likes": 881,
       "pipeline": "text-generation"
     },
     {
       "name": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
       "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
       "downloads": 8832,
-      "likes": 892,
+      "likes": 893,
       "pipeline": "image-text-to-text"
     },
     {
       "name": "apple/FLiTo",
       "url": "https://huggingface.co/apple/FLiTo",
       "downloads": 75403,
-      "likes": 900,
+      "likes": 903,
       "pipeline": "image-to-3d"
     },
     {
       "name": "unsloth/Muse-Glimmer-1.5-30B-GGUF",
       "url": "https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF",
       "downloads": 2408280,
-      "likes": 773,
+      "likes": 775,
       "pipeline": "image-text-to-text"
     },
     {
@@ -161,7 +161,7 @@
       "name": "AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
       "url": "https://huggingface.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
       "downloads": 2794246,
-      "likes": 861,
+      "likes": 862,
       "pipeline": "image-text-to-text"
     }
   ],
@@ -261,44 +261,44 @@
   ],
   "producthunt": [
     {
-      "title": "RunEvr Collaborative Boards",
-      "url": "https://www.producthunt.com/products/runevr"
+      "title": "Mistral 5",
+      "url": "https://www.producthunt.com/products/mistral-7b"
     },
     {
-      "title": "Claude 3D Builds",
-      "url": "https://www.producthunt.com/products/claude"
-    },
-    {
-      "title": "Browser use Permission Layer for agents",
-      "url": "https://www.producthunt.com/products/browser-use-permission-layer-for-agents"
-    },
-    {
-      "title": "Snugward",
-      "url": "https://www.producthunt.com/products/snugward"
-    },
-    {
-      "title": "Statefold",
-      "url": "https://www.producthunt.com/products/statefold-2"
-    },
-    {
-      "title": "Things MCP",
-      "url": "https://www.producthunt.com/products/things"
+      "title": "HNPeek",
+      "url": "https://www.producthunt.com/products/hnpeek"
     },
     {
       "title": "Lelu",
       "url": "https://www.producthunt.com/products/lelu-ai"
     },
     {
-      "title": "Devin for iPhone and iPad",
-      "url": "https://www.producthunt.com/products/devin-bots"
+      "title": "Playyy",
+      "url": "https://www.producthunt.com/products/playyy"
     },
     {
-      "title": "Bob",
-      "url": "https://www.producthunt.com/products/bob-6"
+      "title": "Osaurus for iPhone and iPad",
+      "url": "https://www.producthunt.com/products/osaurus"
     },
     {
-      "title": "Tesla Dive",
-      "url": "https://www.producthunt.com/products/tesla-dive"
+      "title": "SpareScope",
+      "url": "https://www.producthunt.com/products/sparescope"
+    },
+    {
+      "title": "Browser use Permission Layer for agents",
+      "url": "https://www.producthunt.com/products/browser-use-permission-layer-for-agents"
+    },
+    {
+      "title": "MusicXML Singer",
+      "url": "https://www.producthunt.com/products/musicxml-singer"
+    },
+    {
+      "title": "Claude 3D Builds",
+      "url": "https://www.producthunt.com/products/claude"
+    },
+    {
+      "title": "Pulse Browser",
+      "url": "https://www.producthunt.com/products/rescuetime"
     }
   ],
   "errors": []
