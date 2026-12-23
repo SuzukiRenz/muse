@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Muse 每日简报 · 🔥 全网热点雷达</title>
+<link>https://suzukirenz.github.io/muse/</link>
+<description>微博/知乎/B站/抖音/头条/百度/澎湃/IT之家热榜聚合，关键词命中高亮</description>
+<language>zh-CN</language>
+<atom:link href="https://suzukirenz.github.io/muse/feeds/radar.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>🔥 全网热点雷达 · 2026-12-23</title>
+<link>https://suzukirenz.github.io/muse/#radar</link>
+<guid isPermaLink="false">muse-radar-2026-12-23</guid>
+<pubDate>Wed, 23 Dec 2026 09:00:00 +0800</pubDate>
+<description>7 个平台热榜，关键词命中 7 条：如何看待耿同学最新视频说：生物学这门学科，AI 来了也得造假，且具备博士「造假」水平？；英特尔获字节、阿里、腾讯超 200 万颗 AI 芯片采购承诺，能填补英伟达留下的空缺吗？；明年或有超 5000 万部全新手机用上二手存储芯片，如何看待新机未拆封，内存芯片却可能已在旧手机上使用过？；美对华芯片管制走向立法固化；英伟达今年投资至少 700 亿美元：被称“AI 央行”，参与 148 轮融资</description>
+</item>
+</channel>
+</rss>

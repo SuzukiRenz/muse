@@ -562,8 +562,21 @@ RADAR_PLATFORMS = [
     ("thepaper", "澎湃新闻", "🌊"), ("ithome", "IT之家", "💻"),
 ]
 RADAR_KEYWORDS = ["绝区零", "原神", "米哈游", "崩坏", "GitHub", "漏洞", "Epic",
-                  "英伟达", "NVIDIA", "苹果", "iPhone", "OpenAI", "AI", "芯片",
-                  "黑客", "泄露", "Steam", "游戏"]
+                  "英伟达", "NVIDIA", "苹果", "iPhone", "AI", "人工智能",
+                  "大模型", "OpenAI", "ChatGPT", "Claude", "Gemini",
+                  "DeepSeek", "芯片", "黑客", "泄露", "Steam", "游戏"]
+
+
+def keyword_hits(title):
+    hits = []
+    for k in RADAR_KEYWORDS:
+        if k.isascii():
+            if re.search(rf"(?<![A-Za-z]){re.escape(k)}(?![A-Za-z])",
+                         title, re.I):
+                hits.append(k)
+        elif k in title:
+            hits.append(k)
+    return hits
 
 
 def source_radar():
@@ -576,8 +589,7 @@ def source_radar():
                 title = (it.get("title") or "").strip()
                 if not title:
                     continue
-                hits = [k for k in RADAR_KEYWORDS
-                        if k.lower() in title.lower()]
+                hits = keyword_hits(title)
                 items.append({"title": title, "url": it.get("url") or "",
                               "keywords": hits})
             platforms.append({"id": pid, "name": name, "icon": icon,
@@ -890,27 +902,139 @@ def main_releases():
     return 0
 
 
+# ── RSS 订阅 ──────────────────────────────────────────────────────────────────
+SITE = "https://suzukirenz.github.io/muse/"
+FEED_SECTIONS = {
+    "security": ("🚨 漏洞与泄露简报", "已被在野利用的漏洞、高危漏洞公告、"
+                 "数据泄露事件与安全新闻"),
+    "trending": ("⭐ GitHub 每日热榜", "GitHub Trending 每日热榜 Top 20"),
+    "radar": ("🔥 全网热点雷达", "微博/知乎/B站/抖音/头条/百度/澎湃/IT之家"
+              "热榜聚合，关键词命中高亮"),
+    "ai": ("🤖 AI 生态日报", "Hacker News、HuggingFace、arXiv、Product Hunt"),
+    "releases": ("📦 星标 Release 雷达", "星标仓库近 7 天发布的新版本汇总"),
+}
+
+
+def xml_escape(text):
+    return (str(text or "").replace("&", "&amp;").replace("<", "&lt;")
+            .replace(">", "&gt;").replace('"', "&quot;"))
+
+
+def feed_item_summary(section, d):
+    if section == "security":
+        parts = [f"在野利用漏洞 {len(d.get('kev', []))} 个",
+                 f"高危公告 {len(d.get('advisories', []))} 条",
+                 f"泄露事件 {len(d.get('breaches', []))} 起"]
+        top = [f"{v['vendor']} / {v['product']}（{v['cve']}，修复期限 "
+               f"{v['due']}）" for v in d.get("kev", [])[:3]]
+        return "；".join(parts) + ("。重点：" + "；".join(top) if top else "")
+    if section == "trending":
+        top = [f"{r['full_name']}（今日 +{r['today']}）"
+               for r in d.get("trending", [])[:5]]
+        return "今日 Top 5：" + "、".join(top)
+    if section == "radar":
+        hits = [it["title"] for p in d.get("platforms", [])
+                for it in p["items"] if it.get("keywords")]
+        return (f"{len(d.get('platforms', []))} 个平台热榜，关键词命中 "
+                f"{len(hits)} 条" + ("：" + "；".join(hits[:5]) if hits else ""))
+    if section == "ai":
+        hn = d.get("hn", [])
+        return (f"HN 头版 {len(hn)} 条、热门模型 {len(d.get('models', []))} 个、"
+                f"论文 {len(d.get('papers', [])) + len(d.get('arxiv', []))} 篇"
+                + (f"。HN 第一：{hn[0]['title']}" if hn else ""))
+    if section == "releases":
+        top = [f"{r['repo']} {r['tag']}" for r in d.get("releases", [])[:5]]
+        return (f"近 7 天 {len(d.get('releases', []))} 个星标仓库发新版"
+                + ("：" + "、".join(top) if top else ""))
+    return ""
+
+
+def rss_xml(title, description, self_url, items):
+    lines = ['<?xml version="1.0" encoding="UTF-8"?>',
+             '<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">',
+             "<channel>",
+             f"<title>{xml_escape(title)}</title>",
+             f"<link>{SITE}</link>",
+             f"<description>{xml_escape(description)}</description>",
+             "<language>zh-CN</language>",
+             f'<atom:link href="{xml_escape(self_url)}" rel="self" '
+             'type="application/rss+xml"/>']
+    for it in items:
+        lines += ["<item>",
+                  f"<title>{xml_escape(it['title'])}</title>",
+                  f"<link>{xml_escape(it['link'])}</link>",
+                  f'<guid isPermaLink="false">{xml_escape(it["guid"])}</guid>',
+                  f"<pubDate>{it['pub_date']}</pubDate>",
+                  f"<description>{xml_escape(it['description'])}"
+                  "</description>",
+                  "</item>"]
+    lines += ["</channel>", "</rss>", ""]
+    return "\n".join(lines)
+
+
+def write_feeds():
+    """生成 RSS：docs/feed.xml 全合订 + docs/feeds/<栏目>.xml 分栏目。"""
+    from email.utils import format_datetime
+    index_file = DATA_DIR / "index.json"
+    if not index_file.exists():
+        return
+    try:
+        index = json.loads(index_file.read_text(encoding="utf-8"))
+    except json.JSONDecodeError:
+        return
+    all_items = []
+    feeds_dir = ROOT / "docs" / "feeds"
+    feeds_dir.mkdir(parents=True, exist_ok=True)
+    for section, (name, desc) in FEED_SECTIONS.items():
+        items = []
+        for date in (index.get(section) or [])[:14]:
+            path = DATA_DIR / section / f"{date}.json"
+            if not path.exists():
+                continue
+            try:
+                d = json.loads(path.read_text(encoding="utf-8"))
+            except json.JSONDecodeError:
+                continue
+            when = datetime.strptime(date, "%Y-%m-%d").replace(
+                hour=9, tzinfo=CST)
+            items.append({
+                "title": f"{name} · {date}",
+                "link": f"{SITE}#{section}",
+                "guid": f"muse-{section}-{date}",
+                "pub_date": format_datetime(when),
+                "description": feed_item_summary(section, d),
+                "date": date})
+        (feeds_dir / f"{section}.xml").write_text(
+            rss_xml(f"Muse 每日简报 · {name}", desc,
+                    f"{SITE}feeds/{section}.xml", items), encoding="utf-8")
+        all_items += items
+    all_items.sort(key=lambda x: x["date"], reverse=True)
+    (ROOT / "docs" / "feed.xml").write_text(
+        rss_xml("Muse 每日简报",
+                "漏洞简报、GitHub 热榜、热点雷达、AI 日报、星标动态，"
+                "每天北京时间 09:00 统一更新",
+                f"{SITE}feed.xml", all_items[:50]), encoding="utf-8")
+    print(f"[RSS] feed.xml（{min(len(all_items), 50)} 条）+ "
+          f"{len(FEED_SECTIONS)} 个分栏目 feed 已生成")
+
+
 def main():
     mode = sys.argv[1] if len(sys.argv) > 1 else ""
-    if mode == "security":
-        return main_security()
-    if mode == "trending":
-        return main_trending()
-    if mode == "radar":
-        return main_radar()
-    if mode == "ai":
-        return main_ai()
-    if mode == "releases":
-        return main_releases()
+    modes = {"security": main_security, "trending": main_trending,
+             "radar": main_radar, "ai": main_ai, "releases": main_releases}
+    if mode in modes:
+        rc = modes[mode]()
+        write_feeds()
+        return rc
     if mode == "all":
         rc = 0
-        for fn in (main_security, main_trending, main_radar, main_ai,
-                   main_releases):
+        for fn in modes.values():
             try:
                 rc = fn() or rc
             except Exception as exc:
                 print(f"[统一更新] {fn.__name__} 失败：{exc}")
                 rc = 1
+        write_feeds()
         return rc
     print("用法：python3 scripts/daily_digest.py "
           "security|trending|radar|ai|releases|all", file=sys.stderr)

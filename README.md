@@ -48,7 +48,7 @@ GitHub Trending 每日热榜 Top 20。
 <!-- RADAR:START -->
 最新一期：[2026-12-23](reports/radar/2026-12-23.md)
 
-- 🔥 聚合平台：**8** 个
+- 🔥 聚合平台：**7** 个
 - 🎯 关键词命中：**7** 条
 
 历史雷达：
@@ -95,4 +95,5 @@ Hacker News 头版、HuggingFace 热门模型与每日论文、arXiv cs.AI、Pro
 
 - 抓取脚本：`scripts/daily_digest.py all`（仅 Python 标准库，来源全部免密钥）
 - 工作流：`.github/workflows/daily-digest.yml`，每天北京时间 09:00 统一更新五份简报，也可在 Actions 页面手动触发
+- 📡 RSS 订阅：[全部简报](https://suzukirenz.github.io/muse/feed.xml) · [漏洞](https://suzukirenz.github.io/muse/feeds/security.xml) · [热榜](https://suzukirenz.github.io/muse/feeds/trending.xml) · [热点雷达](https://suzukirenz.github.io/muse/feeds/radar.xml) · [AI 日报](https://suzukirenz.github.io/muse/feeds/ai.xml) · [星标动态](https://suzukirenz.github.io/muse/feeds/releases.xml)
 - 单个来源抓取失败只会在简报里标注，不会让整份简报失败

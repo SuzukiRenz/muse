@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Muse 每日简报 · 📦 星标 Release 雷达</title>
+<link>https://suzukirenz.github.io/muse/</link>
+<description>星标仓库近 7 天发布的新版本汇总</description>
+<language>zh-CN</language>
+<atom:link href="https://suzukirenz.github.io/muse/feeds/releases.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>📦 星标 Release 雷达 · 2026-12-23</title>
+<link>https://suzukirenz.github.io/muse/#releases</link>
+<guid isPermaLink="false">muse-releases-2026-12-23</guid>
+<pubDate>Wed, 23 Dec 2026 09:00:00 +0800</pubDate>
+<description>近 7 天 56 个星标仓库发新版：Renly1994/xiaotang-daozai v0.6.80、yizhixiaoheigou/10RemoteHub v1.1.4、Kianuni/Erosion-CN v1.0.12、yetone/magpie v0.1.7212、czg86389-hub/muse2api v1.6.19</description>
+</item>
+</channel>
+</rss>

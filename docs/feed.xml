@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Muse 每日简报</title>
+<link>https://suzukirenz.github.io/muse/</link>
+<description>漏洞简报、GitHub 热榜、热点雷达、AI 日报、星标动态，每天北京时间 09:00 统一更新</description>
+<language>zh-CN</language>
+<atom:link href="https://suzukirenz.github.io/muse/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>🚨 漏洞与泄露简报 · 2026-12-23</title>
+<link>https://suzukirenz.github.io/muse/#security</link>
+<guid isPermaLink="false">muse-security-2026-12-23</guid>
+<pubDate>Wed, 23 Dec 2026 09:00:00 +0800</pubDate>
+<description>在野利用漏洞 15 个；高危公告 15 条；泄露事件 9 起。重点：ServiceNow / ServiceNow AI Platform（CVE-2026-138442，修复期限 2026-12-25）；Apple / iOS and iPadOS（CVE-2026-145459，修复期限 2026-12-25）；Acronis / Acronis Backup（CVE-2026-152070，修复期限 2027-01-01）</description>
+</item>
+<item>
+<title>⭐ GitHub 每日热榜 · 2026-12-23</title>
+<link>https://suzukirenz.github.io/muse/#trending</link>
+<guid isPermaLink="false">muse-trending-2026-12-23</guid>
+<pubDate>Wed, 23 Dec 2026 09:00:00 +0800</pubDate>
+<description>今日 Top 5：NVIDIA/NOCA（今日 +2,976）、google/GNM（今日 +1,059）、deepseek-ai/3FS（今日 +494）、google/skills（今日 +430）、sickn33/agentic-awesome-skills（今日 +539）</description>
+</item>
+<item>
+<title>🔥 全网热点雷达 · 2026-12-23</title>
+<link>https://suzukirenz.github.io/muse/#radar</link>
+<guid isPermaLink="false">muse-radar-2026-12-23</guid>
+<pubDate>Wed, 23 Dec 2026 09:00:00 +0800</pubDate>
+<description>7 个平台热榜，关键词命中 7 条：如何看待耿同学最新视频说：生物学这门学科，AI 来了也得造假，且具备博士「造假」水平？；英特尔获字节、阿里、腾讯超 200 万颗 AI 芯片采购承诺，能填补英伟达留下的空缺吗？；明年或有超 5000 万部全新手机用上二手存储芯片，如何看待新机未拆封，内存芯片却可能已在旧手机上使用过？；美对华芯片管制走向立法固化；英伟达今年投资至少 700 亿美元：被称“AI 央行”，参与 148 轮融资</description>
+</item>
+<item>
+<title>🤖 AI 生态日报 · 2026-12-23</title>
+<link>https://suzukirenz.github.io/muse/#ai</link>
+<guid isPermaLink="false">muse-ai-2026-12-23</guid>
+<pubDate>Wed, 23 Dec 2026 09:00:00 +0800</pubDate>
+<description>HN 头版 15 条、热门模型 10 个、论文 20 篇。HN 第一：Starship Caught</description>
+</item>
+<item>
+<title>📦 星标 Release 雷达 · 2026-12-23</title>
+<link>https://suzukirenz.github.io/muse/#releases</link>
+<guid isPermaLink="false">muse-releases-2026-12-23</guid>
+<pubDate>Wed, 23 Dec 2026 09:00:00 +0800</pubDate>
+<description>近 7 天 56 个星标仓库发新版：Renly1994/xiaotang-daozai v0.6.80、yizhixiaoheigou/10RemoteHub v1.1.4、Kianuni/Erosion-CN v1.0.12、yetone/magpie v0.1.7212、czg86389-hub/muse2api v1.6.19</description>
+</item>
+</channel>
+</rss>

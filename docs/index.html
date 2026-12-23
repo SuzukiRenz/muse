@@ -4,6 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Muse 每日简报</title>
+<link rel="alternate" type="application/rss+xml" title="Muse 每日简报" href="feed.xml">
 <meta name="description" content="计算机与互联网漏洞、数据泄露简报与 GitHub 每日热榜，每天自动更新。">
 <style>
 :root{
@@ -52,7 +53,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none;color:inhe
   border:none;border-radius:9px;padding:6px 26px 6px 10px;font-size:14px;font-family:inherit;
   background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6'%3E%3Cpath d='M1 1l4 4 4-4' stroke='%23888' stroke-width='1.6' fill='none' stroke-linecap='round'/%3E%3C/svg%3E");
   background-repeat:no-repeat;background-position:right 9px center}
-.icon-btn{width:34px;height:34px;border-radius:50%;background:var(--fill);
+.icon-btn{min-width:34px;height:34px;padding:0 8px;font-size:13px;border-radius:50%;background:var(--fill);
   display:flex;align-items:center;justify-content:center;font-size:16px;flex:none}
 
 .wrap{max-width:980px;margin:0 auto;padding:0 20px 60px}
@@ -118,6 +119,7 @@ button{font-family:inherit;cursor:pointer;border:none;background:none;color:inhe
 <header class="nav"><div class="nav-inner">
   <div class="nav-title">📰 Muse 每日简报</div>
   <select id="dateSelect" aria-label="选择日期"></select>
+  <a class="icon-btn" href="feed.xml" aria-label="RSS 订阅" title="RSS 订阅" style="color:var(--orange);font-weight:700">RSS</a>
   <button class="icon-btn" id="themeBtn" aria-label="切换外观">◐</button>
 </div></header>
 

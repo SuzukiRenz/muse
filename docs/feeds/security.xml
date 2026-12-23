@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Muse 每日简报 · 🚨 漏洞与泄露简报</title>
+<link>https://suzukirenz.github.io/muse/</link>
+<description>已被在野利用的漏洞、高危漏洞公告、数据泄露事件与安全新闻</description>
+<language>zh-CN</language>
+<atom:link href="https://suzukirenz.github.io/muse/feeds/security.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>🚨 漏洞与泄露简报 · 2026-12-23</title>
+<link>https://suzukirenz.github.io/muse/#security</link>
+<guid isPermaLink="false">muse-security-2026-12-23</guid>
+<pubDate>Wed, 23 Dec 2026 09:00:00 +0800</pubDate>
+<description>在野利用漏洞 15 个；高危公告 15 条；泄露事件 9 起。重点：ServiceNow / ServiceNow AI Platform（CVE-2026-138442，修复期限 2026-12-25）；Apple / iOS and iPadOS（CVE-2026-145459，修复期限 2026-12-25）；Acronis / Acronis Backup（CVE-2026-152070，修复期限 2027-01-01）</description>
+</item>
+</channel>
+</rss>
