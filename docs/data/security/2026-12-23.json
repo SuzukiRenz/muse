@@ -1,0 +1,506 @@
+{
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23 19:01",
+  "kev": [
+    {
+      "cve": "CVE-2026-138442",
+      "vendor": "ServiceNow",
+      "product": "ServiceNow AI Platform",
+      "name": "ServiceNow AI Platform Unsafe Reflection Vulnerability",
+      "added": "2026-12-22",
+      "due": "2026-12-25",
+      "ransomware": "Unknown",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "is_new": false
+    },
+    {
+      "cve": "CVE-2026-145459",
+      "vendor": "Apple",
+      "product": "iOS and iPadOS",
+      "name": "Apple iOS and iPadOS SQL Injection Vulnerability",
+      "added": "2026-12-22",
+      "due": "2026-12-25",
+      "ransomware": "Unknown",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "is_new": false
+    },
+    {
+      "cve": "CVE-2026-152070",
+      "vendor": "Acronis",
+      "product": "Acronis Backup",
+      "name": "Acronis Backup Improper Authorization Vulnerability",
+      "added": "2026-12-18",
+      "due": "2027-01-01",
+      "ransomware": "Unknown",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "is_new": false
+    },
+    {
+      "cve": "CVE-2026-152079",
+      "vendor": "Acronis",
+      "product": "Acronis Backup",
+      "name": "Acronis Backup OS Command Injection Vulnerability",
+      "added": "2026-12-18",
+      "due": "2027-01-01",
+      "ransomware": "Unknown",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "is_new": false
+    },
+    {
+      "cve": "CVE-2026-146888",
+      "vendor": "Mitel",
+      "product": "MiCollab",
+      "name": "Mitel MiCollab OS Command Injection Vulnerability",
+      "added": "2026-12-18",
+      "due": "2026-12-21",
+      "ransomware": "Unknown",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "is_new": false
+    },
+    {
+      "cve": "CVE-2026-146879",
+      "vendor": "Mitel",
+      "product": "MiCollab",
+      "name": "Mitel MiCollab Use of Hard-coded Credentials Vulnerability",
+      "added": "2026-12-18",
+      "due": "2026-12-21",
+      "ransomware": "Unknown",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "is_new": false
+    },
+    {
+      "cve": "CVE-2026-146868",
+      "vendor": "Mitel",
+      "product": "MiCollab and MiVoice",
+      "name": "Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability",
+      "added": "2026-12-18",
+      "due": "2026-12-21",
+      "ransomware": "Unknown",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "is_new": false
+    },
+    {
+      "cve": "CVE-2026-146859",
+      "vendor": "Mitel",
+      "product": "MiCollab",
+      "name": "Mitel MiCollab OS Command Injection Vulnerability",
+      "added": "2026-12-18",
+      "due": "2026-12-21",
+      "ransomware": "Unknown",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "is_new": false
+    },
+    {
+      "cve": "CVE-2026-146857",
+      "vendor": "Mitel",
+      "product": "MiCollab",
+      "name": "Mitel MiCollab SQL Injection Vulnerability",
+      "added": "2026-12-18",
+      "due": "2026-12-21",
+      "ransomware": "Unknown",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "is_new": false
+    },
+    {
+      "cve": "CVE-2026-155117",
+      "vendor": "Mitel",
+      "product": "MiCollab",
+      "name": "Mitel MiCollab Untrusted Search Path Vulnerability",
+      "added": "2026-12-18",
+      "due": "2026-12-21",
+      "ransomware": "Unknown",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "is_new": false
+    },
+    {
+      "cve": "CVE-2026-155111",
+      "vendor": "Mitel",
+      "product": "MiCollab",
+      "name": "Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability",
+      "added": "2026-12-18",
+      "due": "2026-12-21",
+      "ransomware": "Unknown",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "is_new": false
+    },
+    {
+      "cve": "CVE-2026-155112",
+      "vendor": "Mitel",
+      "product": "MiCollab",
+      "name": "Mitel MiCollab OS Command Injection Vulnerability",
+      "added": "2026-12-18",
+      "due": "2026-12-21",
+      "ransomware": "Unknown",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "is_new": false
+    },
+    {
+      "cve": "CVE-2026-151754",
+      "vendor": "Barracuda Networks",
+      "product": "Email Security Gateway (ESG)",
+      "name": "Barracuda Email Security Gateway OS Command Injection Vulnerability",
+      "added": "2026-12-17",
+      "due": "2026-12-20",
+      "ransomware": "Unknown",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "is_new": false
+    },
+    {
+      "cve": "CVE-2026-154269",
+      "vendor": "Drupal",
+      "product": "Core",
+      "name": "Drupal Core Missing Authorization Vulnerability",
+      "added": "2026-12-17",
+      "due": "2026-12-20",
+      "ransomware": "Unknown",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "is_new": false
+    },
+    {
+      "cve": "CVE-2026-133146",
+      "vendor": "Ping Identity",
+      "product": "PingAM",
+      "name": "Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
+      "added": "2026-12-17",
+      "due": "2026-12-20",
+      "ransomware": "Unknown",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "is_new": false
+    }
+  ],
+  "advisories": [
+    {
+      "ghsa": "GHSA-cj6c-8r52-wgg4",
+      "cve": "CVE-2026-97386",
+      "severity": "critical",
+      "summary": "AbstractIntegratedModule: Pickle loads Security Vulnerability in the P2P Layer",
+      "url": "https://github.com/advisories/GHSA-cj6c-8r52-wgg4",
+      "packages": [
+        "pip/AbstractIntegratedModule"
+      ],
+      "is_new": false
+    },
+    {
+      "ghsa": "GHSA-f4gj-9m66-8rcx",
+      "cve": "CVE-2026-63468",
+      "severity": "critical",
+      "summary": "OpenAM has remote code execution via XACML policy import",
+      "url": "https://github.com/advisories/GHSA-f4gj-9m66-8rcx",
+      "packages": [
+        "maven/org.openidentityplatform.openam:openam-entitlements → 升级到 16.1.2"
+      ],
+      "is_new": false
+    },
+    {
+      "ghsa": "GHSA-5hgj-6j53-p729",
+      "cve": "CVE-2026-62261",
+      "severity": "critical",
+      "summary": "OpenAM: Groovy script sandbox escape leads to authenticated RCE",
+      "url": "https://github.com/advisories/GHSA-5hgj-6j53-p729",
+      "packages": [
+        "maven/org.openidentityplatform.openam:openam-scripting → 升级到 16.1.2"
+      ],
+      "is_new": false
+    },
+    {
+      "ghsa": "GHSA-jg5c-8mvg-5wph",
+      "cve": "CVE-2026-145650",
+      "severity": "critical",
+      "summary": "pnpm v12 global-virtual-store escape: dependency manifest version path traversal writes files outside the store",
+      "url": "https://github.com/advisories/GHSA-jg5c-8mvg-5wph",
+      "packages": [
+        "npm/pnpm → 升级到 12.10.0"
+      ],
+      "is_new": false
+    },
+    {
+      "ghsa": "GHSA-6454-5x88-m6jw",
+      "cve": "CVE-2026-93606",
+      "severity": "critical",
+      "summary": "vm2 host Promise species handling allows sandbox escape",
+      "url": "https://github.com/advisories/GHSA-6454-5x88-m6jw",
+      "packages": [
+        "npm/vm2 → 升级到 3.12.1"
+      ],
+      "is_new": false
+    },
+    {
+      "ghsa": "GHSA-j89j-5m6r-cr2q",
+      "cve": "CVE-2026-93603",
+      "severity": "critical",
+      "summary": "vm2: Sandbox escape to host RCE via nullish this-receiver on non-strict host function",
+      "url": "https://github.com/advisories/GHSA-j89j-5m6r-cr2q",
+      "packages": [
+        "npm/vm2 → 升级到 3.12.1"
+      ],
+      "is_new": false
+    },
+    {
+      "ghsa": "GHSA-4pqj-3c56-5fqq",
+      "cve": "CVE-2026-59261",
+      "severity": "high",
+      "summary": "OpenClaw : Workspace dotenv files could override provider credentials",
+      "url": "https://github.com/advisories/GHSA-4pqj-3c56-5fqq",
+      "packages": [
+        "npm/openclaw → 升级到 2026.5.28"
+      ],
+      "is_new": false
+    },
+    {
+      "ghsa": "GHSA-crg9-c62w-j2p5",
+      "cve": "CVE-2026-100597",
+      "severity": "high",
+      "summary": "OpenClaw : OpenShell filesystem mutations could race path validation",
+      "url": "https://github.com/advisories/GHSA-crg9-c62w-j2p5",
+      "packages": [
+        "npm/openclaw → 升级到 2026.7.1"
+      ],
+      "is_new": false
+    },
+    {
+      "ghsa": "GHSA-8xxh-v4vc-qvm4",
+      "cve": "CVE-2026-100580",
+      "severity": "high",
+      "summary": "OpenClaw : Cron tool could accept mixed-case command payloads",
+      "url": "https://github.com/advisories/GHSA-8xxh-v4vc-qvm4",
+      "packages": [
+        "npm/openclaw → 升级到 2026.7.1"
+      ],
+      "is_new": false
+    },
+    {
+      "ghsa": "GHSA-4wvr-f35r-f8w4",
+      "cve": "CVE-2026-100579",
+      "severity": "high",
+      "summary": "OpenClaw : message.action could trust spoofed requester provenance",
+      "url": "https://github.com/advisories/GHSA-4wvr-f35r-f8w4",
+      "packages": [
+        "npm/openclaw → 升级到 2026.7.1"
+      ],
+      "is_new": false
+    },
+    {
+      "ghsa": "GHSA-5mrc-77hj-xjxv",
+      "cve": "CVE-2026-100570",
+      "severity": "high",
+      "summary": "OpenClaw: Workspace Cloud SDK arguments could execute code during Gmail setup",
+      "url": "https://github.com/advisories/GHSA-5mrc-77hj-xjxv",
+      "packages": [
+        "npm/openclaw → 升级到 2026.8.1"
+      ],
+      "is_new": false
+    },
+    {
+      "ghsa": "GHSA-26xg-pprf-xrpv",
+      "cve": "CVE-2026-150361",
+      "severity": "high",
+      "summary": "zeep: XML Signature Wrapping in WS-Security signature verification",
+      "url": "https://github.com/advisories/GHSA-26xg-pprf-xrpv",
+      "packages": [
+        "pip/zeep → 升级到 5.0.0"
+      ],
+      "is_new": false
+    },
+    {
+      "ghsa": "GHSA-67qx-9g9r-35qr",
+      "cve": "CVE-2026-145164",
+      "severity": "high",
+      "summary": "domutils: Nested feed items multiply media objects in getFeed()",
+      "url": "https://github.com/advisories/GHSA-67qx-9g9r-35qr",
+      "packages": [
+        "npm/domutils → 升级到 4.1.0"
+      ],
+      "is_new": false
+    },
+    {
+      "ghsa": "GHSA-qcqm-7432-wg7r",
+      "cve": "CVE-2026-104878",
+      "severity": "high",
+      "summary": "OpenAM: unauthenticated federation-management operations via Liberty ID-FF endpoints",
+      "url": "https://github.com/advisories/GHSA-qcqm-7432-wg7r",
+      "packages": [
+        "maven/org.openidentityplatform.openam:openam-federation-library → 升级到 16.1.3"
+      ],
+      "is_new": false
+    },
+    {
+      "ghsa": "GHSA-q57w-g8rw-8595",
+      "cve": "CVE-2026-86600",
+      "severity": "high",
+      "summary": "Snowflake drivers: Workload identity attestation generated before login host validation",
+      "url": "https://github.com/advisories/GHSA-q57w-g8rw-8595",
+      "packages": [
+        "npm/snowflake-sdk → 升级到 3.3.0",
+        "pip/snowflake-connector-python → 升级到 4.7.3",
+        "maven/net.snowflake:snowflake-jdbc → 升级到 4.3.4"
+      ],
+      "is_new": false
+    }
+  ],
+  "breaches": [
+    {
+      "name": "Nestlé",
+      "domain": "nestle.com",
+      "date": "2026-12-07",
+      "added": "2026-12-20",
+      "count": 1048287,
+      "classes": "Email addresses, Employers, Geographic locations, Job titles, Names",
+      "is_new": false
+    },
+    {
+      "name": "Fnatic",
+      "domain": "fnatic.com",
+      "date": "2026-12-11",
+      "added": "2026-12-12",
+      "count": 269727,
+      "classes": "Dates of birth, Email addresses, Geographic locations, Passwords, Purchases",
+      "is_new": false
+    },
+    {
+      "name": "BreachForums (breached.st)",
+      "domain": "breached.st",
+      "date": "2026-12-03",
+      "added": "2026-12-10",
+      "count": 330428,
+      "classes": "Display names, Email addresses, Usernames",
+      "is_new": false
+    },
+    {
+      "name": "DoorDash (2026)",
+      "domain": "doordash.com",
+      "date": "2026-10-22",
+      "added": "2026-12-07",
+      "count": 273905108,
+      "classes": "Email addresses, Names, Phone numbers, Physical addresses",
+      "is_new": false
+    },
+    {
+      "name": "LifeStance",
+      "domain": "lifestance.com",
+      "date": "2026-12-01",
+      "added": "2026-12-02",
+      "count": 1683676,
+      "classes": "Appointments, Customer feedback, Email addresses, Health insurance information, Names",
+      "is_new": false
+    },
+    {
+      "name": "BreachForums (2026)",
+      "domain": "bf.st",
+      "date": "2026-12-01",
+      "added": "2026-12-02",
+      "count": 711462,
+      "classes": "Email addresses, Forum posts, Passwords, Private messages, Usernames",
+      "is_new": false
+    },
+    {
+      "name": "ARTE",
+      "domain": "arte.tv",
+      "date": "2026-11-11",
+      "added": "2026-12-02",
+      "count": 576724,
+      "classes": "Email addresses, Names",
+      "is_new": false
+    },
+    {
+      "name": "Decathlon",
+      "domain": "decathlon.fr",
+      "date": "2026-11-22",
+      "added": "2026-11-29",
+      "count": 137535,
+      "classes": "Email addresses, Names, Phone numbers, Physical addresses, Purchases",
+      "is_new": false
+    },
+    {
+      "name": "Bromcom",
+      "domain": "bromcom.com",
+      "date": "2026-09-06",
+      "added": "2026-11-23",
+      "count": 355051,
+      "classes": "Email addresses",
+      "is_new": false
+    }
+  ],
+  "news": [
+    {
+      "source": "BleepingComputer",
+      "title": "Financial services giant Voya discloses data breach affecting advisors",
+      "url": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
+      "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
+      "url": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "US charges ShinyHunters members with operating BreachForums hacker forum",
+      "url": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Yazio data breach exposes personal data of 26.5 million users",
+      "url": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
+      "url": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
+      "url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
+      "url": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
+      "url": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
+      "url": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies",
+      "url": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+      "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
+      "url": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html"
+    }
+  ],
+  "errors": []
+}

@@ -33,6 +33,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 SECURITY_REPORTS = ROOT / "reports" / "security"
 TRENDING_REPORTS = ROOT / "reports" / "trending"
+DATA_DIR = ROOT / "docs" / "data"  # 静态页数据
 STATE_FILE = ROOT / "data" / "state.json"
 README = ROOT / "README.md"
 
@@ -323,7 +324,7 @@ def render_trending(trending, errors):
 
 README_SKELETON = """# Muse 每日简报
 
-漏洞泄露简报与 GitHub 每日热榜分开两份，由 GitHub Actions 每天自动抓取并推送到本仓库。
+漏洞泄露简报与 GitHub 每日热榜分开两份，由 GitHub Actions 每天自动抓取并推送到本仓库。\n\n📱 静态页面：https://suzukirenz.github.io/muse/
 
 ## 🚨 漏洞与泄露简报
 
@@ -361,6 +362,26 @@ def update_readme(section, body):
     before, rest = content.split(start, 1)
     _, after = rest.split(end, 1)
     README.write_text(f"{before}{start}\n{body}\n{end}{after}", encoding="utf-8")
+
+
+def write_page_data(section, payload):
+    """写静态页用的结构化数据：按日期存档 + 更新日期索引。"""
+    folder = DATA_DIR / section
+    folder.mkdir(parents=True, exist_ok=True)
+    (folder / f"{TODAY}.json").write_text(
+        json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
+    index_file = DATA_DIR / "index.json"
+    index = {"security": [], "trending": []}
+    if index_file.exists():
+        try:
+            index.update(json.loads(index_file.read_text(encoding="utf-8")))
+        except json.JSONDecodeError:
+            pass
+    dates = sorted({p.stem for p in folder.glob("*.json")}, reverse=True)
+    index[section] = dates
+    index_file.write_text(json.dumps(index, ensure_ascii=False, indent=2),
+                          encoding="utf-8")
+    print(f"[页面数据] docs/data/{section}/{TODAY}.json，索引 {len(dates)} 期")
 
 
 def history_index(reports_dir, rel_prefix):
@@ -449,6 +470,10 @@ def main_security():
         render_security(kev, advisories, breaches, news, errors), encoding="utf-8")
     print(f"[漏洞简报] 已写入 {report_path}")
 
+    write_page_data("security", {
+        "date": TODAY, "generated_at": NOW.strftime("%Y-%m-%d %H:%M"),
+        "kev": kev, "advisories": advisories, "breaches": breaches,
+        "news": news, "errors": errors})
     summary = (f"最新一期：[{TODAY}](reports/security/{TODAY}.md)\n\n"
                f"- 🚨 近 7 天 KEV 在野利用漏洞：**{len(kev)}** 个\n"
                f"- 🔐 近 48 小时 critical / high 公告：**{len(advisories)}** 条\n"
@@ -477,6 +502,9 @@ def main_trending():
     report_path.write_text(render_trending(trending, errors), encoding="utf-8")
     print(f"[热榜] 已写入 {report_path}")
 
+    write_page_data("trending", {
+        "date": TODAY, "generated_at": NOW.strftime("%Y-%m-%d %H:%M"),
+        "trending": trending, "errors": errors})
     top = "\n".join(
         f"{i}. [{r['full_name']}]({r['url']})"
         + (f"（{r['language']}，今日 +{r['today']}）" if r["today"] else "")

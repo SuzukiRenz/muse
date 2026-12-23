@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Muse 每日简报 · 漏洞与热榜</title>
+<meta name="description" content="计算机与互联网漏洞、数据泄露简报与 GitHub 每日热榜，每天自动更新。">
+<style>
+:root{
+  --bg:#f2f2f7; --grouped:#fff; --label:#000; --label2:rgba(60,60,67,.6);
+  --label3:rgba(60,60,67,.3); --separator:rgba(60,60,67,.16);
+  --fill:rgba(120,120,128,.12); --fill2:rgba(120,120,128,.08);
+  --blue:#007aff; --orange:#ff9500; --green:#34c759; --red:#ff3b30;
+  --purple:#af52de; --teal:#5ac8fa; --yellow:#ffcc00;
+  --glass:rgba(249,249,251,.72); --glass-border:rgba(255,255,255,.65);
+  --glass-shadow:0 8px 32px rgba(0,0,0,.10),inset 0 1px 0 rgba(255,255,255,.7);
+  --card-shadow:0 1px 2px rgba(0,0,0,.04),0 4px 16px rgba(0,0,0,.04);
+  --font:-apple-system,BlinkMacSystemFont,"SF Pro Text","SF Pro Display","PingFang SC","Helvetica Neue",sans-serif;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#000; --grouped:#1c1c1e; --label:#fff; --label2:rgba(235,235,245,.6);
+    --label3:rgba(235,235,245,.3); --separator:rgba(84,84,88,.5);
+    --fill:rgba(120,120,128,.24); --fill2:rgba(120,120,128,.16);
+    --blue:#0a84ff; --glass:rgba(28,28,30,.68); --glass-border:rgba(255,255,255,.14);
+    --glass-shadow:0 8px 32px rgba(0,0,0,.5),inset 0 1px 0 rgba(255,255,255,.12);
+    --card-shadow:none;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#000; --grouped:#1c1c1e; --label:#fff; --label2:rgba(235,235,245,.6);
+  --label3:rgba(235,235,245,.3); --separator:rgba(84,84,88,.5);
+  --fill:rgba(120,120,128,.24); --fill2:rgba(120,120,128,.16);
+  --blue:#0a84ff; --glass:rgba(28,28,30,.68); --glass-border:rgba(255,255,255,.14);
+  --glass-shadow:0 8px 32px rgba(0,0,0,.5),inset 0 1px 0 rgba(255,255,255,.12);
+  --card-shadow:none;
+}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--label);font-family:var(--font);
+  font-size:17px;line-height:1.45;padding-bottom:env(safe-area-inset-bottom)}
+a{color:var(--blue);text-decoration:none}
+button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit}
+
+/* 毛玻璃导航 */
+.nav{position:sticky;top:0;z-index:50;background:var(--glass);
+  backdrop-filter:blur(20px) saturate(180%);-webkit-backdrop-filter:blur(20px) saturate(180%);
+  border-bottom:.5px solid var(--separator)}
+.nav-inner{max-width:980px;margin:0 auto;padding:10px 20px;display:flex;align-items:center;gap:12px}
+.nav-title{font-weight:700;font-size:17px;flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.nav select{appearance:none;-webkit-appearance:none;background:var(--fill);color:var(--label);
+  border:none;border-radius:9px;padding:6px 26px 6px 10px;font-size:14px;font-family:inherit;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6'%3E%3Cpath d='M1 1l4 4 4-4' stroke='%23888' stroke-width='1.6' fill='none' stroke-linecap='round'/%3E%3C/svg%3E");
+  background-repeat:no-repeat;background-position:right 9px center}
+.icon-btn{width:34px;height:34px;border-radius:50%;background:var(--fill);
+  display:flex;align-items:center;justify-content:center;font-size:16px;flex:none}
+
+.wrap{max-width:980px;margin:0 auto;padding:0 20px 60px}
+.large-title{font-size:34px;font-weight:800;letter-spacing:-.02em;padding:22px 0 2px}
+.subtitle{color:var(--label2);font-size:15px;padding-bottom:18px}
+
+/* 分段控件 */
+.segmented{display:flex;background:var(--fill);border-radius:11px;padding:2px;margin-bottom:18px}
+.segmented button{flex:1;padding:7px 0;border-radius:9px;font-size:15px;font-weight:600;color:var(--label)}
+.segmented button.active{background:var(--grouped);box-shadow:0 2px 8px rgba(0,0,0,.12),0 0 0 .5px rgba(0,0,0,.04)}
+
+/* 统计小组件 */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:22px}
+.stat{background:var(--grouped);border-radius:20px;padding:14px 16px;box-shadow:var(--card-shadow)}
+.stat .num{font-size:26px;font-weight:800;letter-spacing:-.02em}
+.stat .cap{color:var(--label2);font-size:13px;margin-top:2px}
+@media(max-width:640px){.stats{grid-template-columns:repeat(2,1fr)}}
+
+/* 搜索 */
+.search{display:flex;align-items:center;gap:7px;background:var(--fill);border-radius:11px;
+  padding:8px 12px;margin-bottom:22px}
+.search input{flex:1;border:none;background:none;outline:none;font-size:16px;color:var(--label);font-family:inherit}
+.search input::placeholder{color:var(--label3)}
+
+/* 分组列表（iOS 设置风） */
+.section-title{font-size:20px;font-weight:700;margin:26px 0 4px;display:flex;align-items:center;gap:9px}
+.section-sub{color:var(--label2);font-size:14px;margin-bottom:12px}
+.tile{width:30px;height:30px;border-radius:8px;display:flex;align-items:center;justify-content:center;
+  color:#fff;font-size:16px;flex:none}
+.group{background:var(--grouped);border-radius:20px;box-shadow:var(--card-shadow);overflow:hidden}
+.row{display:flex;gap:13px;padding:13px 16px;align-items:flex-start}
+.row + .row{border-top:.5px solid var(--separator)}
+.row .main{flex:1;min-width:0}
+.row .t{font-weight:600;font-size:16px;word-break:break-word}
+.row .d{color:var(--label2);font-size:14px;margin-top:2px;word-break:break-word}
+.row .meta{color:var(--label2);font-size:13px;margin-top:5px;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.badge{font-size:12px;font-weight:700;padding:2px 8px;border-radius:20px;white-space:nowrap}
+.badge.red{background:rgba(255,59,48,.14);color:var(--red)}
+.badge.orange{background:rgba(255,149,0,.16);color:#c93400}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]) .badge.orange{color:var(--orange)}}
+.badge.blue{background:rgba(0,122,255,.13);color:var(--blue)}
+.badge.green{background:rgba(52,199,89,.15);color:#248a3d}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]) .badge.green{color:var(--green)}}
+.badge.gray{background:var(--fill);color:var(--label2)}
+.chev{color:var(--label3);font-size:18px;align-self:center;flex:none}
+
+/* 热榜 */
+.rank{font-size:20px;font-weight:800;width:34px;text-align:center;flex:none;padding-top:8px;color:var(--label2)}
+.rank.top{color:var(--orange)}
+.avatar{width:44px;height:44px;border-radius:12px;flex:none;background:var(--fill);object-fit:cover}
+.lang-dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:4px;vertical-align:-1px}
+.today{font-weight:700;color:#248a3d}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]) .today{color:var(--green)}}
+
+.empty{color:var(--label2);text-align:center;padding:44px 20px;font-size:15px}
+.footer{color:var(--label3);font-size:13px;text-align:center;padding:34px 0 10px;line-height:1.7}
+.hidden{display:none!important}
+</style>
+</head>
+<body>
+
+<header class="nav"><div class="nav-inner">
+  <div class="nav-title">📰 Muse 每日简报</div>
+  <select id="dateSelect" aria-label="选择日期"></select>
+  <button class="icon-btn" id="themeBtn" aria-label="切换外观">◐</button>
+</div></header>
+
+<main class="wrap">
+  <div class="large-title" id="largeTitle">漏洞与泄露简报</div>
+  <div class="subtitle" id="subtitle">加载中…</div>
+
+  <div class="segmented" role="tablist">
+    <button id="tabSecurity" role="tab">🚨 漏洞简报</button>
+    <button id="tabTrending" role="tab">⭐ 每日热榜</button>
+  </div>
+
+  <div class="stats" id="stats"></div>
+
+  <label class="search">🔍<input id="search" type="search" placeholder="搜索"></label>
+
+  <div id="content"><div class="empty">加载中…</div></div>
+
+  <div class="footer" id="footer"></div>
+</main>
+
+<script>
+"use strict";
+var APP = {tab: location.hash === "#trending" ? "trending" : "security",
+           index: null, cache: {}, date: null, data: null, q: ""};
+var LANG_COLORS = {Python:"#3572A5",JavaScript:"#f1e05a",TypeScript:"#3178c6",
+  Go:"#00ADD8",Rust:"#dea584","C++":"#f34b7d",C:"#555555",Java:"#b07219",
+  HTML:"#e34c26",CSS:"#663399",Shell:"#89e051",Swift:"#F05138",Kotlin:"#A97BFF",
+  Ruby:"#701516",PHP:"#4F5D95","C#":"#178600",Vue:"#41b883",Dart:"#00B4AB",
+  Jupyter:"#DA5B0B","Jupyter Notebook":"#DA5B0B",Zig:"#ec915c",Lua:"#000080"};
+
+function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){
+  return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
+function $(id){return document.getElementById(id)}
+function matchQ(text){return !APP.q || text.toLowerCase().indexOf(APP.q) >= 0}
+
+/* 主题 */
+(function(){
+  var saved = localStorage.getItem("digest-theme");
+  if (saved) document.documentElement.dataset.theme = saved;
+  $("themeBtn").onclick = function(){
+    var cur = document.documentElement.dataset.theme;
+    var dark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+    var next = cur ? (cur === "dark" ? "light" : "dark") : (dark ? "light" : "dark");
+    document.documentElement.dataset.theme = next;
+    localStorage.setItem("digest-theme", next);
+  };
+})();
+
+function statHtml(items){
+  $("stats").innerHTML = items.map(function(s){
+    return '<div class="stat"><div class="num" style="color:'+s[2]+'">'+esc(s[0])+
+      '</div><div class="cap">'+esc(s[1])+"</div></div>"}).join("");
+}
+
+function sectionHtml(icon, color, title, sub, rowsHtml){
+  if (!rowsHtml) return "";
+  return '<div class="section-title"><span class="tile" style="background:'+color+'">'+icon+
+    "</span>"+esc(title)+'</div><div class="section-sub">'+esc(sub)+
+    '</div><div class="group">'+rowsHtml+"</div>";
+}
+
+function renderSecurity(d){
+  $("largeTitle").textContent = "漏洞与泄露简报";
+  $("subtitle").textContent = d.date + " · 生成于 " + d.generated_at +
+    "（北京时间）· 计算机与互联网漏洞、数据泄露情报";
+  $("search").placeholder = "搜索 CVE、厂商、产品、事件";
+  statHtml([[d.kev.length,"近 7 天在野利用漏洞","var(--red)"],
+            [d.advisories.length,"近 48 小时高危公告","var(--orange)"],
+            [d.breaches.length,"近 30 天泄露事件","var(--purple)"],
+            [d.news.length,"安全新闻头条","var(--blue)"]]);
+
+  var kev = d.kev.filter(function(v){return matchQ(
+    v.cve+" "+v.vendor+" "+v.product+" "+v.name)}).map(function(v){
+    return '<a class="row" href="https://nvd.nist.gov/vuln/detail/'+esc(v.cve)+
+      '" target="_blank" rel="noopener"><div class="main">'+
+      '<div class="t">'+(v.is_new?'🆕 ':"")+esc(v.vendor)+" / "+esc(v.product)+"</div>"+
+      '<div class="d">'+esc(v.name)+"</div>"+
+      '<div class="meta"><span class="badge red">'+esc(v.cve)+"</span>"+
+      '<span class="badge orange">修复期限 '+esc(v.due)+"</span>"+
+      (v.ransomware==="Known"?'<span class="badge red">⚠️ 勒索软件在用</span>':"")+
+      "<span>加入 "+esc(v.added)+"</span></div></div>"+
+      '<span class="chev">›</span></a>'}).join("");
+
+  var adv = d.advisories.filter(function(a){return matchQ(
+    a.cve+" "+a.ghsa+" "+a.summary+" "+a.packages.join(" "))}).map(function(a){
+    var crit = a.severity === "critical";
+    return '<a class="row" href="'+esc(a.url)+'" target="_blank" rel="noopener">'+
+      '<div class="main"><div class="t">'+(a.is_new?"🆕 ":"")+esc(a.summary)+"</div>"+
+      (a.packages.length?'<div class="d">'+esc(a.packages.join("；"))+"</div>":"")+
+      '<div class="meta"><span class="badge '+(crit?"red":"orange")+'">'+
+      (crit?"🔴 Critical":"🟠 High")+"</span>"+
+      '<span class="badge gray">'+esc(a.cve||a.ghsa)+"</span></div></div>"+
+      '<span class="chev">›</span></a>'}).join("");
+
+  var breaches = d.breaches.filter(function(b){return matchQ(
+    b.name+" "+b.domain+" "+b.classes)}).map(function(b){
+    return '<div class="row"><div class="main">'+
+      '<div class="t">'+(b.is_new?"🆕 ":"")+esc(b.name)+"</div>"+
+      '<div class="d">'+esc(b.classes)+"</div>"+
+      '<div class="meta"><span class="badge blue">'+esc(b.domain)+"</span>"+
+      "<span>泄露于 "+esc(b.date)+"</span>"+
+      "<span>影响 "+Number(b.count).toLocaleString()+" 个账号</span>"+
+      "</div></div></div>"}).join("");
+
+  var news = d.news.filter(function(n){return matchQ(n.title+" "+n.source)})
+    .map(function(n){
+      return '<a class="row" href="'+esc(n.url)+'" target="_blank" rel="noopener">'+
+        '<div class="main"><div class="t" style="font-weight:500">'+esc(n.title)+"</div>"+
+        '<div class="meta"><span>'+esc(n.source)+"</span></div></div>"+
+        '<span class="chev">›</span></a>'}).join("");
+
+  var html =
+    sectionHtml("🚨","var(--red)","已被在野利用的漏洞",
+      "CISA KEV 近 7 天新加入，已被攻击者实际利用，用到相关产品的请在修复期限前升级", kev) +
+    sectionHtml("🔐","var(--orange)","高危漏洞公告",
+      "GitHub Advisory 近 48 小时 critical / high，附受影响包与修复版本", adv) +
+    sectionHtml("💧","var(--purple)","数据泄露事件",
+      "Have I Been Pwned 近 30 天收录，用过相关服务的建议改密码并开启两步验证", breaches) +
+    sectionHtml("📰","var(--blue)","安全新闻头条",
+      "BleepingComputer / The Hacker News", news);
+  $("content").innerHTML = html || '<div class="empty">没有匹配的内容</div>';
+  $("footer").innerHTML = "来源：CISA KEV · GitHub Advisory Database · Have I Been Pwned · " +
+    "BleepingComputer · The Hacker News<br>每天北京时间 09:00 自动更新 · " +
+    '<a href="https://github.com/SuzukiRenz/muse">SuzukiRenz/muse</a>';
+}
+
+function renderTrending(d){
+  $("largeTitle").textContent = "GitHub 每日热榜";
+  $("subtitle").textContent = d.date + " · 生成于 " + d.generated_at +
+    "（北京时间）· GitHub Trending Top " + d.trending.length;
+  $("search").placeholder = "搜索仓库、语言、简介";
+  var todaySum = d.trending.reduce(function(s,r){
+    return s + (parseInt(String(r.today).replace(/,/g,""),10)||0)},0);
+  var langs = {};
+  d.trending.forEach(function(r){if(r.language)langs[r.language]=1});
+  statHtml([[d.trending.length,"上榜仓库","var(--orange)"],
+            ["+"+todaySum.toLocaleString(),"今日新增 Star 合计","var(--green)"],
+            [Object.keys(langs).length,"涉及语言","var(--blue)"],
+            [d.trending.length?d.trending[0].full_name.split("/")[1]:"—","今日第一","var(--purple)"]]);
+
+  var rows = d.trending.map(function(r,i){return {r:r,i:i}})
+    .filter(function(x){return matchQ(x.r.full_name+" "+x.r.language+" "+x.r.description)})
+    .map(function(x){
+      var r = x.r, owner = r.full_name.split("/")[0];
+      return '<a class="row" href="'+esc(r.url)+'" target="_blank" rel="noopener">'+
+        '<div class="rank'+(x.i<3?" top":"")+'">'+(x.i+1)+"</div>"+
+        '<img class="avatar" loading="lazy" alt="" src="https://github.com/'+
+          encodeURIComponent(owner)+'.png?size=88">'+
+        '<div class="main"><div class="t">'+esc(r.full_name)+"</div>"+
+        (r.description?'<div class="d">'+esc(r.description)+"</div>":"")+
+        '<div class="meta">'+
+        (r.language?'<span><span class="lang-dot" style="background:'+
+          (LANG_COLORS[r.language]||"#8e8e93")+'"></span>'+esc(r.language)+"</span>":"")+
+        (r.stars?"<span>⭐ "+esc(r.stars)+"</span>":"")+
+        (r.today?'<span class="today">今日 +'+esc(r.today)+"</span>":"")+
+        '</div></div><span class="chev">›</span></a>'}).join("");
+
+  $("content").innerHTML = rows
+    ? '<div class="group" style="margin-top:6px">'+rows+"</div>"
+    : '<div class="empty">没有匹配的仓库</div>';
+  $("footer").innerHTML = "来源：GitHub Trending（since=daily）<br>" +
+    "每天北京时间 09:10 自动更新 · " +
+    '<a href="https://github.com/SuzukiRenz/muse">SuzukiRenz/muse</a>';
+}
+
+function render(){
+  $("tabSecurity").classList.toggle("active", APP.tab === "security");
+  $("tabTrending").classList.toggle("active", APP.tab === "trending");
+  if (!APP.data) return;
+  if (APP.tab === "security") renderSecurity(APP.data); else renderTrending(APP.data);
+}
+
+function fillDates(){
+  var dates = (APP.index && APP.index[APP.tab]) || [];
+  $("dateSelect").innerHTML = dates.map(function(d){
+    return '<option value="'+esc(d)+'">'+esc(d)+"</option>"}).join("");
+  if (dates.length && dates.indexOf(APP.date) < 0) APP.date = dates[0];
+  $("dateSelect").value = APP.date || "";
+}
+
+function load(){
+  fillDates();
+  if (!APP.date){
+    $("content").innerHTML = '<div class="empty">这一栏还没有数据</div>';
+    $("subtitle").textContent = "等待首次生成";
+    $("stats").innerHTML = ""; return;
+  }
+  var key = APP.tab + "/" + APP.date;
+  if (APP.cache[key]){ APP.data = APP.cache[key]; render(); return; }
+  $("content").innerHTML = '<div class="empty">加载中…</div>';
+  fetch("data/" + key + ".json").then(function(r){
+    if (!r.ok) throw new Error(r.status); return r.json();
+  }).then(function(d){
+    APP.cache[key] = d; APP.data = d; render();
+  }).catch(function(){
+    $("content").innerHTML = '<div class="empty">数据加载失败，稍后刷新试试</div>';
+  });
+}
+
+function switchTab(tab){
+  APP.tab = tab; APP.data = null; APP.q = ""; $("search").value = "";
+  history.replaceState(null, "", "#" + tab);
+  load();
+}
+$("tabSecurity").onclick = function(){switchTab("security")};
+$("tabTrending").onclick = function(){switchTab("trending")};
+$("dateSelect").onchange = function(){APP.date = this.value; APP.data = null; load()};
+$("search").oninput = function(){APP.q = this.value.trim().toLowerCase(); render()};
+
+fetch("data/index.json").then(function(r){return r.json()}).then(function(idx){
+  APP.index = idx; load();
+}).catch(function(){
+  $("content").innerHTML = '<div class="empty">数据索引加载失败</div>';
+  $("subtitle").textContent = "";
+});
+</script>
+</body>
+</html>
