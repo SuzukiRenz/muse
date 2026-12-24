@@ -1,0 +1,305 @@
+{
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24 15:15",
+  "hn": [
+    {
+      "title": "Shellvetica",
+      "url": "https://eieio.games/shellvetica/",
+      "points": 1049,
+      "comments": 144
+    },
+    {
+      "title": "We are entering the software singularity",
+      "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+      "points": 626,
+      "comments": 889
+    },
+    {
+      "title": "Moonshot Kimi 3.2 Flash",
+      "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+      "points": 506,
+      "comments": 177
+    },
+    {
+      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+      "points": 410,
+      "comments": 193
+    },
+    {
+      "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+      "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
+      "points": 399,
+      "comments": 204
+    },
+    {
+      "title": "Beating optimized CUDA with ordinary Rust",
+      "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
+      "points": 340,
+      "comments": 130
+    },
+    {
+      "title": "A sonnet for another machine",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+      "points": 335,
+      "comments": 341
+    },
+    {
+      "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
+      "url": "https://devin.ai/blog/neon-vs-opus",
+      "points": 268,
+      "comments": 91
+    },
+    {
+      "title": "Paged Out Issue #10 [pdf]",
+      "url": "https://pagedout.institute/download/PagedOut_010.pdf",
+      "points": 201,
+      "comments": 14
+    },
+    {
+      "title": "I Stand with ASML",
+      "url": "https://lithowar.com/stand-with-asml/",
+      "points": 190,
+      "comments": 168
+    },
+    {
+      "title": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
+      "url": "https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e",
+      "points": 187,
+      "comments": 105
+    },
+    {
+      "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
+      "url": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html",
+      "points": 166,
+      "comments": 41
+    },
+    {
+      "title": "What happened to SkyMall's IP addresses?",
+      "url": "https://quin.fyi/posts/skymall.html",
+      "points": 160,
+      "comments": 51
+    },
+    {
+      "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+      "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+      "points": 156,
+      "comments": 77
+    },
+    {
+      "title": "Warn HN: Vultr server down for 3 days, support unreachable",
+      "url": "https://news.ycombinator.com/item?id=51031812",
+      "points": 116,
+      "comments": 47
+    }
+  ],
+  "models": [
+    {
+      "name": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "downloads": 34632,
+      "likes": 2575,
+      "pipeline": "image-text-to-text"
+    },
+    {
+      "name": "meta-models/Muse-Glimmer-1.5-30B",
+      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+      "downloads": 45627,
+      "likes": 1696,
+      "pipeline": "image-text-to-text"
+    },
+    {
+      "name": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "downloads": 175509,
+      "likes": 4896,
+      "pipeline": "image-text-to-text"
+    },
+    {
+      "name": "Qwen/Qwen4-35B-A3B",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "downloads": 496288,
+      "likes": 11518,
+      "pipeline": "image-text-to-text"
+    },
+    {
+      "name": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "downloads": 14012,
+      "likes": 957,
+      "pipeline": "text-generation"
+    },
+    {
+      "name": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+      "downloads": 8832,
+      "likes": 937,
+      "pipeline": "image-text-to-text"
+    },
+    {
+      "name": "unsloth/Muse-Glimmer-1.5-30B-GGUF",
+      "url": "https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF",
+      "downloads": 2408280,
+      "likes": 849,
+      "pipeline": "image-text-to-text"
+    },
+    {
+      "name": "apple/FLiTo",
+      "url": "https://huggingface.co/apple/FLiTo",
+      "downloads": 75403,
+      "likes": 967,
+      "pipeline": "image-to-3d"
+    },
+    {
+      "name": "zai-org/GLM-5.4",
+      "url": "https://huggingface.co/zai-org/GLM-5.4",
+      "downloads": 328,
+      "likes": 652,
+      "pipeline": "text-generation"
+    },
+    {
+      "name": "AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
+      "url": "https://huggingface.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
+      "downloads": 2794246,
+      "likes": 968,
+      "pipeline": "image-text-to-text"
+    }
+  ],
+  "papers": [
+    {
+      "title": "Video Editing is a Coding Problem: Editing Videos via 3D Scene Programs",
+      "url": "https://huggingface.co/papers/2612.39604",
+      "upvotes": 2
+    },
+    {
+      "title": "See2Work: Benchmarking Working Agents in Realistic Visual Workspaces",
+      "url": "https://huggingface.co/papers/2612.39200",
+      "upvotes": 12
+    },
+    {
+      "title": "JevBot: Embodied Decision Models as Efficient Robot-Use Agents",
+      "url": "https://huggingface.co/papers/2612.38446",
+      "upvotes": 11
+    },
+    {
+      "title": "Motion-Equivariant Pseudo-Video Augmentation: Video-Style Generalization from a Single Static Polyp Dataset",
+      "url": "https://huggingface.co/papers/2612.39286",
+      "upvotes": 1
+    },
+    {
+      "title": "Memory as Program: Should Agents Run Their Experience Instead of Rereading It?",
+      "url": "https://huggingface.co/papers/2612.38570",
+      "upvotes": 12
+    },
+    {
+      "title": "Parallelizing Flows for One-Pass Action Generation",
+      "url": "https://huggingface.co/papers/2612.37079",
+      "upvotes": 21
+    },
+    {
+      "title": "The Geometry of Action-Induced Change in World Models",
+      "url": "https://huggingface.co/papers/2612.39633",
+      "upvotes": 1
+    },
+    {
+      "title": "SegScale: Exploring Scaling Laws for Generalizable Medical Image Segmentation",
+      "url": "https://huggingface.co/papers/2612.39464",
+      "upvotes": 2
+    },
+    {
+      "title": "ZPressor++: Adaptive Bottleneck-Aware Compression for Scalable Feed-Forward NVS",
+      "url": "https://huggingface.co/papers/2612.38455",
+      "upvotes": 15
+    },
+    {
+      "title": "Roll-JEPA: Compressing the World Without Losing Control",
+      "url": "https://huggingface.co/papers/2612.37438",
+      "upvotes": 3
+    }
+  ],
+  "arxiv": [
+    {
+      "title": "Busy Agents Act Like Humans: Embedding Psychology Experiments in Ordinary Work",
+      "url": "http://arxiv.org/abs/2612.39769v1"
+    },
+    {
+      "title": "MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula",
+      "url": "http://arxiv.org/abs/2612.39768v1"
+    },
+    {
+      "title": "Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict",
+      "url": "http://arxiv.org/abs/2612.39754v1"
+    },
+    {
+      "title": "New Record Variational Energy Certificate for FeMoCo via an AI-Discovered Orbital Basis",
+      "url": "http://arxiv.org/abs/2612.39749v1"
+    },
+    {
+      "title": "Belief in Hand: Purely Tactile Object Reorientation from Unknown Initial Poses",
+      "url": "http://arxiv.org/abs/2612.39744v1"
+    },
+    {
+      "title": "DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts",
+      "url": "http://arxiv.org/abs/2612.39741v1"
+    },
+    {
+      "title": "The Harness: One Agent Harness for Anything that Acts",
+      "url": "http://arxiv.org/abs/2612.39739v1"
+    },
+    {
+      "title": "Auditing language models trained to deny their behaviors: What statement likelihoods reveal",
+      "url": "http://arxiv.org/abs/2612.39708v1"
+    },
+    {
+      "title": "EditRL: Adapting Coding Agents to Proprietary Code with Static Analysis and Execution Feedback",
+      "url": "http://arxiv.org/abs/2612.39703v1"
+    },
+    {
+      "title": "ResearchTree: Measuring the Research Horizon of Language Models",
+      "url": "http://arxiv.org/abs/2612.39702v1"
+    }
+  ],
+  "producthunt": [
+    {
+      "title": "Axiom MCP",
+      "url": "https://www.producthunt.com/products/axiomhq"
+    },
+    {
+      "title": "YoLearn Live Tutor",
+      "url": "https://www.producthunt.com/products/yolearn-voice-tutor"
+    },
+    {
+      "title": "TraceX",
+      "url": "https://www.producthunt.com/products/tracex"
+    },
+    {
+      "title": "RunEvr Collaborative Boards",
+      "url": "https://www.producthunt.com/products/runevr"
+    },
+    {
+      "title": "Playyy",
+      "url": "https://www.producthunt.com/products/playyy"
+    },
+    {
+      "title": "GentleMail",
+      "url": "https://www.producthunt.com/products/gentlemail"
+    },
+    {
+      "title": "Claude 3D Builds",
+      "url": "https://www.producthunt.com/products/claude"
+    },
+    {
+      "title": "Perplexity Search API",
+      "url": "https://www.producthunt.com/products/perplexity-ai"
+    },
+    {
+      "title": "Pulse Browser",
+      "url": "https://www.producthunt.com/products/rescuetime"
+    },
+    {
+      "title": "Pubbles",
+      "url": "https://www.producthunt.com/products/pubbles"
+    }
+  ],
+  "errors": []
+}

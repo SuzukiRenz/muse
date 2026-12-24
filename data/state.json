@@ -1,5 +1,9 @@
 {
   "kev": [
+    "CVE-2026-156442",
+    "CVE-2026-156441",
+    "CVE-2026-125615",
+    "CVE-2026-144980",
     "CVE-2026-138442",
     "CVE-2026-145459",
     "CVE-2026-152070",
@@ -395,13 +399,12 @@
     "CVE-2025-62221",
     "CVE-2022-37055",
     "CVE-2025-66644",
-    "CVE-2025-55182",
-    "CVE-2021-26828",
-    "CVE-2025-48633",
-    "CVE-2025-48572",
-    "CVE-2021-26829"
+    "CVE-2025-55182"
   ],
   "advisories": [
+    "GHSA-wm65-64rq-rh8r",
+    "GHSA-f37j-mqhm-fvh9",
+    "GHSA-wppr-qmp4-w627",
     "GHSA-4pqj-3c56-5fqq",
     "GHSA-crg9-c62w-j2p5",
     "GHSA-q9j5-4xr6-xqqw",
@@ -498,12 +501,10 @@
     "GHSA-6jjj-57g2-ph6c",
     "GHSA-rfgr-cjwv-66j6",
     "GHSA-9q2g-22gh-hmgg",
-    "GHSA-c59h-fq4p-r36r",
-    "GHSA-pjrx-hg69-69c9",
-    "GHSA-vp5h-xh25-44wf",
-    "GHSA-3jf7-33vc-hgf4"
+    "GHSA-c59h-fq4p-r36r"
   ],
   "breaches": [
+    "StanleyBlackAndDecker",
     "Nestle",
     "Fnatic",
     "BreachForumsBreachedSt",
@@ -802,7 +803,6 @@
     "LeSlipFrancais",
     "GiantTiger",
     "SalvadoranCitizens",
-    "KasperskyClub",
-    "boAt"
+    "KasperskyClub"
   ]
 }

@@ -10,7 +10,7 @@
 公告时，会另开一个 Issue 做升级提醒。
 
 <!-- SECURITY:START -->
-最新一期：[2026-12-23](reports/security/2026-12-23.md)
+最新一期：[2026-12-24](reports/security/2026-12-24.md)
 
 - 🚨 近 7 天 KEV 在野利用漏洞：**15** 个
 - 🔐 近 48 小时 critical / high 公告：**15** 条
@@ -18,6 +18,7 @@
 
 历史简报：
 
+- [2026-12-24](reports/security/2026-12-24.md)
 - [2026-12-23](reports/security/2026-12-23.md)
 <!-- SECURITY:END -->
 
@@ -26,18 +27,19 @@
 GitHub Trending 每日热榜 Top 20。
 
 <!-- TRENDING:START -->
-最新一期：[2026-12-23](reports/trending/2026-12-23.md)
+最新一期：[2026-12-24](reports/trending/2026-12-24.md)
 
 今日 Top 5：
 
-1. [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA)（Python，今日 +2,976）
-2. [google/GNM](https://github.com/google/GNM)（Python，今日 +1,059）
-3. [deepseek-ai/3FS](https://github.com/deepseek-ai/3FS)（C++，今日 +494）
-4. [google/skills](https://github.com/google/skills)（Python，今日 +430）
-5. [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills)（Python，今日 +539）
+1. [mlflow/mlflow](https://github.com/mlflow/mlflow)（Python，今日 +14）
+2. [pydantic/pydantic](https://github.com/pydantic/pydantic)（Python，今日 +34）
+3. [apache/kafka](https://github.com/apache/kafka)（Java，今日 +17）
+4. [solidjs/solid](https://github.com/solidjs/solid)
+5. [sveltejs/svelte](https://github.com/sveltejs/svelte)（JavaScript，今日 +24）
 
 历史热榜：
 
+- [2026-12-24](reports/trending/2026-12-24.md)
 - [2026-12-23](reports/trending/2026-12-23.md)
 <!-- TRENDING:END -->
 
@@ -46,13 +48,14 @@ GitHub Trending 每日热榜 Top 20。
 微博 / 知乎 / B站 / 抖音 / 头条 / 百度 / 澎湃 / IT之家热榜聚合，关键词命中高亮。
 
 <!-- RADAR:START -->
-最新一期：[2026-12-23](reports/radar/2026-12-23.md)
+最新一期：[2026-12-24](reports/radar/2026-12-24.md)
 
 - 🔥 聚合平台：**8** 个
-- 🎯 关键词命中：**7** 条
+- 🎯 关键词命中：**11** 条
 
 历史雷达：
 
+- [2026-12-24](reports/radar/2026-12-24.md)
 - [2026-12-23](reports/radar/2026-12-23.md)
 <!-- RADAR:END -->
 
@@ -61,13 +64,14 @@ GitHub Trending 每日热榜 Top 20。
 Hacker News 头版、HuggingFace 热门模型与每日论文、arXiv cs.AI、Product Hunt 新品。
 
 <!-- AI:START -->
-最新一期：[2026-12-23](reports/ai/2026-12-23.md)
+最新一期：[2026-12-24](reports/ai/2026-12-24.md)
 
 - 🟠 Hacker News 头版：**15** 条
 - 🤗 热门模型：**10** 个 · 每日论文：**10** 篇
 
 历史日报：
 
+- [2026-12-24](reports/ai/2026-12-24.md)
 - [2026-12-23](reports/ai/2026-12-23.md)
 <!-- AI:END -->
 
@@ -76,18 +80,19 @@ Hacker News 头版、HuggingFace 热门模型与每日论文、arXiv cs.AI、Pro
 星标仓库近 7 天发布的新版本汇总。
 
 <!-- RELEASES:START -->
-最新一期：[2026-12-23](reports/releases/2026-12-23.md)
+最新一期：[2026-12-24](reports/releases/2026-12-24.md)
 
-- 📦 近 7 天发新版：**55** 个（星标共 254 个）
+- 📦 近 7 天发新版：**57** 个（星标共 255 个）
 
-- [Renly1994/xiaotang-daozai](https://github.com/Renly1994/xiaotang-daozai/releases/tag/v0.6.80) v0.6.80（2026-12-23）
-- [yizhixiaoheigou/10RemoteHub](https://github.com/yizhixiaoheigou/10RemoteHub/releases/tag/v1.1.4) v1.1.4（2026-12-23）
-- [Kianuni/Erosion-CN](https://github.com/Kianuni/Erosion-CN/releases/tag/v1.0.12) v1.0.12（2026-12-23）
-- [yetone/magpie](https://github.com/yetone/magpie/releases/tag/v0.1.7214) v0.1.7214（2026-12-23）
-- [czg86389-hub/muse2api](https://github.com/czg86389-hub/muse2api/releases/tag/v1.6.19) v1.6.19（2026-12-23）
+- [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta/releases/tag/v0.5.0) v0.5.0（2026-12-24）
+- [aimod-cc/Agent2API](https://github.com/aimod-cc/Agent2API/releases/tag/v3.7.5) v3.7.5（2026-12-24）
+- [Kianuni/Erosion-CN](https://github.com/Kianuni/Erosion-CN/releases/tag/v1.0.18) v1.0.18（2026-12-24）
+- [yetone/magpie](https://github.com/yetone/magpie/releases/tag/v0.1.7386) v0.1.7386（2026-12-24）
+- [LuckyLilliaDev/LuckyLilliaBot](https://github.com/LuckyLilliaDev/LuckyLilliaBot/releases/tag/v9.2.0) v9.2.0（2026-12-24）
 
 历史雷达：
 
+- [2026-12-24](reports/releases/2026-12-24.md)
 - [2026-12-23](reports/releases/2026-12-23.md)
 <!-- RELEASES:END -->
 

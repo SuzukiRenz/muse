@@ -7,6 +7,13 @@
 <language>zh-CN</language>
 <atom:link href="https://suzukirenz.github.io/muse/feeds/trending.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>⭐ GitHub 每日热榜 · 2026-12-24</title>
+<link>https://suzukirenz.github.io/muse/#trending</link>
+<guid isPermaLink="false">muse-trending-2026-12-24</guid>
+<pubDate>Thu, 24 Dec 2026 09:00:00 +0800</pubDate>
+<description>今日 Top 5：mlflow/mlflow（今日 +14）、pydantic/pydantic（今日 +34）、apache/kafka（今日 +17）、solidjs/solid（今日 +）、sveltejs/svelte（今日 +24）</description>
+</item>
+<item>
 <title>⭐ GitHub 每日热榜 · 2026-12-23</title>
 <link>https://suzukirenz.github.io/muse/#trending</link>
 <guid isPermaLink="false">muse-trending-2026-12-23</guid>

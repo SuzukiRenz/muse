@@ -7,6 +7,41 @@
 <language>zh-CN</language>
 <atom:link href="https://suzukirenz.github.io/muse/feed.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>🚨 漏洞与泄露简报 · 2026-12-24</title>
+<link>https://suzukirenz.github.io/muse/#security</link>
+<guid isPermaLink="false">muse-security-2026-12-24</guid>
+<pubDate>Thu, 24 Dec 2026 09:00:00 +0800</pubDate>
+<description>在野利用漏洞 15 个；高危公告 15 条；泄露事件 9 起。重点：Quantum / CatDV（CVE-2026-156442，修复期限 2026-12-26）；Quantum / CatDV（CVE-2026-156441，修复期限 2026-12-26）；Six Apart / Movable Type（CVE-2026-125615，修复期限 2026-12-26）</description>
+</item>
+<item>
+<title>⭐ GitHub 每日热榜 · 2026-12-24</title>
+<link>https://suzukirenz.github.io/muse/#trending</link>
+<guid isPermaLink="false">muse-trending-2026-12-24</guid>
+<pubDate>Thu, 24 Dec 2026 09:00:00 +0800</pubDate>
+<description>今日 Top 5：mlflow/mlflow（今日 +14）、pydantic/pydantic（今日 +34）、apache/kafka（今日 +17）、solidjs/solid（今日 +）、sveltejs/svelte（今日 +24）</description>
+</item>
+<item>
+<title>🔥 全网热点雷达 · 2026-12-24</title>
+<link>https://suzukirenz.github.io/muse/#radar</link>
+<guid isPermaLink="false">muse-radar-2026-12-24</guid>
+<pubDate>Thu, 24 Dec 2026 09:00:00 +0800</pubDate>
+<description>8 个平台热榜，关键词命中 11 条：上海一大学生吐槽同学花 200 美金买 AI 会员一天做完 8 周作业，导致老师拉高评分标准，真的是 AI 的锅吗？；为什么 DeepSeek Harness 热门插件 DSH Go 作者被 GitHub 封号？有解决办法吗？；当答案成为 AI 的参考资料是什么体验？你的「About Me 全网 AI 影响力」报告里有哪些发现？；2026最会用AI的普通人出现了；特朗普：不希望芯片法案威胁美中关系</description>
+</item>
+<item>
+<title>🤖 AI 生态日报 · 2026-12-24</title>
+<link>https://suzukirenz.github.io/muse/#ai</link>
+<guid isPermaLink="false">muse-ai-2026-12-24</guid>
+<pubDate>Thu, 24 Dec 2026 09:00:00 +0800</pubDate>
+<description>HN 头版 15 条、热门模型 10 个、论文 20 篇。HN 第一：Shellvetica</description>
+</item>
+<item>
+<title>📦 星标 Release 雷达 · 2026-12-24</title>
+<link>https://suzukirenz.github.io/muse/#releases</link>
+<guid isPermaLink="false">muse-releases-2026-12-24</guid>
+<pubDate>Thu, 24 Dec 2026 09:00:00 +0800</pubDate>
+<description>近 7 天 57 个星标仓库发新版：wrong-nebula/sculta v0.5.0、aimod-cc/Agent2API v3.7.5、Kianuni/Erosion-CN v1.0.18、yetone/magpie v0.1.7386、LuckyLilliaDev/LuckyLilliaBot v9.2.0</description>
+</item>
+<item>
 <title>🚨 漏洞与泄露简报 · 2026-12-23</title>
 <link>https://suzukirenz.github.io/muse/#security</link>
 <guid isPermaLink="false">muse-security-2026-12-23</guid>
