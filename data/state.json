@@ -504,6 +504,7 @@
     "GHSA-c59h-fq4p-r36r"
   ],
   "breaches": [
+    "CCIJP",
     "StanleyBlackAndDecker",
     "Nestle",
     "Fnatic",
@@ -802,7 +803,6 @@
     "T2",
     "LeSlipFrancais",
     "GiantTiger",
-    "SalvadoranCitizens",
-    "KasperskyClub"
+    "SalvadoranCitizens"
   ]
 }

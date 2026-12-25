@@ -7,6 +7,41 @@
 <language>zh-CN</language>
 <atom:link href="https://suzukirenz.github.io/muse/feed.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>🚨 漏洞与泄露简报 · 2026-12-25</title>
+<link>https://suzukirenz.github.io/muse/#security</link>
+<guid isPermaLink="false">muse-security-2026-12-25</guid>
+<pubDate>Fri, 25 Dec 2026 09:00:00 +0800</pubDate>
+<description>在野利用漏洞 15 个；高危公告 1 条；泄露事件 10 起。重点：Quantum / CatDV（CVE-2026-156442，修复期限 2026-12-26）；Quantum / CatDV（CVE-2026-156441，修复期限 2026-12-26）；Six Apart / Movable Type（CVE-2026-125615，修复期限 2026-12-26）</description>
+</item>
+<item>
+<title>⭐ GitHub 每日热榜 · 2026-12-25</title>
+<link>https://suzukirenz.github.io/muse/#trending</link>
+<guid isPermaLink="false">muse-trending-2026-12-25</guid>
+<pubDate>Fri, 25 Dec 2026 09:00:00 +0800</pubDate>
+<description>今日 Top 5：nextlevelbuilder/ui-ux-pro-max-skill（今日 +1,251）、google-gemini/demolab（今日 +560）、google/skills（今日 +267）、NVIDIA/NOCA（今日 +1,669）、earendil-works/pi（今日 +422）</description>
+</item>
+<item>
+<title>🔥 全网热点雷达 · 2026-12-25</title>
+<link>https://suzukirenz.github.io/muse/#radar</link>
+<guid isPermaLink="false">muse-radar-2026-12-25</guid>
+<pubDate>Fri, 25 Dec 2026 09:00:00 +0800</pubDate>
+<description>8 个平台热榜，关键词命中 5 条：特朗普称不会否决芯片管制法案，此前他表示该法案会引发大规模贸易战，原因有哪些？还可能有什么影响？；同题实测DeepSeek V4.1Flash；影月月晒B站原神数据报告；实测7款国产大模型写年终总结，AI能读懂你的工作吗；招商银行回应网传“招行客户信息被贩卖”：不存在客户信息泄露的情况</description>
+</item>
+<item>
+<title>🤖 AI 生态日报 · 2026-12-25</title>
+<link>https://suzukirenz.github.io/muse/#ai</link>
+<guid isPermaLink="false">muse-ai-2026-12-25</guid>
+<pubDate>Fri, 25 Dec 2026 09:00:00 +0800</pubDate>
+<description>HN 头版 15 条、热门模型 10 个、论文 20 篇。HN 第一：Open-source AI backers are organizing for a Washington fight</description>
+</item>
+<item>
+<title>📦 星标 Release 雷达 · 2026-12-25</title>
+<link>https://suzukirenz.github.io/muse/#releases</link>
+<guid isPermaLink="false">muse-releases-2026-12-25</guid>
+<pubDate>Fri, 25 Dec 2026 09:00:00 +0800</pubDate>
+<description>近 7 天 58 个星标仓库发新版：rociiu/talorys create-talorys@0.6.0、yetone/magpie v0.1.7587、pengchujin/aerial-tv v2.36、robbietilton/Compositor v2.2.1、kittors/CliRelay v0.7.3</description>
+</item>
+<item>
 <title>🚨 漏洞与泄露简报 · 2026-12-24</title>
 <link>https://suzukirenz.github.io/muse/#security</link>
 <guid isPermaLink="false">muse-security-2026-12-24</guid>

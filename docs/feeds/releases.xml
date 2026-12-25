@@ -7,6 +7,13 @@
 <language>zh-CN</language>
 <atom:link href="https://suzukirenz.github.io/muse/feeds/releases.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>📦 星标 Release 雷达 · 2026-12-25</title>
+<link>https://suzukirenz.github.io/muse/#releases</link>
+<guid isPermaLink="false">muse-releases-2026-12-25</guid>
+<pubDate>Fri, 25 Dec 2026 09:00:00 +0800</pubDate>
+<description>近 7 天 58 个星标仓库发新版：rociiu/talorys create-talorys@0.6.0、yetone/magpie v0.1.7587、pengchujin/aerial-tv v2.36、robbietilton/Compositor v2.2.1、kittors/CliRelay v0.7.3</description>
+</item>
+<item>
 <title>📦 星标 Release 雷达 · 2026-12-24</title>
 <link>https://suzukirenz.github.io/muse/#releases</link>
 <guid isPermaLink="false">muse-releases-2026-12-24</guid>

@@ -1,0 +1,500 @@
+{
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25 15:33",
+  "platforms": [
+    {
+      "id": "weibo",
+      "name": "微博热搜",
+      "icon": "🔴",
+      "items": [
+        {
+          "title": "后会友期下期才是真结局",
+          "url": "https://s.weibo.com/weibo?q=%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%E4%B8%8B%E6%9C%9F%E6%89%8D%E6%98%AF%E7%9C%9F%E7%BB%93%E5%B1%80&t=31&band_rank=1&Refer=top",
+          "keywords": []
+        },
+        {
+          "title": "青稚白小纯十指相扣",
+          "url": "https://s.weibo.com/weibo?q=%23%E9%9D%92%E7%A8%9A%E7%99%BD%E5%B0%8F%E7%BA%AF%E5%8D%81%E6%8C%87%E7%9B%B8%E6%89%A3%23&t=31&band_rank=2&Refer=top",
+          "keywords": []
+        },
+        {
+          "title": "扩内需稳就业协同促高质量发展",
+          "url": "https://s.weibo.com/weibo?q=%23%E6%89%A9%E5%86%85%E9%9C%80%E7%A8%B3%E5%B0%B1%E4%B8%9A%E5%8D%8F%E5%90%8C%E4%BF%83%E9%AB%98%E8%B4%A8%E9%87%8F%E5%8F%91%E5%B1%95%23&t=31&band_rank=3&Refer=top",
+          "keywords": []
+        },
+        {
+          "title": "年度报告",
+          "url": "https://s.weibo.com/weibo?q=%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A&t=31&band_rank=4&Refer=top",
+          "keywords": []
+        },
+        {
+          "title": "微博年度报告",
+          "url": "https://s.weibo.com/weibo?q=%E5%BE%AE%E5%8D%9A%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A&t=31&band_rank=5&Refer=top",
+          "keywords": []
+        },
+        {
+          "title": "马天宇张萌居然没和好",
+          "url": "https://s.weibo.com/weibo?q=%23%E9%A9%AC%E5%A4%A9%E5%AE%87%E5%BC%A0%E8%90%8C%E5%B1%85%E7%84%B6%E6%B2%A1%E5%92%8C%E5%A5%BD%23&t=31&band_rank=6&Refer=top",
+          "keywords": []
+        },
+        {
+          "title": "国宝时刻",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%9B%BD%E5%AE%9D%E6%97%B6%E5%88%BB%23&t=31&band_rank=7&Refer=top",
+          "keywords": []
+        },
+        {
+          "title": "后会友期居然只有纯稚和好了",
+          "url": "https://s.weibo.com/weibo?q=%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%E5%B1%85%E7%84%B6%E5%8F%AA%E6%9C%89%E7%BA%AF%E7%A8%9A%E5%92%8C%E5%A5%BD%E4%BA%86&t=31&band_rank=8&Refer=top",
+          "keywords": []
+        },
+        {
+          "title": "做CT摔落身亡15岁少年患恶性淋巴瘤",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%81%9ACT%E6%91%94%E8%90%BD%E8%BA%AB%E4%BA%A115%E5%B2%81%E5%B0%91%E5%B9%B4%E6%82%A3%E6%81%B6%E6%80%A7%E6%B7%8B%E5%B7%B4%E7%98%A4%23&t=31&band_rank=9&Refer=top",
+          "keywords": []
+        },
+        {
+          "title": "王楚然把金晨拉到大家中间",
+          "url": "https://s.weibo.com/weibo?q=%23%E7%8E%8B%E6%A5%9A%E7%84%B6%E6%8A%8A%E9%87%91%E6%99%A8%E6%8B%89%E5%88%B0%E5%A4%A7%E5%AE%B6%E4%B8%AD%E9%97%B4%23&t=31&band_rank=10&Refer=top",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "id": "zhihu",
+      "name": "知乎热榜",
+      "icon": "🔵",
+      "items": [
+        {
+          "title": "机车返厂维修 14 天未解决，张雪当场开除技师，如何看待这一管理方式？",
+          "url": "https://www.zhihu.com/question/2119451837795455154",
+          "keywords": []
+        },
+        {
+          "title": "特朗普称不会否决芯片管制法案，此前他表示该法案会引发大规模贸易战，原因有哪些？还可能有什么影响？",
+          "url": "https://www.zhihu.com/question/2119701216980759875",
+          "keywords": [
+            "芯片"
+          ]
+        },
+        {
+          "title": "杭州小伙花几十元「罩住自己过冬」，用金属架子和透明塑料薄膜自制「保暖房」，保暖性如何？会有安全隐患吗？",
+          "url": "https://www.zhihu.com/question/2115823133701821559",
+          "keywords": []
+        },
+        {
+          "title": "男子订婚后因是试管婴儿遭退婚，试管婴儿会对生育有影响吗？我国法律对婚前需告知的重大疾病是如何界定的？",
+          "url": "https://www.zhihu.com/question/2117402614484689820",
+          "keywords": []
+        },
+        {
+          "title": "男子收 1300 万拆迁款后被抓，羁押 541 天终判无罪，法院瞒着他到村委会宣读道歉公告，该做法合理吗？",
+          "url": "https://www.zhihu.com/question/2117651947624850518",
+          "keywords": []
+        },
+        {
+          "title": "少年做 CT 摔落后身亡，家属质疑医务人员失职导致孩子摔跤并怀疑药物影响，卫健局已介入，如何认定事故责任？",
+          "url": "https://www.zhihu.com/question/2119533660726752234",
+          "keywords": []
+        },
+        {
+          "title": "为什么超级有钱人的衣服，看起来都不贵？",
+          "url": "https://www.zhihu.com/question/597073163",
+          "keywords": []
+        },
+        {
+          "title": "金晨在直播中对着一盘午餐肉说「怎么这么像假的」，这到底是什么意思？",
+          "url": "https://www.zhihu.com/question/2119565665183069793",
+          "keywords": []
+        },
+        {
+          "title": "为什么现在几乎很少听到斜杠青年、交叉学科、复合型人才等话题？",
+          "url": "https://www.zhihu.com/question/2117318878103597724",
+          "keywords": []
+        },
+        {
+          "title": "2026 知乎影视高分榜单发布，你的年度片单有哪些？",
+          "url": "https://www.zhihu.com/parker/campaign/2119075365100508050?zh_hide_nav_bar=true",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "id": "bilibili-hot-search",
+      "name": "B站热搜",
+      "icon": "🩷",
+      "items": [
+        {
+          "title": "同题实测DeepSeek V4.1Flash",
+          "url": "https://search.bilibili.com/all?keyword=%E5%AE%9E%E6%B5%8BDeepSeek%20V4.1Flash",
+          "keywords": [
+            "DeepSeek"
+          ]
+        },
+        {
+          "title": "影月月晒B站原神数据报告",
+          "url": "https://search.bilibili.com/all?keyword=%E5%BD%B1%E6%9C%88%E6%9C%88%E6%99%92B%E7%AB%99%E5%8E%9F%E7%A5%9E%E6%95%B0%E6%8D%AE%E6%8A%A5%E5%91%8A",
+          "keywords": [
+            "原神"
+          ]
+        },
+        {
+          "title": "鞠婧祎B站跨年晚会彩排",
+          "url": "https://search.bilibili.com/all?keyword=%E9%9E%A0%E5%A9%A7%E7%A5%8EB%E7%AB%99%E8%B7%A8%E5%B9%B4%E6%99%9A%E4%BC%9A%E5%BD%A9%E6%8E%92",
+          "keywords": []
+        },
+        {
+          "title": "晓艳魔咒学开课",
+          "url": "https://search.bilibili.com/all?keyword=%E6%99%93%E8%89%B3%E9%AD%94%E5%92%92%E5%AD%A6%E5%BC%80%E8%AF%BE",
+          "keywords": []
+        },
+        {
+          "title": "从五条悟视角看新宿决战",
+          "url": "https://search.bilibili.com/all?keyword=%E4%BB%8E%E4%BA%94%E6%9D%A1%E6%82%9F%E8%A7%86%E8%A7%92%E7%9C%8B%E6%96%B0%E5%AE%BF%E5%86%B3%E6%88%98",
+          "keywords": []
+        },
+        {
+          "title": "李佳航后悔没要陈赫送的电脑",
+          "url": "https://search.bilibili.com/all?keyword=%E6%9D%8E%E4%BD%B3%E8%88%AA%E5%90%8E%E6%82%94%E6%B2%A1%E8%A6%81%E9%99%88%E8%B5%AB%E9%80%81%E7%9A%84%E7%94%B5%E8%84%91",
+          "keywords": []
+        },
+        {
+          "title": "镇魂街项羽压制死神",
+          "url": "https://search.bilibili.com/all?keyword=%E9%95%87%E9%AD%82%E8%A1%97%E9%A1%B9%E7%BE%BD%E5%8E%8B%E5%88%B6%E6%AD%BB%E7%A5%9E",
+          "keywords": []
+        },
+        {
+          "title": "从微表情拆解许飞厉娜告密争议",
+          "url": "https://search.bilibili.com/all?keyword=%E4%BB%8E%E5%BE%AE%E8%A1%A8%E6%83%85%E6%8B%86%E8%A7%A3%E8%AE%B8%E9%A3%9E%E5%8E%89%E5%A8%9C%E5%91%8A%E5%AF%86%E4%BA%89%E8%AE%AE",
+          "keywords": []
+        },
+        {
+          "title": "如何评价BLG与Diable签约",
+          "url": "https://search.bilibili.com/all?keyword=%E5%A6%82%E4%BD%95%E8%AF%84%E4%BB%B7BLG%E4%B8%8EDiable%E7%AD%BE%E7%BA%A6",
+          "keywords": []
+        },
+        {
+          "title": "北民大四学生回应高速救火",
+          "url": "https://search.bilibili.com/all?keyword=%E5%8C%97%E6%B0%91%E5%A4%A7%E5%9B%9B%E5%AD%A6%E7%94%9F%E5%9B%9E%E5%BA%94%E9%AB%98%E9%80%9F%E6%95%91%E7%81%AB",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "id": "douyin",
+      "name": "抖音热点",
+      "icon": "⚫",
+      "items": [
+        {
+          "title": "全网都在找豆包做年度总结",
+          "url": "https://www.douyin.com/hot/2832546",
+          "keywords": []
+        },
+        {
+          "title": "鸣潮二创已经卷到做电影了",
+          "url": "https://www.douyin.com/hot/2832598",
+          "keywords": []
+        },
+        {
+          "title": "平陆运河通航百日亮眼成绩单",
+          "url": "https://www.douyin.com/hot/2833999",
+          "keywords": []
+        },
+        {
+          "title": "全国城市更新项目近4.8万个",
+          "url": "https://www.douyin.com/hot/2831545",
+          "keywords": []
+        },
+        {
+          "title": "北民大四学生回应高速救火",
+          "url": "https://www.douyin.com/hot/2832662",
+          "keywords": []
+        },
+        {
+          "title": "查看你的抖音2026年度回忆",
+          "url": "https://www.douyin.com/hot/2833512",
+          "keywords": []
+        },
+        {
+          "title": "小奶酪甜品节爽吃测评",
+          "url": "https://www.douyin.com/hot/2832366",
+          "keywords": []
+        },
+        {
+          "title": "一颗赤子心去看更大的世界",
+          "url": "https://www.douyin.com/hot/2832010",
+          "keywords": []
+        },
+        {
+          "title": "我的年度美味结算画面",
+          "url": "https://www.douyin.com/hot/2829722",
+          "keywords": []
+        },
+        {
+          "title": "用一篇长文回顾我的2026",
+          "url": "https://www.douyin.com/hot/2833857",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "id": "toutiao",
+      "name": "今日头条",
+      "icon": "📰",
+      "items": [
+        {
+          "title": "京东2026年终奖公告",
+          "url": "https://www.toutiao.com/trending/7723061299647463974/",
+          "keywords": []
+        },
+        {
+          "title": "上海C罗雕像被连夜拆除",
+          "url": "https://www.toutiao.com/trending/7723048594097914394/",
+          "keywords": []
+        },
+        {
+          "title": "通航百日平陆运河综合效应陆续显现",
+          "url": "https://www.toutiao.com/trending/7722843847696351283/",
+          "keywords": []
+        },
+        {
+          "title": "马斯克警告日本正在走向衰亡",
+          "url": "https://www.toutiao.com/trending/7720520432709370419/",
+          "keywords": []
+        },
+        {
+          "title": "美国的出口管制 中国的突破阶梯",
+          "url": "https://www.toutiao.com/trending/7723050508818285066/",
+          "keywords": []
+        },
+        {
+          "title": "马天宇张萌居然没和好",
+          "url": "https://www.toutiao.com/trending/7716828592776367616/",
+          "keywords": []
+        },
+        {
+          "title": "A股距离长牛生态更近一步",
+          "url": "https://www.toutiao.com/trending/7723117344741920283/",
+          "keywords": []
+        },
+        {
+          "title": "把31岁女儿送戒网瘾机构的父亲后悔了",
+          "url": "https://www.toutiao.com/trending/7722739602885394971/",
+          "keywords": []
+        },
+        {
+          "title": "新疆五胞胎时隔77天重返武汉",
+          "url": "https://www.toutiao.com/trending/7723027997267231259/",
+          "keywords": []
+        },
+        {
+          "title": "比亚迪钛7欧盟禁售英国开卖",
+          "url": "https://www.toutiao.com/trending/7722891723986370614/",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "id": "baidu",
+      "name": "百度热搜",
+      "icon": "🔍",
+      "items": [
+        {
+          "title": "研究生培养新方式来了",
+          "url": "https://www.baidu.com/s?wd=%E7%A0%94%E7%A9%B6%E7%94%9F%E5%9F%B9%E5%85%BB%E6%96%B0%E6%96%B9%E5%BC%8F%E6%9D%A5%E4%BA%86",
+          "keywords": []
+        },
+        {
+          "title": "今年最火小生意两个月赚了上千万",
+          "url": "https://www.baidu.com/s?wd=%E4%BB%8A%E5%B9%B4%E6%9C%80%E7%81%AB%E5%B0%8F%E7%94%9F%E6%84%8F%E4%B8%A4%E4%B8%AA%E6%9C%88%E8%B5%9A%E4%BA%86%E4%B8%8A%E5%8D%83%E4%B8%87",
+          "keywords": []
+        },
+        {
+          "title": "城市更新近4.8万个项目落地",
+          "url": "https://www.baidu.com/s?wd=%E5%9F%8E%E5%B8%82%E6%9B%B4%E6%96%B0%E8%BF%914.8%E4%B8%87%E4%B8%AA%E9%A1%B9%E7%9B%AE%E8%90%BD%E5%9C%B0",
+          "keywords": []
+        },
+        {
+          "title": "马斯克：日本正在走向衰亡",
+          "url": "https://www.baidu.com/s?wd=%E9%A9%AC%E6%96%AF%E5%85%8B%EF%BC%9A%E6%97%A5%E6%9C%AC%E6%AD%A3%E5%9C%A8%E8%B5%B0%E5%90%91%E8%A1%B0%E4%BA%A1",
+          "keywords": []
+        },
+        {
+          "title": "医院通报15岁少年做CT摔落后身亡",
+          "url": "https://www.baidu.com/s?wd=%E5%8C%BB%E9%99%A2%E9%80%9A%E6%8A%A515%E5%B2%81%E5%B0%91%E5%B9%B4%E5%81%9ACT%E6%91%94%E8%90%BD%E5%90%8E%E8%BA%AB%E4%BA%A1",
+          "keywords": []
+        },
+        {
+          "title": "骗了700万人的视频 作者被抓了",
+          "url": "https://www.baidu.com/s?wd=%E9%AA%97%E4%BA%86700%E4%B8%87%E4%BA%BA%E7%9A%84%E8%A7%86%E9%A2%91+%E4%BD%9C%E8%80%85%E8%A2%AB%E6%8A%93%E4%BA%86",
+          "keywords": []
+        },
+        {
+          "title": "沈阳保洁大叔被上海冷到 直呼受不了",
+          "url": "https://www.baidu.com/s?wd=%E6%B2%88%E9%98%B3%E4%BF%9D%E6%B4%81%E5%A4%A7%E5%8F%94%E8%A2%AB%E4%B8%8A%E6%B5%B7%E5%86%B7%E5%88%B0+%E7%9B%B4%E5%91%BC%E5%8F%97%E4%B8%8D%E4%BA%86",
+          "keywords": []
+        },
+        {
+          "title": "“电子产品之母”爆发 价格大涨",
+          "url": "https://www.baidu.com/s?wd=%E2%80%9C%E7%94%B5%E5%AD%90%E4%BA%A7%E5%93%81%E4%B9%8B%E6%AF%8D%E2%80%9D%E7%88%86%E5%8F%91+%E4%BB%B7%E6%A0%BC%E5%A4%A7%E6%B6%A8",
+          "keywords": []
+        },
+        {
+          "title": "许飞厉娜不和好",
+          "url": "https://www.baidu.com/s?wd=%E8%AE%B8%E9%A3%9E%E5%8E%89%E5%A8%9C%E4%B8%8D%E5%92%8C%E5%A5%BD",
+          "keywords": []
+        },
+        {
+          "title": "A股收盘：双创指数震荡走低均跌超2%",
+          "url": "https://www.baidu.com/s?wd=A%E8%82%A1%E6%94%B6%E7%9B%98%EF%BC%9A%E5%8F%8C%E5%88%9B%E6%8C%87%E6%95%B0%E9%9C%87%E8%8D%A1%E8%B5%B0%E4%BD%8E%E5%9D%87%E8%B7%8C%E8%B6%852%25",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "id": "thepaper",
+      "name": "澎湃新闻",
+      "icon": "🌊",
+      "items": [
+        {
+          "title": "孟加拉国官宣从中国采购歼-10CE战机，据披露数量为20架",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34777651",
+          "keywords": []
+        },
+        {
+          "title": "一牧场女工的慢性布病之困：不能劳动，却无法认定劳动能力障碍等级",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34778310",
+          "keywords": []
+        },
+        {
+          "title": "实测7款国产大模型写年终总结，AI能读懂你的工作吗",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34592399",
+          "keywords": [
+            "AI",
+            "大模型"
+          ]
+        },
+        {
+          "title": "大江东｜上海出租车新政：如何答好市民、司机的期待？",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34780316",
+          "keywords": []
+        },
+        {
+          "title": "中央纪委国家监委公开通报六起违反中央八项规定精神典型问题",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34777987",
+          "keywords": []
+        },
+        {
+          "title": "研究生考试后窗口期举办招聘会，多所高校呼吁学生不要“一条路走到黑”",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34779579",
+          "keywords": []
+        },
+        {
+          "title": "青海省人大常委会原副主任鸟成云被查，长期在青海工作",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34778499",
+          "keywords": []
+        },
+        {
+          "title": "马上评｜“李乃文在暗示谁”不该是个问题",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34776763",
+          "keywords": []
+        },
+        {
+          "title": "言短意长｜“马车专业刚毕业，汽车已来了”作文题有新意",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34783540",
+          "keywords": []
+        },
+        {
+          "title": "硕博培养新模式！“学位+急需高层次人才培养专项”管理办法来了",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34783298",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "id": "ithome",
+      "name": "IT之家",
+      "icon": "💻",
+      "items": [
+        {
+          "title": "Linux 7.5 内核仅删 67 行冗余代码，AMD Zen 1 至 Zen 4 内存释放最高提速 8%",
+          "url": "https://www.ithome.com/1/047/483.htm",
+          "keywords": []
+        },
+        {
+          "title": "泰坦军团推出“27G2R3”27 英寸显示器：2K 245Hz、白色边框 / 支架，999 元",
+          "url": "https://www.ithome.com/1/047/482.htm",
+          "keywords": []
+        },
+        {
+          "title": "含简体中文，谷歌 Antigravity 应用官宣已支持 30 种语言",
+          "url": "https://www.ithome.com/1/047/481.htm",
+          "keywords": []
+        },
+        {
+          "title": "招商银行回应网传“招行客户信息被贩卖”：不存在客户信息泄露的情况",
+          "url": "https://www.ithome.com/1/047/464.htm",
+          "keywords": [
+            "泄露"
+          ]
+        },
+        {
+          "title": "雷神行业首款 8K 磁轴街机控制器 H50 上架：到手价 499 元，12 月 28 日开售",
+          "url": "https://www.ithome.com/1/047/459.htm",
+          "keywords": []
+        },
+        {
+          "title": "消息称华为 nova 17 View 阔直板手机首批规模预计为 100 万至 200 万台",
+          "url": "https://www.ithome.com/1/047/457.htm",
+          "keywords": []
+        },
+        {
+          "title": "奇瑞 QQ5 官图发布：延续家族式圆润造型设计，车顶配备激光雷达",
+          "url": "https://www.ithome.com/1/047/456.htm",
+          "keywords": []
+        },
+        {
+          "title": "华盛顿大学研发微型直升机：硬币大小、仅重 1 克，载荷却是自重 4 倍",
+          "url": "https://www.ithome.com/1/047/455.htm",
+          "keywords": []
+        },
+        {
+          "title": "理想官宣超充 5C 专属车位近期上线，首批覆盖北上广深等 11 座城市",
+          "url": "https://www.ithome.com/1/047/454.htm",
+          "keywords": []
+        },
+        {
+          "title": "X 平台向一般用户开放文章撰写权限，不再仅限付费会员",
+          "url": "https://www.ithome.com/1/047/453.htm",
+          "keywords": []
+        }
+      ]
+    }
+  ],
+  "keywords": [
+    "绝区零",
+    "原神",
+    "米哈游",
+    "崩坏",
+    "GitHub",
+    "漏洞",
+    "Epic",
+    "英伟达",
+    "NVIDIA",
+    "苹果",
+    "iPhone",
+    "AI",
+    "人工智能",
+    "大模型",
+    "OpenAI",
+    "ChatGPT",
+    "Claude",
+    "Gemini",
+    "DeepSeek",
+    "芯片",
+    "黑客",
+    "泄露",
+    "Steam",
+    "游戏"
+  ],
+  "errors": []
+}
