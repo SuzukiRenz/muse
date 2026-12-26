@@ -7,6 +7,41 @@
 <language>zh-CN</language>
 <atom:link href="https://suzukirenz.github.io/muse/feed.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>🚨 漏洞与泄露简报 · 2026-12-26</title>
+<link>https://suzukirenz.github.io/muse/#security</link>
+<guid isPermaLink="false">muse-security-2026-12-26</guid>
+<pubDate>Sat, 26 Dec 2026 09:00:00 +0800</pubDate>
+<description>在野利用漏洞 6 个；高危公告 0 条；泄露事件 10 起。重点：Quantum / CatDV（CVE-2026-156442，修复期限 2026-12-26）；Quantum / CatDV（CVE-2026-156441，修复期限 2026-12-26）；Six Apart / Movable Type（CVE-2026-125615，修复期限 2026-12-26）</description>
+</item>
+<item>
+<title>⭐ GitHub 每日热榜 · 2026-12-26</title>
+<link>https://suzukirenz.github.io/muse/#trending</link>
+<guid isPermaLink="false">muse-trending-2026-12-26</guid>
+<pubDate>Sat, 26 Dec 2026 09:00:00 +0800</pubDate>
+<description>今日 Top 5：ccch1mneyyy/dsh-Go（今日 +2,375）、google-gemini/demolab（今日 +870）、alibaba/open-code-review（今日 +469）、mlflow/mlflow（今日 +69）、nextlevelbuilder/ui-ux-pro-max-skill（今日 +1,962）</description>
+</item>
+<item>
+<title>🔥 全网热点雷达 · 2026-12-26</title>
+<link>https://suzukirenz.github.io/muse/#radar</link>
+<guid isPermaLink="false">muse-radar-2026-12-26</guid>
+<pubDate>Sat, 26 Dec 2026 09:00:00 +0800</pubDate>
+<description>8 个平台热榜，关键词命中 5 条：美国一AI公司囤了850吨实体书；华谊要拍 AI 电影《持械入唐》，此前已连续 8 年亏损，这样做是出于哪些考量？AI 电影能救华谊吗？；怎么看 OpenAI 首次披露 7 个未发布内部模型，2026 年模型能力指数增量是去年的 2.37 倍？；AI公司满世界抢购二手书；中国AI公司拒绝向Anthropic授权</description>
+</item>
+<item>
+<title>🤖 AI 生态日报 · 2026-12-26</title>
+<link>https://suzukirenz.github.io/muse/#ai</link>
+<guid isPermaLink="false">muse-ai-2026-12-26</guid>
+<pubDate>Sat, 26 Dec 2026 09:00:00 +0800</pubDate>
+<description>HN 头版 15 条、热门模型 10 个、论文 20 篇。HN 第一：Open-source AI backers are organizing for a Washington fight</description>
+</item>
+<item>
+<title>📦 星标 Release 雷达 · 2026-12-26</title>
+<link>https://suzukirenz.github.io/muse/#releases</link>
+<guid isPermaLink="false">muse-releases-2026-12-26</guid>
+<pubDate>Sat, 26 Dec 2026 09:00:00 +0800</pubDate>
+<description>近 7 天 58 个星标仓库发新版：yetone/magpie v0.1.7735、ultraworkers/claw-code v0.1.310、DIYgod/RSSHub v2026.12.26-9025.g8384bad、vastsa/FileCodeBox v2.11.0、GeorgeXie2333/usque-app v0.4.1</description>
+</item>
+<item>
 <title>🚨 漏洞与泄露简报 · 2026-12-25</title>
 <link>https://suzukirenz.github.io/muse/#security</link>
 <guid isPermaLink="false">muse-security-2026-12-25</guid>

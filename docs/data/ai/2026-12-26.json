@@ -1,0 +1,305 @@
+{
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26 15:07",
+  "hn": [
+    {
+      "title": "Open-source AI backers are organizing for a Washington fight",
+      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+      "points": 1912,
+      "comments": 692
+    },
+    {
+      "title": "Freenet 1.0",
+      "url": "https://freenet.org/about/news/freenet-1-0/",
+      "points": 957,
+      "comments": 326
+    },
+    {
+      "title": "The Grug Brained Developer (2022)",
+      "url": "https://grugbrain.dev/",
+      "points": 627,
+      "comments": 199
+    },
+    {
+      "title": "Found a backdoor on my NixOS laptop",
+      "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
+      "points": 558,
+      "comments": 454
+    },
+    {
+      "title": "Inference Cooperative",
+      "url": "https://docs.inference.coop/",
+      "points": 343,
+      "comments": 118
+    },
+    {
+      "title": "Ask HN: What fiction books have you been reading in 2026?",
+      "url": "https://news.ycombinator.com/item?id=51053147",
+      "points": 323,
+      "comments": 530
+    },
+    {
+      "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+      "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+      "points": 316,
+      "comments": 194
+    },
+    {
+      "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+      "url": "https://news.ycombinator.com/item?id=51050528",
+      "points": 288,
+      "comments": 199
+    },
+    {
+      "title": "End of an Era",
+      "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
+      "points": 258,
+      "comments": 225
+    },
+    {
+      "title": "C-Portify: USB-B to USB-C conversion kit",
+      "url": "https://github.com/1c3d1v3r/C-Portify",
+      "points": 187,
+      "comments": 46
+    },
+    {
+      "title": "Challenging projects every programmer should try (2019)",
+      "url": "https://austinhenley.com/blog/challengingprojects.html",
+      "points": 170,
+      "comments": 85
+    },
+    {
+      "title": "Evil Attractor States in LLMs",
+      "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+      "points": 164,
+      "comments": 104
+    },
+    {
+      "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+      "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
+      "points": 164,
+      "comments": 17
+    },
+    {
+      "title": "A proposal for a new KDE design system",
+      "url": "https://thelibre.news/a-proposal-for-a-new-kde-styling-system/",
+      "points": 162,
+      "comments": 89
+    },
+    {
+      "title": "Ladybird 2026.52.0 (alpha); password manager improvements, among others",
+      "url": "https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0",
+      "points": 158,
+      "comments": 57
+    }
+  ],
+  "models": [
+    {
+      "name": "meta-models/Muse-Glimmer-1.5-30B",
+      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+      "downloads": 64525,
+      "likes": 1947,
+      "pipeline": "image-text-to-text"
+    },
+    {
+      "name": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "downloads": 47052,
+      "likes": 2790,
+      "pipeline": "image-text-to-text"
+    },
+    {
+      "name": "zai-org/GLM-5.4",
+      "url": "https://huggingface.co/zai-org/GLM-5.4",
+      "downloads": 9103,
+      "likes": 875,
+      "pipeline": "text-generation"
+    },
+    {
+      "name": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+      "downloads": 18818,
+      "likes": 1101,
+      "pipeline": "text-generation"
+    },
+    {
+      "name": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "downloads": 210061,
+      "likes": 5122,
+      "pipeline": "image-text-to-text"
+    },
+    {
+      "name": "Qwen/Qwen4-35B-A3B",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "downloads": 536454,
+      "likes": 11747,
+      "pipeline": "image-text-to-text"
+    },
+    {
+      "name": "unsloth/Muse-Glimmer-1.5-30B-GGUF",
+      "url": "https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF",
+      "downloads": 3129709,
+      "likes": 969,
+      "pipeline": "image-text-to-text"
+    },
+    {
+      "name": "AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
+      "url": "https://huggingface.co/AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
+      "downloads": 3696798,
+      "likes": 1115,
+      "pipeline": "image-text-to-text"
+    },
+    {
+      "name": "FermionResearch/Neutrino-2",
+      "url": "https://huggingface.co/FermionResearch/Neutrino-2",
+      "downloads": 5666,
+      "likes": 451,
+      "pipeline": "text-generation"
+    },
+    {
+      "name": "apple/FLiTo",
+      "url": "https://huggingface.co/apple/FLiTo",
+      "downloads": 91089,
+      "likes": 1032,
+      "pipeline": "image-to-3d"
+    }
+  ],
+  "papers": [
+    {
+      "title": "PhysBarrier-WM: Division-Free Polytope Control Barriers, Stateless Antithetic Dithering, and Structure-Preserving Online World Models",
+      "url": "https://huggingface.co/papers/2612.41052",
+      "upvotes": 0
+    },
+    {
+      "title": "Knowledge Distillation as Conditional Generation",
+      "url": "https://huggingface.co/papers/2507.14503",
+      "upvotes": 1
+    },
+    {
+      "title": "Adaptive Gradient Descent Breaks the Silver Rate",
+      "url": "https://huggingface.co/papers/2612.38130",
+      "upvotes": 9
+    },
+    {
+      "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+      "url": "https://huggingface.co/papers/2612.41450",
+      "upvotes": 104
+    },
+    {
+      "title": "Reasoning as Alibi: Introspective Blindness and Observer Collapse in Emergent AI Defeat Devices",
+      "url": "https://huggingface.co/papers/2612.34295",
+      "upvotes": 2
+    },
+    {
+      "title": "Language Models as Observers of Their Own Bias",
+      "url": "https://huggingface.co/papers/2612.34280",
+      "upvotes": 3
+    },
+    {
+      "title": "Do LLM Reviewers Favor LLM-Rewritten Papers? Evidence from Neutral and Acceptance-Maximizing Rewrites",
+      "url": "https://huggingface.co/papers/2612.41229",
+      "upvotes": 3
+    },
+    {
+      "title": "World2Code: Rethinking the Role of Video Diffusion in Code World Models",
+      "url": "https://huggingface.co/papers/2612.41084",
+      "upvotes": 2
+    },
+    {
+      "title": "R^2: Geometric Regressors Are Effective Point Cloud Registration Learners",
+      "url": "https://huggingface.co/papers/2612.37025",
+      "upvotes": 1
+    },
+    {
+      "title": "MetaEDA-Bench: Can AI Agents Build the Tools That Design Chips?",
+      "url": "https://huggingface.co/papers/2612.35130",
+      "upvotes": 2
+    }
+  ],
+  "arxiv": [
+    {
+      "title": "WorldShop: Training-Free Scene Editing for Interactive World Models",
+      "url": "http://arxiv.org/abs/2612.41455v1"
+    },
+    {
+      "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
+      "url": "http://arxiv.org/abs/2612.41454v1"
+    },
+    {
+      "title": "Strongly Language-Centric Causal World Models",
+      "url": "http://arxiv.org/abs/2612.41447v1"
+    },
+    {
+      "title": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents",
+      "url": "http://arxiv.org/abs/2612.41437v1"
+    },
+    {
+      "title": "Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure",
+      "url": "http://arxiv.org/abs/2612.41435v1"
+    },
+    {
+      "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
+      "url": "http://arxiv.org/abs/2612.41432v1"
+    },
+    {
+      "title": "MO-GEPA: Pareto-Aware Multi-Objective Search in Reflective Text Evolution",
+      "url": "http://arxiv.org/abs/2612.41428v1"
+    },
+    {
+      "title": "At the Edge of Medical Understanding: Benchmark for Prediction and Insight Generation on Anomalous Cases",
+      "url": "http://arxiv.org/abs/2612.41423v1"
+    },
+    {
+      "title": "Finite Groups have no Nontrivial Periodic Automorphism Towers",
+      "url": "http://arxiv.org/abs/2612.41408v1"
+    },
+    {
+      "title": "Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Loss",
+      "url": "http://arxiv.org/abs/2612.41406v1"
+    }
+  ],
+  "producthunt": [
+    {
+      "title": "Key Weave",
+      "url": "https://www.producthunt.com/products/key-weave"
+    },
+    {
+      "title": "Neutrino-2",
+      "url": "https://www.producthunt.com/products/neutrino-2"
+    },
+    {
+      "title": "Apps in ElevenCreative",
+      "url": "https://www.producthunt.com/products/elevencreative-by-elevenlabs"
+    },
+    {
+      "title": "Airgen",
+      "url": "https://www.producthunt.com/products/airgen"
+    },
+    {
+      "title": "Pushary for Partners",
+      "url": "https://www.producthunt.com/products/pushary"
+    },
+    {
+      "title": "Bun 1.5",
+      "url": "https://www.producthunt.com/products/bun-4"
+    },
+    {
+      "title": "LangChain raven-1",
+      "url": "https://www.producthunt.com/products/langchain"
+    },
+    {
+      "title": "Sound Generation in ChatGPT and Codex",
+      "url": "https://www.producthunt.com/products/chatgpt"
+    },
+    {
+      "title": "Hunted Space 3",
+      "url": "https://www.producthunt.com/products/hunted-space"
+    },
+    {
+      "title": "Creature Lab",
+      "url": "https://www.producthunt.com/products/creature-lab"
+    }
+  ],
+  "errors": []
+}
