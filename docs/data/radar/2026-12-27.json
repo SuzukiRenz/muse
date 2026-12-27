@@ -1,0 +1,505 @@
+{
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27 14:59",
+  "platforms": [
+    {
+      "id": "weibo",
+      "name": "微博热搜",
+      "icon": "🔴",
+      "items": [
+        {
+          "title": "小狗车库被碾死主人称赔钱没多大意义",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%B0%8F%E7%8B%97%E8%BD%A6%E5%BA%93%E8%A2%AB%E7%A2%BE%E6%AD%BB%E4%B8%BB%E4%BA%BA%E7%A7%B0%E8%B5%94%E9%92%B1%E6%B2%A1%E5%A4%9A%E5%A4%A7%E6%84%8F%E4%B9%89%23&t=31&band_rank=1&Refer=top",
+          "keywords": []
+        },
+        {
+          "title": "TES宣布JackeyLove离队",
+          "url": "https://s.weibo.com/weibo?q=%23TES%E5%AE%A3%E5%B8%83JackeyLove%E7%A6%BB%E9%98%9F%23&t=31&band_rank=2&Refer=top",
+          "keywords": []
+        },
+        {
+          "title": "以智能制造激活工业新动能",
+          "url": "https://s.weibo.com/weibo?q=%23%E4%BB%A5%E6%99%BA%E8%83%BD%E5%88%B6%E9%80%A0%E6%BF%80%E6%B4%BB%E5%B7%A5%E4%B8%9A%E6%96%B0%E5%8A%A8%E8%83%BD%23&t=31&band_rank=3&Refer=top",
+          "keywords": []
+        },
+        {
+          "title": "郑合惠子任宥纶吵着吵着亲上了",
+          "url": "https://s.weibo.com/weibo?q=%23%E9%83%91%E5%90%88%E6%83%A0%E5%AD%90%E4%BB%BB%E5%AE%A5%E7%BA%B6%E5%90%B5%E7%9D%80%E5%90%B5%E7%9D%80%E4%BA%B2%E4%B8%8A%E4%BA%86%23&t=31&band_rank=4&Refer=top",
+          "keywords": []
+        },
+        {
+          "title": "马斯克预测2035工作成爱好",
+          "url": "https://s.weibo.com/weibo?q=%E9%A9%AC%E6%96%AF%E5%85%8B%E9%A2%84%E6%B5%8B2035%E5%B7%A5%E4%BD%9C%E6%88%90%E7%88%B1%E5%A5%BD&t=31&band_rank=5&Refer=top",
+          "keywords": []
+        },
+        {
+          "title": "文吉儿嘴型被分析后涨粉4000",
+          "url": "https://s.weibo.com/weibo?q=%E6%96%87%E5%90%89%E5%84%BF%E5%98%B4%E5%9E%8B%E8%A2%AB%E5%88%86%E6%9E%90%E5%90%8E%E6%B6%A8%E7%B2%894000&t=31&band_rank=6&Refer=top",
+          "keywords": []
+        },
+        {
+          "title": "买短途高铁蹭商务座饭将成历史",
+          "url": "https://s.weibo.com/weibo?q=%23%E4%B9%B0%E7%9F%AD%E9%80%94%E9%AB%98%E9%93%81%E8%B9%AD%E5%95%86%E5%8A%A1%E5%BA%A7%E9%A5%AD%E5%B0%86%E6%88%90%E5%8E%86%E5%8F%B2%23&t=31&band_rank=7&Refer=top",
+          "keywords": []
+        },
+        {
+          "title": "百万主播被家暴第二天照样化妆开播",
+          "url": "https://s.weibo.com/weibo?q=%23%E7%99%BE%E4%B8%87%E4%B8%BB%E6%92%AD%E8%A2%AB%E5%AE%B6%E6%9A%B4%E7%AC%AC%E4%BA%8C%E5%A4%A9%E7%85%A7%E6%A0%B7%E5%8C%96%E5%A6%86%E5%BC%80%E6%92%AD%23&t=31&band_rank=8&Refer=top",
+          "keywords": []
+        },
+        {
+          "title": "DeepSeek Harness",
+          "url": "https://s.weibo.com/weibo?q=DeepSeek%20Harness&t=31&band_rank=9&Refer=top",
+          "keywords": [
+            "DeepSeek"
+          ]
+        },
+        {
+          "title": "请原地结婚",
+          "url": "https://s.weibo.com/weibo?q=%E8%AF%B7%E5%8E%9F%E5%9C%B0%E7%BB%93%E5%A9%9A&t=31&band_rank=10&Refer=top",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "id": "zhihu",
+      "name": "知乎热榜",
+      "icon": "🔵",
+      "items": [
+        {
+          "title": "美军军舰被拍到出现在古巴近海，距离海滩约 12 公里，释放了什么信号？美古发生军事冲突的可能性有多大？",
+          "url": "https://www.zhihu.com/question/2120283015544955853",
+          "keywords": []
+        },
+        {
+          "title": "13 岁少年遭 6 名同龄人殴打，警方称视频灭失，两个月后却在同学群传播，派出所是否存在失职？应担哪些责任？",
+          "url": "https://www.zhihu.com/question/2120212078267065143",
+          "keywords": []
+        },
+        {
+          "title": "黑客借助 AI 攻击多家银企直联支付账户，有企业被盗百万元，将造成哪些影响？企业安全防护体系还能应对吗？",
+          "url": "https://www.zhihu.com/question/2120432258137976834",
+          "keywords": [
+            "AI",
+            "黑客"
+          ]
+        },
+        {
+          "title": "上海乘客被上海出租车司机辱骂抢手机，警方已行政立案，司机可能面临哪些处罚？如何真正提升司机服务质量？",
+          "url": "https://www.zhihu.com/question/2120446047357101411",
+          "keywords": []
+        },
+        {
+          "title": "面对美国军事威胁，古巴已进入备战状态，古巴现有军事力量和防御体系能应对来自美国的压力吗？",
+          "url": "https://www.zhihu.com/question/2120468740366262283",
+          "keywords": []
+        },
+        {
+          "title": "怎么看马斯克公开 Grok 训练细节，22 万张 GB300 只需 20 天就能训练 3.6T 模型？",
+          "url": "https://www.zhihu.com/question/2120261892128167228",
+          "keywords": []
+        },
+        {
+          "title": "如何看待前 11 月 20 万元以上汽车品牌销量出炉，小米以 38.79 万辆超过宝马，位居第二，仅次于特斯拉？",
+          "url": "https://www.zhihu.com/question/2119496449226569316",
+          "keywords": []
+        },
+        {
+          "title": "黑豹演员莱蒂希娅·赖特称卧推 130 公斤遭网友质疑，该成绩达成难度有多大？",
+          "url": "https://www.zhihu.com/question/2118048594477462484",
+          "keywords": []
+        },
+        {
+          "title": "哥德巴赫猜想多久会被 AI 解决？",
+          "url": "https://www.zhihu.com/question/2117605299926348266",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "马斯克明年计划采购 2500 亿美元的英伟达芯片，全世界买英伟达都要排队，凭什么他可以大量采购？",
+          "url": "https://www.zhihu.com/question/2119369770411757974",
+          "keywords": [
+            "英伟达",
+            "芯片"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bilibili-hot-search",
+      "name": "B站热搜",
+      "icon": "🩷",
+      "items": [
+        {
+          "title": "TES官宣JackeyLove离队",
+          "url": "https://search.bilibili.com/all?keyword=TES%E5%AE%98%E5%AE%A3JackeyLove%E7%A6%BB%E9%98%9F",
+          "keywords": []
+        },
+        {
+          "title": "Anthropic销毁扫描851吨书",
+          "url": "https://search.bilibili.com/all?keyword=Anthropic%E9%94%80%E6%AF%81%E6%89%AB%E6%8F%8F851%E5%90%A8%E4%B9%A6",
+          "keywords": []
+        },
+        {
+          "title": "国产动画冬季导视上线",
+          "url": "https://search.bilibili.com/all?keyword=%E5%9B%BD%E4%BA%A7%E5%8A%A8%E7%94%BB%E5%86%AC%E5%AD%A3%E5%AF%BC%E8%A7%86%E4%B8%8A%E7%BA%BF",
+          "keywords": []
+        },
+        {
+          "title": "AI攻破终极L猜想的上位成果",
+          "url": "https://search.bilibili.com/all?keyword=AI%E6%94%BB%E7%A0%B4%E7%BB%88%E6%9E%81L%E7%8C%9C%E6%83%B3%E7%9A%84%E4%B8%8A%E4%BD%8D%E6%88%90%E6%9E%9C",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "再看亿遍你的2026年度报告",
+          "url": "https://search.bilibili.com/all?keyword=%E5%86%8D%E7%9C%8B%E4%BA%BF%E9%81%8D%E4%BD%A0%E7%9A%842026%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A",
+          "keywords": []
+        },
+        {
+          "title": "多家中国公司抵制Anthropic",
+          "url": "https://search.bilibili.com/all?keyword=%E5%A4%9A%E5%AE%B6%E4%B8%AD%E5%9B%BD%E5%85%AC%E5%8F%B8%E6%8A%B5%E5%88%B6Anthropic",
+          "keywords": []
+        },
+        {
+          "title": "BLG在B站跨晚会和谁同台",
+          "url": "https://search.bilibili.com/all?keyword=BLG%E5%9C%A8B%E7%AB%99%E8%B7%A8%E6%99%9A%E4%BC%9A%E5%92%8C%E8%B0%81%E5%90%8C%E5%8F%B0",
+          "keywords": []
+        },
+        {
+          "title": "大尊搜魂秦牧遭反噬",
+          "url": "https://search.bilibili.com/all?keyword=%E5%A4%A7%E5%B0%8A%E6%90%9C%E9%AD%82%E7%A7%A6%E7%89%A7%E9%81%AD%E5%8F%8D%E5%99%AC",
+          "keywords": []
+        },
+        {
+          "title": "住进印度真王宫是什么体验",
+          "url": "https://search.bilibili.com/all?keyword=%E4%BD%8F%E8%BF%9B%E5%8D%B0%E5%BA%A6%E7%9C%9F%E7%8E%8B%E5%AE%AB%E6%98%AF%E4%BB%80%E4%B9%88%E4%BD%93%E9%AA%8C",
+          "keywords": []
+        },
+        {
+          "title": "全明星闪身步",
+          "url": "https://search.bilibili.com/all?keyword=%E5%85%A8%E6%98%8E%E6%98%9F%E9%97%AA%E8%BA%AB%E6%AD%A5",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "id": "douyin",
+      "name": "抖音热点",
+      "icon": "⚫",
+      "items": [
+        {
+          "title": "TES官宣JackeyLove离队",
+          "url": "https://www.douyin.com/hot/2838277",
+          "keywords": []
+        },
+        {
+          "title": "俄乌停火结束恢复互袭",
+          "url": "https://www.douyin.com/hot/2838087",
+          "keywords": []
+        },
+        {
+          "title": "2026年世界记住哪些中国词",
+          "url": "https://www.douyin.com/hot/2837394",
+          "keywords": []
+        },
+        {
+          "title": "弗拉格41分率独行侠逆转太阳",
+          "url": "https://www.douyin.com/hot/2838187",
+          "keywords": []
+        },
+        {
+          "title": "交换一个被真心打动的时刻",
+          "url": "https://www.douyin.com/hot/2837124",
+          "keywords": []
+        },
+        {
+          "title": "开拓者队记质疑杨瀚森出场安排",
+          "url": "https://www.douyin.com/hot/2838134",
+          "keywords": []
+        },
+        {
+          "title": "王楚钦梁靖崑2:1胜温瑞博向鹏",
+          "url": "https://www.douyin.com/hot/2837305",
+          "keywords": []
+        },
+        {
+          "title": "捷龙三号海上发射任务圆满成功",
+          "url": "https://www.douyin.com/hot/2837881",
+          "keywords": []
+        },
+        {
+          "title": "王楚钦谈奥运前心路历程",
+          "url": "https://www.douyin.com/hot/2837421",
+          "keywords": []
+        },
+        {
+          "title": "北京首钢128:104胜广东东阳光",
+          "url": "https://www.douyin.com/hot/2837313",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "id": "toutiao",
+      "name": "今日头条",
+      "icon": "📰",
+      "items": [
+        {
+          "title": "幽门螺杆菌致癌量排第一",
+          "url": "https://www.toutiao.com/trending/7723428213858402342/",
+          "keywords": []
+        },
+        {
+          "title": "乌克兰人口较战前减近一半",
+          "url": "https://www.toutiao.com/trending/7723296596590838281/",
+          "keywords": []
+        },
+        {
+          "title": "全国多地消费市场暖意浓",
+          "url": "https://www.toutiao.com/trending/7723384521328197642/",
+          "keywords": []
+        },
+        {
+          "title": "特朗普涉古巴表态遭普京智囊反击",
+          "url": "https://www.toutiao.com/trending/7723031292991864875/",
+          "keywords": []
+        },
+        {
+          "title": "胖东来足金小羊吊坠卖爆了",
+          "url": "https://www.toutiao.com/trending/7723797032611922470/",
+          "keywords": []
+        },
+        {
+          "title": "那英唱了王菲的《主角》",
+          "url": "https://www.toutiao.com/trending/7722659901629202473/",
+          "keywords": []
+        },
+        {
+          "title": "多名美议员警告美政府勿打击古巴",
+          "url": "https://www.toutiao.com/trending/7723459603170460169/",
+          "keywords": []
+        },
+        {
+          "title": "张水华获福州马拉松国内第四",
+          "url": "https://www.toutiao.com/trending/7723390016197640234/",
+          "keywords": []
+        },
+        {
+          "title": "一条跨省地铁线开启双城新生活",
+          "url": "https://www.toutiao.com/trending/7723769031668531763/",
+          "keywords": []
+        },
+        {
+          "title": "古巴国家主席穿军装视察武装力量",
+          "url": "https://www.toutiao.com/trending/7723421056328908842/",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "id": "baidu",
+      "name": "百度热搜",
+      "icon": "🔍",
+      "items": [
+        {
+          "title": "古巴已进入备战状态",
+          "url": "https://www.baidu.com/s?wd=%E5%8F%A4%E5%B7%B4%E5%B7%B2%E8%BF%9B%E5%85%A5%E5%A4%87%E6%88%98%E7%8A%B6%E6%80%81",
+          "keywords": []
+        },
+        {
+          "title": "“我不敢花1000却敢花100个9块9”",
+          "url": "https://www.baidu.com/s?wd=%E2%80%9C%E6%88%91%E4%B8%8D%E6%95%A2%E8%8A%B11000%E5%8D%B4%E6%95%A2%E8%8A%B1100%E4%B8%AA9%E5%9D%979%E2%80%9D",
+          "keywords": []
+        },
+        {
+          "title": "一组数据看2026中国向上的轨迹",
+          "url": "https://www.baidu.com/s?wd=%E4%B8%80%E7%BB%84%E6%95%B0%E6%8D%AE%E7%9C%8B2026%E4%B8%AD%E5%9B%BD%E5%90%91%E4%B8%8A%E7%9A%84%E8%BD%A8%E8%BF%B9",
+          "keywords": []
+        },
+        {
+          "title": "乌军有新兵白发白胡须 穿拖鞋列队",
+          "url": "https://www.baidu.com/s?wd=%E4%B9%8C%E5%86%9B%E6%9C%89%E6%96%B0%E5%85%B5%E7%99%BD%E5%8F%91%E7%99%BD%E8%83%A1%E9%A1%BB+%E7%A9%BF%E6%8B%96%E9%9E%8B%E5%88%97%E9%98%9F",
+          "keywords": []
+        },
+        {
+          "title": "进价381元的羽绒服胖东来仅售399元",
+          "url": "https://www.baidu.com/s?wd=%E8%BF%9B%E4%BB%B7381%E5%85%83%E7%9A%84%E7%BE%BD%E7%BB%92%E6%9C%8D%E8%83%96%E4%B8%9C%E6%9D%A5%E4%BB%85%E5%94%AE399%E5%85%83",
+          "keywords": []
+        },
+        {
+          "title": "男子被十几年好友骗到缅甸被困79天",
+          "url": "https://www.baidu.com/s?wd=%E7%94%B7%E5%AD%90%E8%A2%AB%E5%8D%81%E5%87%A0%E5%B9%B4%E5%A5%BD%E5%8F%8B%E9%AA%97%E5%88%B0%E7%BC%85%E7%94%B8%E8%A2%AB%E5%9B%B079%E5%A4%A9",
+          "keywords": []
+        },
+        {
+          "title": "林俊杰踩空险摔倒 刘德华一把拽住",
+          "url": "https://www.baidu.com/s?wd=%E6%9E%97%E4%BF%8A%E6%9D%B0%E8%B8%A9%E7%A9%BA%E9%99%A9%E6%91%94%E5%80%92+%E5%88%98%E5%BE%B7%E5%8D%8E%E4%B8%80%E6%8A%8A%E6%8B%BD%E4%BD%8F",
+          "keywords": []
+        },
+        {
+          "title": "国家卫健委主任：没想到这句话这么火",
+          "url": "https://www.baidu.com/s?wd=%E5%9B%BD%E5%AE%B6%E5%8D%AB%E5%81%A5%E5%A7%94%E4%B8%BB%E4%BB%BB%EF%BC%9A%E6%B2%A1%E6%83%B3%E5%88%B0%E8%BF%99%E5%8F%A5%E8%AF%9D%E8%BF%99%E4%B9%88%E7%81%AB",
+          "keywords": []
+        },
+        {
+          "title": "打铁花演出演员全身着火跳入湖中",
+          "url": "https://www.baidu.com/s?wd=%E6%89%93%E9%93%81%E8%8A%B1%E6%BC%94%E5%87%BA%E6%BC%94%E5%91%98%E5%85%A8%E8%BA%AB%E7%9D%80%E7%81%AB%E8%B7%B3%E5%85%A5%E6%B9%96%E4%B8%AD",
+          "keywords": []
+        },
+        {
+          "title": "王楚钦走到对面接球",
+          "url": "https://www.baidu.com/s?wd=%E7%8E%8B%E6%A5%9A%E9%92%A6%E8%B5%B0%E5%88%B0%E5%AF%B9%E9%9D%A2%E6%8E%A5%E7%90%83",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "id": "thepaper",
+      "name": "澎湃新闻",
+      "icon": "🌊",
+      "items": [
+        {
+          "title": "澎湃评论部年度策划即将推出｜智慧被反复定义，人在穿过时间",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34792028",
+          "keywords": []
+        },
+        {
+          "title": "沉案有声｜入室抢婴案受害人姜甲儒妈妈：浇灌枯苗，一场余生的修复",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34777148",
+          "keywords": []
+        },
+        {
+          "title": "马上评｜“最帅院士”出圈，不如关注科学本身",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34793164",
+          "keywords": []
+        },
+        {
+          "title": "言短意长丨省厅邀请“渔猎齐哥”座谈，传递开门纳谏诚意",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34793909",
+          "keywords": []
+        },
+        {
+          "title": "美国古巴紧张局势加剧，美军舰现身古巴近海",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34793801",
+          "keywords": []
+        },
+        {
+          "title": "言短意长丨网红“孤独树”被连根拔起，谁该为失序的流量买单？",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34792326",
+          "keywords": []
+        },
+        {
+          "title": "魔都眼｜排队近四小时看朱瞻基真迹，“八大山人”展何以火爆",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34787990",
+          "keywords": []
+        },
+        {
+          "title": "普京签署总统令征兵28.6万人，释放何种信号？",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34793440",
+          "keywords": []
+        },
+        {
+          "title": "维普回应AI生成率检测结果悬殊争议：检测报告仅供参考，不应替代人工判断",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34795804",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "捐给秋霞圃公园的祖传瓷器不见了？官方通报：会同相关部门开展联合调查",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34796367",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "id": "ithome",
+      "name": "IT之家",
+      "icon": "💻",
+      "items": [
+        {
+          "title": "国家统计局：1-11 月份电子行业利润同比增长 1.0 倍",
+          "url": "https://www.ithome.com/1/048/113.htm",
+          "keywords": []
+        },
+        {
+          "title": "达尔优推出暴风 3 V2 头戴式耳机：53mm 振膜、30000mm³ 独立腔体，259 元",
+          "url": "https://www.ithome.com/1/048/112.htm",
+          "keywords": []
+        },
+        {
+          "title": "因存在起火风险，法国雷诺要求超 1100 辆 Alpine A390 汽车停驶",
+          "url": "https://www.ithome.com/1/048/111.htm",
+          "keywords": []
+        },
+        {
+          "title": "华为鸿蒙 PC 开放侧载，《光环：战役进化》《魔兽争霸 3》等经典游戏上线开源软件网站",
+          "url": "https://www.ithome.com/1/048/110.htm",
+          "keywords": [
+            "游戏"
+          ]
+        },
+        {
+          "title": "年发电量约 11.88 亿千瓦时：全球最大盐穴压缩空气储能项目首台机组在我国山东启动成功",
+          "url": "https://www.ithome.com/1/048/109.htm",
+          "keywords": []
+        },
+        {
+          "title": "国家统计局：2026 年 1—11 月份汽车制造业利润总额 3142.1 亿元，同比下降 28.5%",
+          "url": "https://www.ithome.com/1/048/107.htm",
+          "keywords": []
+        },
+        {
+          "title": "AOC 推出“Q27G41HE”27 英寸显示器：2K 210Hz 超频，841 元（国补后 799 元）",
+          "url": "https://www.ithome.com/1/048/106.htm",
+          "keywords": []
+        },
+        {
+          "title": "复刻第五代换电站造型：699 元蔚来推出 250W 多口桌充，5C+1A、自带彩屏、还可联动车模",
+          "url": "https://www.ithome.com/1/048/105.htm",
+          "keywords": []
+        },
+        {
+          "title": "“史上最强荣耀 X 系列”：荣耀 X90 Pro Max 手机定档 1 月 4 日发布",
+          "url": "https://www.ithome.com/1/048/104.htm",
+          "keywords": []
+        },
+        {
+          "title": "奥海推出 170W 带屏充电头：2C+1A、支持 PD 3.2 AVS，369 元",
+          "url": "https://www.ithome.com/1/048/103.htm",
+          "keywords": []
+        }
+      ]
+    }
+  ],
+  "keywords": [
+    "绝区零",
+    "原神",
+    "米哈游",
+    "崩坏",
+    "GitHub",
+    "漏洞",
+    "Epic",
+    "英伟达",
+    "NVIDIA",
+    "苹果",
+    "iPhone",
+    "AI",
+    "人工智能",
+    "大模型",
+    "OpenAI",
+    "ChatGPT",
+    "Claude",
+    "Gemini",
+    "DeepSeek",
+    "芯片",
+    "黑客",
+    "泄露",
+    "Steam",
+    "游戏"
+  ],
+  "errors": []
+}

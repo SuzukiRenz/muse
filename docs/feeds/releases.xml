@@ -7,6 +7,13 @@
 <language>zh-CN</language>
 <atom:link href="https://suzukirenz.github.io/muse/feeds/releases.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>📦 星标 Release 雷达 · 2026-12-27</title>
+<link>https://suzukirenz.github.io/muse/#releases</link>
+<guid isPermaLink="false">muse-releases-2026-12-27</guid>
+<pubDate>Sun, 27 Dec 2026 09:00:00 +0800</pubDate>
+<description>近 7 天 59 个星标仓库发新版：yetone/magpie v0.1.7835、pengchujin/aerial-tv v2.37、ultraworkers/claw-code v0.1.334、thedotmack/claude-mem v17.21.0、aimod-cc/Agent2API v3.7.6</description>
+</item>
+<item>
 <title>📦 星标 Release 雷达 · 2026-12-26</title>
 <link>https://suzukirenz.github.io/muse/#releases</link>
 <guid isPermaLink="false">muse-releases-2026-12-26</guid>
