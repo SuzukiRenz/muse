@@ -10,7 +10,7 @@
 公告时，会另开一个 Issue 做升级提醒。
 
 <!-- SECURITY:START -->
-最新一期：[2026-12-27](reports/security/2026-12-27.md)
+最新一期：[2026-12-28](reports/security/2026-12-28.md)
 
 - 🚨 近 7 天 KEV 在野利用漏洞：**6** 个
 - 🔐 近 48 小时 critical / high 公告：**0** 条
@@ -18,6 +18,7 @@
 
 历史简报：
 
+- [2026-12-28](reports/security/2026-12-28.md)
 - [2026-12-27](reports/security/2026-12-27.md)
 - [2026-12-26](reports/security/2026-12-26.md)
 - [2026-12-25](reports/security/2026-12-25.md)
@@ -30,18 +31,19 @@
 GitHub Trending 每日热榜 Top 20。
 
 <!-- TRENDING:START -->
-最新一期：[2026-12-27](reports/trending/2026-12-27.md)
+最新一期：[2026-12-28](reports/trending/2026-12-28.md)
 
 今日 Top 5：
 
-1. [Thysrael/Horizon](https://github.com/Thysrael/Horizon)（Python，今日 +1,276）
-2. [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge)（Python，今日 +512）
-3. [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)（Python，今日 +1,299）
-4. [google/or-tools](https://github.com/google/or-tools)（C++，今日 +207）
-5. [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer)（Python，今日 +1,380）
+1. [Thysrael/Horizon](https://github.com/Thysrael/Horizon)（Python，今日 +1,579）
+2. [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge)（Python，今日 +770）
+3. [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach)（Python，今日 +1,913）
+4. [sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills)（Python，今日 +675）
+5. [google/or-tools](https://github.com/google/or-tools)（C++，今日 +649）
 
 历史热榜：
 
+- [2026-12-28](reports/trending/2026-12-28.md)
 - [2026-12-27](reports/trending/2026-12-27.md)
 - [2026-12-26](reports/trending/2026-12-26.md)
 - [2026-12-25](reports/trending/2026-12-25.md)
@@ -54,13 +56,14 @@ GitHub Trending 每日热榜 Top 20。
 微博 / 知乎 / B站 / 抖音 / 头条 / 百度 / 澎湃 / IT之家热榜聚合，关键词命中高亮。
 
 <!-- RADAR:START -->
-最新一期：[2026-12-27](reports/radar/2026-12-27.md)
+最新一期：[2026-12-28](reports/radar/2026-12-28.md)
 
 - 🔥 聚合平台：**8** 个
-- 🎯 关键词命中：**7** 条
+- 🎯 关键词命中：**8** 条
 
 历史雷达：
 
+- [2026-12-28](reports/radar/2026-12-28.md)
 - [2026-12-27](reports/radar/2026-12-27.md)
 - [2026-12-26](reports/radar/2026-12-26.md)
 - [2026-12-25](reports/radar/2026-12-25.md)
@@ -73,13 +76,14 @@ GitHub Trending 每日热榜 Top 20。
 Hacker News 头版、HuggingFace 热门模型与每日论文、arXiv cs.AI、Product Hunt 新品。
 
 <!-- AI:START -->
-最新一期：[2026-12-27](reports/ai/2026-12-27.md)
+最新一期：[2026-12-28](reports/ai/2026-12-28.md)
 
 - 🟠 Hacker News 头版：**15** 条
 - 🤗 热门模型：**10** 个 · 每日论文：**10** 篇
 
 历史日报：
 
+- [2026-12-28](reports/ai/2026-12-28.md)
 - [2026-12-27](reports/ai/2026-12-27.md)
 - [2026-12-26](reports/ai/2026-12-26.md)
 - [2026-12-25](reports/ai/2026-12-25.md)
@@ -92,18 +96,19 @@ Hacker News 头版、HuggingFace 热门模型与每日论文、arXiv cs.AI、Pro
 星标仓库近 7 天发布的新版本汇总。
 
 <!-- RELEASES:START -->
-最新一期：[2026-12-27](reports/releases/2026-12-27.md)
+最新一期：[2026-12-28](reports/releases/2026-12-28.md)
 
-- 📦 近 7 天发新版：**59** 个（星标共 255 个）
+- 📦 近 7 天发新版：**60** 个（星标共 255 个）
 
-- [yetone/magpie](https://github.com/yetone/magpie/releases/tag/v0.1.7835) v0.1.7835（2026-12-27）
-- [pengchujin/aerial-tv](https://github.com/pengchujin/aerial-tv/releases/tag/v2.37) v2.37（2026-12-27）
-- [ultraworkers/claw-code](https://github.com/ultraworkers/claw-code/releases/tag/v0.1.334) v0.1.334（2026-12-27）
-- [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem/releases/tag/v17.21.0) v17.21.0（2026-12-27）
-- [aimod-cc/Agent2API](https://github.com/aimod-cc/Agent2API/releases/tag/v3.7.6) v3.7.6（2026-12-26）
+- [Minireel/HGhub](https://github.com/Minireel/HGhub/releases/tag/v0.0.12) v0.0.12（2026-12-28）
+- [yetone/magpie](https://github.com/yetone/magpie/releases/tag/v0.1.7906) v0.1.7906（2026-12-28）
+- [pengchujin/aerial-tv](https://github.com/pengchujin/aerial-tv/releases/tag/v2.38) v2.38（2026-12-28）
+- [longbridge/gpui-kit](https://github.com/longbridge/gpui-kit/releases/tag/v1.2.0) v1.2.0（2026-12-28）
+- [Thysrael/Horizon](https://github.com/Thysrael/Horizon/releases/tag/v2.1.0) v2.1.0（2026-12-28）
 
 历史雷达：
 
+- [2026-12-28](reports/releases/2026-12-28.md)
 - [2026-12-27](reports/releases/2026-12-27.md)
 - [2026-12-26](reports/releases/2026-12-26.md)
 - [2026-12-25](reports/releases/2026-12-25.md)

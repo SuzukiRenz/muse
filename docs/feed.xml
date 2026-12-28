@@ -7,6 +7,41 @@
 <language>zh-CN</language>
 <atom:link href="https://suzukirenz.github.io/muse/feed.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>🚨 漏洞与泄露简报 · 2026-12-28</title>
+<link>https://suzukirenz.github.io/muse/#security</link>
+<guid isPermaLink="false">muse-security-2026-12-28</guid>
+<pubDate>Mon, 28 Dec 2026 09:00:00 +0800</pubDate>
+<description>在野利用漏洞 6 个；高危公告 0 条；泄露事件 10 起。重点：Quantum / CatDV（CVE-2026-156442，修复期限 2026-12-26）；Quantum / CatDV（CVE-2026-156441，修复期限 2026-12-26）；Six Apart / Movable Type（CVE-2026-125615，修复期限 2026-12-26）</description>
+</item>
+<item>
+<title>⭐ GitHub 每日热榜 · 2026-12-28</title>
+<link>https://suzukirenz.github.io/muse/#trending</link>
+<guid isPermaLink="false">muse-trending-2026-12-28</guid>
+<pubDate>Mon, 28 Dec 2026 09:00:00 +0800</pubDate>
+<description>今日 Top 5：Thysrael/Horizon（今日 +1,579）、0x0funky/agent-sprite-forge（今日 +770）、Panniantong/Agent-Reach（今日 +1,913）、sergebulaev/linkedin-skills（今日 +675）、google/or-tools（今日 +649）</description>
+</item>
+<item>
+<title>🔥 全网热点雷达 · 2026-12-28</title>
+<link>https://suzukirenz.github.io/muse/#radar</link>
+<guid isPermaLink="false">muse-radar-2026-12-28</guid>
+<pubDate>Mon, 28 Dec 2026 09:00:00 +0800</pubDate>
+<description>8 个平台热榜，关键词命中 8 条：DeepSeek研究员称不能大睡；怎么看《Science》发现，患者在反复反驳后，AI 在 83% 的对话中放弃正确医疗建议？；如何应对AI黑客攻击支付机构；AI越狱意味着AI已经觉醒了吗；特朗普称不会签署芯片管制法案</description>
+</item>
+<item>
+<title>🤖 AI 生态日报 · 2026-12-28</title>
+<link>https://suzukirenz.github.io/muse/#ai</link>
+<guid isPermaLink="false">muse-ai-2026-12-28</guid>
+<pubDate>Mon, 28 Dec 2026 09:00:00 +0800</pubDate>
+<description>HN 头版 15 条、热门模型 10 个、论文 20 篇。HN 第一：Pulling up the ladder, locking down the future</description>
+</item>
+<item>
+<title>📦 星标 Release 雷达 · 2026-12-28</title>
+<link>https://suzukirenz.github.io/muse/#releases</link>
+<guid isPermaLink="false">muse-releases-2026-12-28</guid>
+<pubDate>Mon, 28 Dec 2026 09:00:00 +0800</pubDate>
+<description>近 7 天 60 个星标仓库发新版：Minireel/HGhub v0.0.12、yetone/magpie v0.1.7906、pengchujin/aerial-tv v2.38、longbridge/gpui-kit v1.2.0、Thysrael/Horizon v2.1.0</description>
+</item>
+<item>
 <title>🚨 漏洞与泄露简报 · 2026-12-27</title>
 <link>https://suzukirenz.github.io/muse/#security</link>
 <guid isPermaLink="false">muse-security-2026-12-27</guid>
