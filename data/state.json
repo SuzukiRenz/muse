@@ -1,5 +1,8 @@
 {
   "kev": [
+    "CVE-2026-152654",
+    "CVE-2026-139968",
+    "CVE-2026-155261",
     "CVE-2026-156442",
     "CVE-2026-156441",
     "CVE-2026-125615",
@@ -396,12 +399,26 @@
     "CVE-2025-14174",
     "CVE-2025-58360",
     "CVE-2025-6218",
-    "CVE-2025-62221",
-    "CVE-2022-37055",
-    "CVE-2025-66644",
-    "CVE-2025-55182"
+    "CVE-2025-62221"
   ],
   "advisories": [
+    "GHSA-j9p8-jr9h-jf4f",
+    "GHSA-9qhm-wq3j-j774",
+    "GHSA-q5xr-2c22-5qfr",
+    "GHSA-cr65-7wx4-q5vw",
+    "GHSA-98gj-8653-gqjx",
+    "GHSA-h42g-x9f9-rgvr",
+    "GHSA-v27q-xm59-5w47",
+    "GHSA-9q7f-p82q-6r7x",
+    "GHSA-x376-cmxx-85c7",
+    "GHSA-6x7h-hm8p-xch9",
+    "GHSA-jpf2-wjmq-x6cf",
+    "GHSA-9p8q-vwgp-hx32",
+    "GHSA-5xh9-366r-7965",
+    "GHSA-3rhv-q43w-vpjg",
+    "GHSA-jj96-5xwq-j8mx",
+    "GHSA-8vcw-c7rf-mfwq",
+    "GHSA-4f24-j528-49r3",
     "GHSA-wm65-64rq-rh8r",
     "GHSA-f37j-mqhm-fvh9",
     "GHSA-wppr-qmp4-w627",
@@ -484,26 +501,11 @@
     "GHSA-gwfx-7pfc-xg68",
     "GHSA-7574-87vg-px7c",
     "GHSA-m257-f4fp-gr9f",
-    "GHSA-w2xj-4v44-6rqr",
-    "GHSA-fv8q-rwj8-2c55",
-    "GHSA-5948-5q78-cvg6",
-    "GHSA-w8m6-r35w-9xrq",
-    "GHSA-x786-6gw9-p85p",
-    "GHSA-v8x5-rchq-jr47",
-    "GHSA-fr98-mjq9-7jmj",
-    "GHSA-rhpm-4qpj-gpx6",
-    "GHSA-wh4w-qw73-cw25",
-    "GHSA-qc22-rmgc-vg94",
-    "GHSA-v267-gpq6-pvhv",
-    "GHSA-984c-w4rc-mv87",
-    "GHSA-jrxx-w2m8-5hf5",
-    "GHSA-p4f5-76q4-ffq7",
-    "GHSA-6jjj-57g2-ph6c",
-    "GHSA-rfgr-cjwv-66j6",
-    "GHSA-9q2g-22gh-hmgg",
-    "GHSA-c59h-fq4p-r36r"
+    "GHSA-w2xj-4v44-6rqr"
   ],
   "breaches": [
+    "LeakedCx",
+    "MR",
     "CCIJP",
     "StanleyBlackAndDecker",
     "Nestle",
@@ -801,8 +803,6 @@
     "MovieBoxPro",
     "PipingRock",
     "T2",
-    "LeSlipFrancais",
-    "GiantTiger",
-    "SalvadoranCitizens"
+    "LeSlipFrancais"
   ]
 }

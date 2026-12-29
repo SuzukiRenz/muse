@@ -1,0 +1,305 @@
+{
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29 16:00",
+  "hn": [
+    {
+      "title": "Time to DeClaude",
+      "url": "https://de-claude.net/",
+      "points": 1608,
+      "comments": 362
+    },
+    {
+      "title": "US launches airstrikes on Cuba",
+      "url": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1",
+      "points": 1025,
+      "comments": 2156
+    },
+    {
+      "title": "Check if Claude Desktop's hidden device check ran on your computer",
+      "url": "https://github.com/LayoutXML/Umber-Finch-check",
+      "points": 911,
+      "comments": 317
+    },
+    {
+      "title": "Claymation with Three.js",
+      "url": "https://github.com/fournarin/claymation",
+      "points": 791,
+      "comments": 136
+    },
+    {
+      "title": "Linux man-pages are no longer maintained due to lack of funding",
+      "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
+      "points": 758,
+      "comments": 359
+    },
+    {
+      "title": "Major breach of Ansible's official registry",
+      "url": "https://lava.security/blog/ansible-galaxy-compromise",
+      "points": 541,
+      "comments": 139
+    },
+    {
+      "title": "The Mind of a DeepSeek Engineer",
+      "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+      "points": 516,
+      "comments": 261
+    },
+    {
+      "title": "Removing a fraud prevention test from Claude",
+      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "points": 449,
+      "comments": 310
+    },
+    {
+      "title": "What will enter the public domain in 2027?",
+      "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
+      "points": 426,
+      "comments": 123
+    },
+    {
+      "title": "Every \"rogue AI\" incident was prompted to go rogue",
+      "url": "https://emeraldbook.org/news/dec-2526-2/",
+      "points": 277,
+      "comments": 140
+    },
+    {
+      "title": "QBasically",
+      "url": "https://www.qbasically.com/",
+      "points": 255,
+      "comments": 99
+    },
+    {
+      "title": "The recovery of the Morris Worm's original source code, after 38 years",
+      "url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
+      "points": 194,
+      "comments": 39
+    },
+    {
+      "title": "Humane",
+      "url": "https://www.yanirnulman.com/humane",
+      "points": 182,
+      "comments": 72
+    },
+    {
+      "title": "Mosquito biting preferences at a large music festival",
+      "url": "https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014875",
+      "points": 178,
+      "comments": 99
+    },
+    {
+      "title": "OpenRouter for Uncensored Models",
+      "url": "https://openuncensored.com",
+      "points": 173,
+      "comments": 77
+    }
+  ],
+  "models": [
+    {
+      "name": "TelegramMessenger/TinyASR",
+      "url": "https://huggingface.co/TelegramMessenger/TinyASR",
+      "downloads": 0,
+      "likes": 1266,
+      "pipeline": "automatic-speech-recognition"
+    },
+    {
+      "name": "zai-org/GLM-5.4",
+      "url": "https://huggingface.co/zai-org/GLM-5.4",
+      "downloads": 16497,
+      "likes": 1253,
+      "pipeline": "text-generation"
+    },
+    {
+      "name": "meta-models/Muse-Glimmer-1.5-30B",
+      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+      "downloads": 90848,
+      "likes": 2322,
+      "pipeline": "image-text-to-text"
+    },
+    {
+      "name": "FermionResearch/Neutrino-2",
+      "url": "https://huggingface.co/FermionResearch/Neutrino-2",
+      "downloads": 14797,
+      "likes": 751,
+      "pipeline": "text-generation"
+    },
+    {
+      "name": "Qwen/Qwen4-35B-A3B",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "downloads": 582664,
+      "likes": 12199,
+      "pipeline": "image-text-to-text"
+    },
+    {
+      "name": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "downloads": 55069,
+      "likes": 3109,
+      "pipeline": "image-text-to-text"
+    },
+    {
+      "name": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "downloads": 246100,
+      "likes": 5486,
+      "pipeline": "image-text-to-text"
+    },
+    {
+      "name": "neuphonic/neutts-mini-1",
+      "url": "https://huggingface.co/neuphonic/neutts-mini-1",
+      "downloads": 11747,
+      "likes": 644,
+      "pipeline": "text-to-speech"
+    },
+    {
+      "name": "inclusionAI/Ling-3.3-flash",
+      "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+      "downloads": 4141,
+      "likes": 548,
+      "pipeline": "image-text-to-text"
+    },
+    {
+      "name": "tencent/Hy4.1-flash",
+      "url": "https://huggingface.co/tencent/Hy4.1-flash",
+      "downloads": 7959,
+      "likes": 547,
+      "pipeline": "image-text-to-text"
+    }
+  ],
+  "papers": [
+    {
+      "title": "ReDAPT: Recurrent Depth Adaptation for Large Reasoning Models",
+      "url": "https://huggingface.co/papers/2612.44397",
+      "upvotes": 0
+    },
+    {
+      "title": "Real-Time Computer Use Agents with Asymmetric Self-Play",
+      "url": "https://huggingface.co/papers/2612.41976",
+      "upvotes": 4
+    },
+    {
+      "title": "TouchOrPose: Auditing Whether Vision-to-Touch Models See Force or Only Hand Pose",
+      "url": "https://huggingface.co/papers/2612.44071",
+      "upvotes": 0
+    },
+    {
+      "title": "Team Agents for Multi-User Collaboration: Coordination Mechanisms and Governance",
+      "url": "https://huggingface.co/papers/2612.42483",
+      "upvotes": 4
+    },
+    {
+      "title": "Improving Generalist Policies via Contrastive Flow at Test-Time",
+      "url": "https://huggingface.co/papers/2612.27445",
+      "upvotes": 5
+    },
+    {
+      "title": "Unsupervised Joint Segmentation and Decipherment of Substitution Ciphers",
+      "url": "https://huggingface.co/papers/2612.38874",
+      "upvotes": 1
+    },
+    {
+      "title": "Code2World2Action: Code-Guided World Action Models",
+      "url": "https://huggingface.co/papers/2612.42338",
+      "upvotes": 2
+    },
+    {
+      "title": "Chronicle: A Unified Data, Post-Training, and Evaluation Framework for Real-Time Dual-Brain Voice Agents",
+      "url": "https://huggingface.co/papers/2612.41890",
+      "upvotes": 7
+    },
+    {
+      "title": "TerraWeld: Persistent 3D Worlds from Imperfect Generated Views",
+      "url": "https://huggingface.co/papers/2612.42213",
+      "upvotes": 14
+    },
+    {
+      "title": "Product Error Networks: A Deep Learning Framework for Probabilistic Bias Correction of Radar Rainfall Errors across CONUS",
+      "url": "https://huggingface.co/papers/2612.40160",
+      "upvotes": 1
+    }
+  ],
+  "arxiv": [
+    {
+      "title": "Internet of Artifacts: An Artifact-Centric Paradigm for Networked Autonomous AI Systems",
+      "url": "http://arxiv.org/abs/2612.44684v1"
+    },
+    {
+      "title": "Reduced DM-RS Overhead in 6G NTNs with EP2D Channel Prediction",
+      "url": "http://arxiv.org/abs/2612.44678v1"
+    },
+    {
+      "title": "ModuleFit: Preserving Module Composition in Model Merge",
+      "url": "http://arxiv.org/abs/2612.44671v1"
+    },
+    {
+      "title": "Go-MLLM-Bench: Perception, Decisions, and State Updates in $19\\times 19$ Go",
+      "url": "http://arxiv.org/abs/2612.44651v1"
+    },
+    {
+      "title": "Suppression or Relocation? Safe-Anchored Relocation for LLM Unlearning",
+      "url": "http://arxiv.org/abs/2612.44629v1"
+    },
+    {
+      "title": "GoodRUA: A Practical Recipe for Efficient Post-Training of Robot-Use Agents",
+      "url": "http://arxiv.org/abs/2612.44628v1"
+    },
+    {
+      "title": "Where Should This Agent Go? Path-Directed Testing for LLM Agent Execution",
+      "url": "http://arxiv.org/abs/2612.44623v1"
+    },
+    {
+      "title": "Inverse Forcing for World Action Modeling",
+      "url": "http://arxiv.org/abs/2612.44619v1"
+    },
+    {
+      "title": "PrivRepair: Defending LLM Agents against Privacy Leakage in Multi-Skill Workflows via Task-Aware Bidirectional Tracing and Repair",
+      "url": "http://arxiv.org/abs/2612.44616v1"
+    },
+    {
+      "title": "GameLoop: Recurrent Decision Model for Real-Time Visual Game Control",
+      "url": "http://arxiv.org/abs/2612.44595v1"
+    }
+  ],
+  "producthunt": [
+    {
+      "title": "AIWriteBook",
+      "url": "https://www.producthunt.com/products/aiwritebook"
+    },
+    {
+      "title": "World Model for Agentic Commerce",
+      "url": "https://www.producthunt.com/products/gordon-world-model"
+    },
+    {
+      "title": "AI Engineering from Scratch",
+      "url": "https://www.producthunt.com/products/ai-engineering-from-scratch"
+    },
+    {
+      "title": "ZigZag",
+      "url": "https://www.producthunt.com/products/zigzag-28f0d01e-cc3f-4e24-86c9-e98fb61b37df"
+    },
+    {
+      "title": "Lanes by Polylane",
+      "url": "https://www.producthunt.com/products/polylane"
+    },
+    {
+      "title": "Willow Notetaker for iOS",
+      "url": "https://www.producthunt.com/products/willow-voice"
+    },
+    {
+      "title": "Conjuro",
+      "url": "https://www.producthunt.com/products/conjuro"
+    },
+    {
+      "title": "NotClass",
+      "url": "https://www.producthunt.com/products/notclass"
+    },
+    {
+      "title": "Claude Cross-Project Messaging",
+      "url": "https://www.producthunt.com/products/claude"
+    },
+    {
+      "title": "Grind",
+      "url": "https://www.producthunt.com/products/grind-4"
+    }
+  ],
+  "errors": []
+}

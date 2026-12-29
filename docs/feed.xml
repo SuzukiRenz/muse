@@ -7,6 +7,41 @@
 <language>zh-CN</language>
 <atom:link href="https://suzukirenz.github.io/muse/feed.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>🚨 漏洞与泄露简报 · 2026-12-29</title>
+<link>https://suzukirenz.github.io/muse/#security</link>
+<guid isPermaLink="false">muse-security-2026-12-29</guid>
+<pubDate>Tue, 29 Dec 2026 09:00:00 +0800</pubDate>
+<description>在野利用漏洞 9 个；高危公告 7 条；泄露事件 10 起。重点：SonicWall / SMA1000 Appliances（CVE-2026-152654，修复期限 2026-12-31）；Six Apart / Movable Type（CVE-2026-139968，修复期限 2026-12-31）；Rocket Software / Rocket Terminal Emulator（CVE-2026-155261，修复期限 2026-12-31）</description>
+</item>
+<item>
+<title>⭐ GitHub 每日热榜 · 2026-12-29</title>
+<link>https://suzukirenz.github.io/muse/#trending</link>
+<guid isPermaLink="false">muse-trending-2026-12-29</guid>
+<pubDate>Tue, 29 Dec 2026 09:00:00 +0800</pubDate>
+<description>今日 Top 5：0x0funky/agent-sprite-forge（今日 +1,492）、Thysrael/Horizon（今日 +1,853）、thisnick/agent-wechat（今日 +841）、BitterSecurity/Decepticon（今日 +1,546）、NVIDIA/warp（今日 +680）</description>
+</item>
+<item>
+<title>🔥 全网热点雷达 · 2026-12-29</title>
+<link>https://suzukirenz.github.io/muse/#radar</link>
+<guid isPermaLink="false">muse-radar-2026-12-29</guid>
+<pubDate>Tue, 29 Dec 2026 09:00:00 +0800</pubDate>
+<description>8 个平台热榜，关键词命中 10 条：DeepSeek崩了；摩尔线程创始人称中美AI算力1比7；如何看待全球大模型周调用量 TOP5 中国占四席且 DeepSeek 过半，说明国产模型已经赢在使用量了吗？；Claude被曝偷偷扫描用户电脑；原神冰之女皇动画MV</description>
+</item>
+<item>
+<title>🤖 AI 生态日报 · 2026-12-29</title>
+<link>https://suzukirenz.github.io/muse/#ai</link>
+<guid isPermaLink="false">muse-ai-2026-12-29</guid>
+<pubDate>Tue, 29 Dec 2026 09:00:00 +0800</pubDate>
+<description>HN 头版 15 条、热门模型 10 个、论文 20 篇。HN 第一：Time to DeClaude</description>
+</item>
+<item>
+<title>📦 星标 Release 雷达 · 2026-12-29</title>
+<link>https://suzukirenz.github.io/muse/#releases</link>
+<guid isPermaLink="false">muse-releases-2026-12-29</guid>
+<pubDate>Tue, 29 Dec 2026 09:00:00 +0800</pubDate>
+<description>近 7 天 60 个星标仓库发新版：aimod-cc/Agent2API v3.7.8、yetone/magpie v0.1.7961、BigPizzaV3/CodexPlusPlus v2.9.26、kittors/CliRelay v0.7.11、thedotmack/claude-mem v18.1.0</description>
+</item>
+<item>
 <title>🚨 漏洞与泄露简报 · 2026-12-28</title>
 <link>https://suzukirenz.github.io/muse/#security</link>
 <guid isPermaLink="false">muse-security-2026-12-28</guid>
