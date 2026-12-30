@@ -1,0 +1,495 @@
+{
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30 15:47",
+  "platforms": [
+    {
+      "id": "weibo",
+      "name": "微博热搜",
+      "icon": "🔴",
+      "items": [
+        {
+          "title": "多国提醒民众备现金",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%A4%9A%E5%9B%BD%E6%8F%90%E9%86%92%E6%B0%91%E4%BC%97%E5%A4%87%E7%8E%B0%E9%87%91%23&t=31&band_rank=1&Refer=top",
+          "keywords": []
+        },
+        {
+          "title": "央视跨年阵容官宣",
+          "url": "https://s.weibo.com/weibo?q=%E5%A4%AE%E8%A7%86%E8%B7%A8%E5%B9%B4%E9%98%B5%E5%AE%B9%E5%AE%98%E5%AE%A3&t=31&band_rank=2&Refer=top",
+          "keywords": []
+        },
+        {
+          "title": "china热词照见开放中国",
+          "url": "https://s.weibo.com/weibo?q=%23china%E7%83%AD%E8%AF%8D%E7%85%A7%E8%A7%81%E5%BC%80%E6%94%BE%E4%B8%AD%E5%9B%BD%23&t=31&band_rank=3&Refer=top",
+          "keywords": []
+        },
+        {
+          "title": "沈腾贾冰早就提醒金晨祸从口出",
+          "url": "https://s.weibo.com/weibo?q=%23%E6%B2%88%E8%85%BE%E8%B4%BE%E5%86%B0%E6%97%A9%E5%B0%B1%E6%8F%90%E9%86%92%E9%87%91%E6%99%A8%E7%A5%B8%E4%BB%8E%E5%8F%A3%E5%87%BA%23&t=31&band_rank=4&Refer=top",
+          "keywords": []
+        },
+        {
+          "title": "白虎宫百万吞咽功能受损",
+          "url": "https://s.weibo.com/weibo?q=%23%E7%99%BD%E8%99%8E%E5%AE%AB%E7%99%BE%E4%B8%87%E5%90%9E%E5%92%BD%E5%8A%9F%E8%83%BD%E5%8F%97%E6%8D%9F%23&t=31&band_rank=5&Refer=top",
+          "keywords": []
+        },
+        {
+          "title": "李嘉格与男友领证",
+          "url": "https://s.weibo.com/weibo?q=%23%E6%9D%8E%E5%98%89%E6%A0%BC%E4%B8%8E%E7%94%B7%E5%8F%8B%E9%A2%86%E8%AF%81%23&t=31&band_rank=6&Refer=top",
+          "keywords": []
+        },
+        {
+          "title": "中美日韩APP下载量排名变化",
+          "url": "https://s.weibo.com/weibo?q=%E4%B8%AD%E7%BE%8E%E6%97%A5%E9%9F%A9APP%E4%B8%8B%E8%BD%BD%E9%87%8F%E6%8E%92%E5%90%8D%E5%8F%98%E5%8C%96&t=31&band_rank=7&Refer=top",
+          "keywords": []
+        },
+        {
+          "title": "纯稚ID被改成陈礼根张庆波",
+          "url": "https://s.weibo.com/weibo?q=%E7%BA%AF%E7%A8%9AID%E8%A2%AB%E6%94%B9%E6%88%90%E9%99%88%E7%A4%BC%E6%A0%B9%E5%BC%A0%E5%BA%86%E6%B3%A2&t=31&band_rank=8&Refer=top",
+          "keywords": []
+        },
+        {
+          "title": "詹姆斯因浓眉拒绝勇士",
+          "url": "https://s.weibo.com/weibo?q=%23%E8%A9%B9%E5%A7%86%E6%96%AF%E5%9B%A0%E6%B5%93%E7%9C%89%E6%8B%92%E7%BB%9D%E5%8B%87%E5%A3%AB%23&t=31&band_rank=9&Refer=top",
+          "keywords": []
+        },
+        {
+          "title": "全球程序员反击Anthropic",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%85%A8%E7%90%83%E7%A8%8B%E5%BA%8F%E5%91%98%E5%8F%8D%E5%87%BBAnthropic%23&t=31&band_rank=10&Refer=top",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "id": "zhihu",
+      "name": "知乎热榜",
+      "icon": "🔵",
+      "items": [
+        {
+          "title": "南京警方回应「南大碎尸案」仍在持续盯办，30 年命案积案通常如何「盯办」？还有哪些破案突破口？",
+          "url": "https://www.zhihu.com/question/2121323967889928382",
+          "keywords": []
+        },
+        {
+          "title": "2027 年数码国补退出，会对数码消费市场产生怎样的影响？",
+          "url": "https://www.zhihu.com/question/2121358134929273312",
+          "keywords": []
+        },
+        {
+          "title": "如何看待北大院士团队 Nature 子刊论文 11285 个数据可被随机数生成器逐值复现？",
+          "url": "https://www.zhihu.com/question/2120573827080115328",
+          "keywords": []
+        },
+        {
+          "title": "鸿门宴上樊哙生吃了一个彘肩（猪前腿），为何没有感染细菌寄生虫等？",
+          "url": "https://www.zhihu.com/question/267314352",
+          "keywords": []
+        },
+        {
+          "title": "如何看待小明剑魔起诉前房管荔花猫一审判决被驳回全部请求，法院认定「明狗」与「炫狗」均属玩梗调侃？",
+          "url": "https://www.zhihu.com/question/2121179904939258085",
+          "keywords": []
+        },
+        {
+          "title": "消息称中国大银行明年拟增加网络安全支出，工农建将提高约 10-15%，这笔投入能解决安全问题吗？",
+          "url": "https://www.zhihu.com/question/2120984940494037844",
+          "keywords": []
+        },
+        {
+          "title": "字节跳动禁止员工从事经营性求职辅导活动，包括收费帮人改简历、指导投递等，公司有权限制员工干这些事吗？",
+          "url": "https://www.zhihu.com/question/2121286323097034814",
+          "keywords": []
+        },
+        {
+          "title": "「最快女教师」韦洁婷福州马拉松再次击败张水华，如何评价本场比赛二人的表现？",
+          "url": "https://www.zhihu.com/question/2120525179017246596",
+          "keywords": []
+        },
+        {
+          "title": "当上领导之后，你们是不是也逐渐会发现，必须得去为难员工才可以？",
+          "url": "https://www.zhihu.com/question/2120135802193823565",
+          "keywords": []
+        },
+        {
+          "title": "给所有有趣灵魂的年终礼物——2026 你不可错过的热榜时刻",
+          "url": "https://www.zhihu.com/parker/campaign/2113292914147317218?zh_hide_nav_bar=true",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "id": "bilibili-hot-search",
+      "name": "B站热搜",
+      "icon": "🩷",
+      "items": [
+        {
+          "title": "西安WE vs 深圳DYG KPL",
+          "url": "https://search.bilibili.com/all?keyword=%E8%A5%BF%E5%AE%89WE%20%E6%B7%B1%E5%9C%B3DYG",
+          "keywords": []
+        },
+        {
+          "title": "周杰伦新年单曲MV上线",
+          "url": "https://search.bilibili.com/all?keyword=%E5%91%A8%E6%9D%B0%E4%BC%A6%E6%96%B0%E5%B9%B4%E5%8D%95%E6%9B%B2MV%E4%B8%8A%E7%BA%BF",
+          "keywords": []
+        },
+        {
+          "title": "弗雷尔卓德民谣为何引热议",
+          "url": "https://search.bilibili.com/all?keyword=%E5%BC%97%E9%9B%B7%E5%B0%94%E5%8D%93%E5%BE%B7%E6%B0%91%E8%B0%A3%E4%B8%BA%E4%BD%95%E5%BC%95%E7%83%AD%E8%AE%AE",
+          "keywords": []
+        },
+        {
+          "title": "詹姆斯上演空接背扣",
+          "url": "https://search.bilibili.com/all?keyword=%E8%A9%B9%E5%A7%86%E6%96%AF%E4%B8%8A%E6%BC%94%E7%A9%BA%E6%8E%A5%E8%83%8C%E6%89%A3",
+          "keywords": []
+        },
+        {
+          "title": "终极三国B站开播",
+          "url": "https://search.bilibili.com/all?keyword=%E7%BB%88%E6%9E%81%E4%B8%89%E5%9B%BDB%E7%AB%99%E5%BC%80%E6%92%AD",
+          "keywords": []
+        },
+        {
+          "title": "新华社驻外记者的2026",
+          "url": "https://search.bilibili.com/all?keyword=%E6%96%B0%E5%8D%8E%E7%A4%BE%E9%A9%BB%E5%A4%96%E8%AE%B0%E8%80%85%E7%9A%842026",
+          "keywords": []
+        },
+        {
+          "title": "CS2年度UP主TOP50数据雷达图",
+          "url": "https://search.bilibili.com/all?keyword=CS2%E5%B9%B4%E5%BA%A6UP%E4%B8%BBTOP50%E6%95%B0%E6%8D%AE%E9%9B%B7%E8%BE%BE%E5%9B%BE",
+          "keywords": []
+        },
+        {
+          "title": "欣小萌再战东北洗浴文化",
+          "url": "https://search.bilibili.com/all?keyword=%E6%AC%A3%E5%B0%8F%E8%90%8C%E5%86%8D%E6%88%98%E4%B8%9C%E5%8C%97%E6%B4%97%E6%B5%B4%E6%96%87%E5%8C%96",
+          "keywords": []
+        },
+        {
+          "title": "GG vs MRC IVL秋季赛",
+          "url": "https://search.bilibili.com/all?keyword=IVL%E7%A7%8B%E5%AD%A3%E8%B5%9B",
+          "keywords": []
+        },
+        {
+          "title": "埃及UP主怎么看替法老疼的人",
+          "url": "https://search.bilibili.com/all?keyword=%E5%9F%83%E5%8F%8AUP%E4%B8%BB%E6%80%8E%E4%B9%88%E7%9C%8B%E6%9B%BF%E6%B3%95%E8%80%81%E7%96%BC%E7%9A%84%E4%BA%BA",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "id": "douyin",
+      "name": "抖音热点",
+      "icon": "⚫",
+      "items": [
+        {
+          "title": "追梦结束14年勇士生涯",
+          "url": "https://www.douyin.com/hot/2844693",
+          "keywords": []
+        },
+        {
+          "title": "湖人主场大胜火箭",
+          "url": "https://www.douyin.com/hot/2845731",
+          "keywords": []
+        },
+        {
+          "title": "我国财政金融促内需组合拳来了",
+          "url": "https://www.douyin.com/hot/2845899",
+          "keywords": []
+        },
+        {
+          "title": "明年哪些消费能享“国补”",
+          "url": "https://www.douyin.com/hot/2844333",
+          "keywords": []
+        },
+        {
+          "title": "浓眉加盟勇士",
+          "url": "https://www.douyin.com/hot/2844498",
+          "keywords": []
+        },
+        {
+          "title": "小蛋糕才是糕手跨年硬通货",
+          "url": "https://www.douyin.com/hot/2843597",
+          "keywords": []
+        },
+        {
+          "title": "吃上懒羊羊同款青草蛋糕",
+          "url": "https://www.douyin.com/hot/2844417",
+          "keywords": []
+        },
+        {
+          "title": "古巴驻华大使感谢中方支持",
+          "url": "https://www.douyin.com/hot/2844863",
+          "keywords": []
+        },
+        {
+          "title": "年末将至请健康请幸福请顺利",
+          "url": "https://www.douyin.com/hot/2843933",
+          "keywords": []
+        },
+        {
+          "title": "大使看中国山海共赴约",
+          "url": "https://www.douyin.com/hot/2845017",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "id": "toutiao",
+      "name": "今日头条",
+      "icon": "📰",
+      "items": [
+        {
+          "title": "人社部明确2027年工资发放要求",
+          "url": "https://www.toutiao.com/trending/7722066651323269683/",
+          "keywords": []
+        },
+        {
+          "title": "美国与古巴代表安理会上激烈交锋",
+          "url": "https://www.toutiao.com/trending/7724885055327617546/",
+          "keywords": []
+        },
+        {
+          "title": "数说中国经济新动能",
+          "url": "https://www.toutiao.com/trending/7724586456421023773/",
+          "keywords": []
+        },
+        {
+          "title": "多国提醒民众备些现金",
+          "url": "https://www.toutiao.com/trending/7724216252604268607/",
+          "keywords": []
+        },
+        {
+          "title": "特朗普为何觉得对古巴行动能成功",
+          "url": "https://www.toutiao.com/trending/7724935059894963762/",
+          "keywords": []
+        },
+        {
+          "title": "华为今年销售收入预计超1万亿",
+          "url": "https://www.toutiao.com/trending/7724914848399625771/",
+          "keywords": []
+        },
+        {
+          "title": "詹姆斯刷新最年长三双纪录",
+          "url": "https://www.toutiao.com/trending/7724956598766846502/",
+          "keywords": []
+        },
+        {
+          "title": "古巴驻华大使谈美袭击中文说了6个字",
+          "url": "https://www.toutiao.com/trending/7724368550223396918/",
+          "keywords": []
+        },
+        {
+          "title": "英雄城南昌今年除夕为中国“守岁”",
+          "url": "https://www.toutiao.com/trending/7724623813254038025/",
+          "keywords": []
+        },
+        {
+          "title": "英伟达新模型有多厉害",
+          "url": "https://www.toutiao.com/trending/7724877326953562650/",
+          "keywords": [
+            "英伟达"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "baidu",
+      "name": "百度热搜",
+      "icon": "🔍",
+      "items": [
+        {
+          "title": "古巴驻华大使谈美袭击用中文说6个字",
+          "url": "https://www.baidu.com/s?wd=%E5%8F%A4%E5%B7%B4%E9%A9%BB%E5%8D%8E%E5%A4%A7%E4%BD%BF%E8%B0%88%E7%BE%8E%E8%A2%AD%E5%87%BB%E7%94%A8%E4%B8%AD%E6%96%87%E8%AF%B46%E4%B8%AA%E5%AD%97",
+          "keywords": []
+        },
+        {
+          "title": "用8元电话套餐怎么成了“低端客户”",
+          "url": "https://www.baidu.com/s?wd=%E7%94%A88%E5%85%83%E7%94%B5%E8%AF%9D%E5%A5%97%E9%A4%90%E6%80%8E%E4%B9%88%E6%88%90%E4%BA%86%E2%80%9C%E4%BD%8E%E7%AB%AF%E5%AE%A2%E6%88%B7%E2%80%9D",
+          "keywords": []
+        },
+        {
+          "title": "从有房住到住好房",
+          "url": "https://www.baidu.com/s?wd=%E4%BB%8E%E6%9C%89%E6%88%BF%E4%BD%8F%E5%88%B0%E4%BD%8F%E5%A5%BD%E6%88%BF",
+          "keywords": []
+        },
+        {
+          "title": "美国打古巴为什么日元先崩了",
+          "url": "https://www.baidu.com/s?wd=%E7%BE%8E%E5%9B%BD%E6%89%93%E5%8F%A4%E5%B7%B4%E4%B8%BA%E4%BB%80%E4%B9%88%E6%97%A5%E5%85%83%E5%85%88%E5%B4%A9%E4%BA%86",
+          "keywords": []
+        },
+        {
+          "title": "可能再也没有罚酒三杯了",
+          "url": "https://www.baidu.com/s?wd=%E5%8F%AF%E8%83%BD%E5%86%8D%E4%B9%9F%E6%B2%A1%E6%9C%89%E7%BD%9A%E9%85%92%E4%B8%89%E6%9D%AF%E4%BA%86",
+          "keywords": []
+        },
+        {
+          "title": "热搜年度报告回望2026",
+          "url": "https://www.baidu.com/s?wd=%E7%83%AD%E6%90%9C%E5%B9%B4%E5%BA%A6%E6%8A%A5%E5%91%8A%E5%9B%9E%E6%9C%9B2026",
+          "keywords": []
+        },
+        {
+          "title": "多国提醒民众备些现金",
+          "url": "https://www.baidu.com/s?wd=%E5%A4%9A%E5%9B%BD%E6%8F%90%E9%86%92%E6%B0%91%E4%BC%97%E5%A4%87%E4%BA%9B%E7%8E%B0%E9%87%91",
+          "keywords": []
+        },
+        {
+          "title": "三毛演员孟智超自曝负债四五十万",
+          "url": "https://www.baidu.com/s?wd=%E4%B8%89%E6%AF%9B%E6%BC%94%E5%91%98%E5%AD%9F%E6%99%BA%E8%B6%85%E8%87%AA%E6%9B%9D%E8%B4%9F%E5%80%BA%E5%9B%9B%E4%BA%94%E5%8D%81%E4%B8%87",
+          "keywords": []
+        },
+        {
+          "title": "2027年员工工资发放时间规定",
+          "url": "https://www.baidu.com/s?wd=2027%E5%B9%B4%E5%91%98%E5%B7%A5%E5%B7%A5%E8%B5%84%E5%8F%91%E6%94%BE%E6%97%B6%E9%97%B4%E8%A7%84%E5%AE%9A",
+          "keywords": []
+        },
+        {
+          "title": "民办幼儿园关了 公办园怎么接住孩子",
+          "url": "https://www.baidu.com/s?wd=%E6%B0%91%E5%8A%9E%E5%B9%BC%E5%84%BF%E5%9B%AD%E5%85%B3%E4%BA%86+%E5%85%AC%E5%8A%9E%E5%9B%AD%E6%80%8E%E4%B9%88%E6%8E%A5%E4%BD%8F%E5%AD%A9%E5%AD%90",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "id": "thepaper",
+      "name": "澎湃新闻",
+      "icon": "🌊",
+      "items": [
+        {
+          "title": "国务院国资委就健全中央企业常态化稳市机制答问",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34810247",
+          "keywords": []
+        },
+        {
+          "title": "言短意长丨档案查不到，不能又让群众自证“我妈是我妈”",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34810710",
+          "keywords": []
+        },
+        {
+          "title": "澎湃早晚报·年终呈现丨2026，时代近景与我们的生活",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34766787",
+          "keywords": []
+        },
+        {
+          "title": "剧版《哈利·波特》上线即陷争议：看或不看，成了一道“道德消费”题",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34808997",
+          "keywords": []
+        },
+        {
+          "title": "外交部：美方应立即停止对古巴的军事行动，停止一切形式的胁迫施压",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34808505",
+          "keywords": []
+        },
+        {
+          "title": "南京警方：“南大碎尸案”仍在持续盯办中",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34810159",
+          "keywords": []
+        },
+        {
+          "title": "逝者｜谭秦东离世：生命脆弱，我们曾经彼此温暖",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34808932",
+          "keywords": []
+        },
+        {
+          "title": "2026年度图片｜我们度过了怎样的一年③：水火未退",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34769070",
+          "keywords": []
+        },
+        {
+          "title": "澎湃评论年终策划︱在答案过剩的年代，保留思考的耐心",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34801875",
+          "keywords": []
+        },
+        {
+          "title": "国际观察丨美国“有限打击”古巴的考量与困境",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34812015",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "id": "ithome",
+      "name": "IT之家",
+      "icon": "💻",
+      "items": [
+        {
+          "title": "国产刻蚀再提速：中微公司 Nanova ICP 设备全球出货突破 2000 个反应腔",
+          "url": "https://www.ithome.com/1/049/802.htm",
+          "keywords": []
+        },
+        {
+          "title": "万志强回应魅族 23 手机“缺席”：资源缺口实在差太远，应该是无缘进入实施",
+          "url": "https://www.ithome.com/1/049/801.htm",
+          "keywords": []
+        },
+        {
+          "title": "网友称“借 3.5 万还款 4.2 万”，美图秀秀回应金融产品已于 5 月全部下架",
+          "url": "https://www.ithome.com/1/049/800.htm",
+          "keywords": []
+        },
+        {
+          "title": "刚道歉删完追踪程序，Claude 桌面版又被抓包暗藏两套“监控脚本”",
+          "url": "https://www.ithome.com/1/049/799.htm",
+          "keywords": [
+            "Claude"
+          ]
+        },
+        {
+          "title": "韩国拟强制车企每年接受网络安全事后审查，车主篡改汽车软件最高判 10 年",
+          "url": "https://www.ithome.com/1/049/798.htm",
+          "keywords": []
+        },
+        {
+          "title": "蔚来公布两期 NOMI 相关知识产权侵权案件进展：两家企业被罚款、赔偿",
+          "url": "https://www.ithome.com/1/049/769.htm",
+          "keywords": []
+        },
+        {
+          "title": "告别打开延迟，微软明年原生重构 Win11 开始菜单",
+          "url": "https://www.ithome.com/1/049/767.htm",
+          "keywords": []
+        },
+        {
+          "title": "国补取消后的第一波新机引热议：荣耀、华为、vivo、iQOO、小米 REDMI 在列",
+          "url": "https://www.ithome.com/1/049/764.htm",
+          "keywords": []
+        },
+        {
+          "title": "樟宜机场、银行、博彩公司接连中招，新加坡遭遇大规模 AI 辅助网络攻击",
+          "url": "https://www.ithome.com/1/049/748.htm",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "2027 年元旦档新片预售票房破亿",
+          "url": "https://www.ithome.com/1/049/746.htm",
+          "keywords": []
+        }
+      ]
+    }
+  ],
+  "keywords": [
+    "绝区零",
+    "原神",
+    "米哈游",
+    "崩坏",
+    "GitHub",
+    "漏洞",
+    "Epic",
+    "英伟达",
+    "NVIDIA",
+    "苹果",
+    "iPhone",
+    "AI",
+    "人工智能",
+    "大模型",
+    "OpenAI",
+    "ChatGPT",
+    "Claude",
+    "Gemini",
+    "DeepSeek",
+    "芯片",
+    "黑客",
+    "泄露",
+    "Steam",
+    "游戏"
+  ],
+  "errors": []
+}

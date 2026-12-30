@@ -7,6 +7,13 @@
 <language>zh-CN</language>
 <atom:link href="https://suzukirenz.github.io/muse/feeds/security.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>🚨 漏洞与泄露简报 · 2026-12-30</title>
+<link>https://suzukirenz.github.io/muse/#security</link>
+<guid isPermaLink="false">muse-security-2026-12-30</guid>
+<pubDate>Wed, 30 Dec 2026 09:00:00 +0800</pubDate>
+<description>在野利用漏洞 11 个；高危公告 15 条；泄露事件 10 起。重点：Validator / Nu.Validator（CVE-2026-161211，修复期限 2027-01-01）；pluginsGLPI / GenericObject（CVE-2026-52728，修复期限 2027-01-01）；GLPI Project / Teclib / GLPI（CVE-2020-15175，修复期限 2027-01-01）</description>
+</item>
+<item>
 <title>🚨 漏洞与泄露简报 · 2026-12-29</title>
 <link>https://suzukirenz.github.io/muse/#security</link>
 <guid isPermaLink="false">muse-security-2026-12-29</guid>
