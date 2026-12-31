@@ -1,0 +1,528 @@
+{
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31 15:50",
+  "kev": [
+    {
+      "cve": "CVE-2026-107105",
+      "vendor": "Trellix",
+      "product": "Trellix HX Console",
+      "name": "Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+      "added": "2026-12-30",
+      "due": "2027-01-02",
+      "ransomware": "Unknown",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "is_new": true
+    },
+    {
+      "cve": "CVE-2026-149566",
+      "vendor": "Broadcom",
+      "product": "VMware vCenter",
+      "name": "Broadcom VMware vCenter OS Command Injection Vulnerability",
+      "added": "2026-12-30",
+      "due": "2027-01-02",
+      "ransomware": "Unknown",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "is_new": true
+    },
+    {
+      "cve": "CVE-2026-13403",
+      "vendor": "Trellix",
+      "product": "Trellix HX Console",
+      "name": "Trellix HX Console Server-Side Request Forgery Vulnerability",
+      "added": "2026-12-30",
+      "due": "2027-01-02",
+      "ransomware": "Unknown",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "is_new": true
+    },
+    {
+      "cve": "CVE-2026-107101",
+      "vendor": "Trellix",
+      "product": "Trellix HX Console",
+      "name": "Trellix HX Console Authentication Bypass by Spoofing Vulnerability",
+      "added": "2026-12-30",
+      "due": "2027-01-02",
+      "ransomware": "Unknown",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "is_new": true
+    },
+    {
+      "cve": "CVE-2026-94182",
+      "vendor": "PaperCut",
+      "product": "PaperCut NG/MF",
+      "name": "PaperCut NG/MF Weak Authentication Vulnerability",
+      "added": "2026-12-30",
+      "due": "2027-01-02",
+      "ransomware": "Unknown",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "is_new": true
+    },
+    {
+      "cve": "CVE-2026-160616",
+      "vendor": "PaperCut",
+      "product": "PaperCut NG/MF",
+      "name": "PaperCut NG/MF Insufficient Granularity of Access Control Vulnerability",
+      "added": "2026-12-30",
+      "due": "2027-01-13",
+      "ransomware": "Unknown",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "is_new": true
+    },
+    {
+      "cve": "CVE-2026-160618",
+      "vendor": "PaperCut",
+      "product": "NG/MF",
+      "name": "PaperCut MF External Control of File Name or Path Vulnerability",
+      "added": "2026-12-30",
+      "due": "2027-01-13",
+      "ransomware": "Unknown",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "is_new": true
+    },
+    {
+      "cve": "CVE-2026-160619",
+      "vendor": "PaperCut",
+      "product": "MF",
+      "name": "PaperCut MF Deserialization of Untrusted Data Vulnerability",
+      "added": "2026-12-30",
+      "due": "2027-01-02",
+      "ransomware": "Unknown",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "is_new": true
+    },
+    {
+      "cve": "CVE-2026-161211",
+      "vendor": "Validator",
+      "product": "Nu.Validator",
+      "name": "Validator Nu.Validator Improper Control of Generation of Code Vulnerability",
+      "added": "2026-12-29",
+      "due": "2027-01-01",
+      "ransomware": "Unknown",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "is_new": false
+    },
+    {
+      "cve": "CVE-2026-52728",
+      "vendor": "pluginsGLPI",
+      "product": "GenericObject",
+      "name": "pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability",
+      "added": "2026-12-29",
+      "due": "2027-01-01",
+      "ransomware": "Unknown",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "is_new": false
+    },
+    {
+      "cve": "CVE-2020-15175",
+      "vendor": "GLPI Project / Teclib",
+      "product": "GLPI",
+      "name": "Teclib GLPI Files or Directories Accessible to External Parties Vulnerability",
+      "added": "2026-12-29",
+      "due": "2027-01-01",
+      "ransomware": "Unknown",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "is_new": false
+    },
+    {
+      "cve": "CVE-2026-149358",
+      "vendor": "CAREL",
+      "product": "boss Supervisors",
+      "name": "CAREL boss Supervisors Use of Weak Credentials Vulnerability",
+      "added": "2026-12-29",
+      "due": "2027-01-01",
+      "ransomware": "Unknown",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "is_new": false
+    },
+    {
+      "cve": "CVE-2026-152654",
+      "vendor": "SonicWall",
+      "product": "SMA1000 Appliances",
+      "name": "SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+      "added": "2026-12-28",
+      "due": "2026-12-31",
+      "ransomware": "Unknown",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "is_new": false
+    },
+    {
+      "cve": "CVE-2026-139968",
+      "vendor": "Six Apart",
+      "product": "Movable Type",
+      "name": "Six Apart Movable Type Code Injection Vulnerability",
+      "added": "2026-12-28",
+      "due": "2026-12-31",
+      "ransomware": "Unknown",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "is_new": false
+    },
+    {
+      "cve": "CVE-2026-155261",
+      "vendor": "Rocket Software",
+      "product": "Rocket Terminal Emulator",
+      "name": "Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability",
+      "added": "2026-12-28",
+      "due": "2026-12-31",
+      "ransomware": "Unknown",
+      "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+      "is_new": false
+    }
+  ],
+  "advisories": [
+    {
+      "ghsa": "GHSA-cpqq-22v3-2wfm",
+      "cve": "CVE-2026-15978",
+      "severity": "critical",
+      "summary": "SGLang: Unauthenticated model weight exfiltration and tampering through distributed weight-transfer endpoints (CVE-2026-15978)",
+      "url": "https://github.com/advisories/GHSA-cpqq-22v3-2wfm",
+      "packages": [
+        "pip/sglang → 升级到 1.0.0"
+      ],
+      "is_new": true
+    },
+    {
+      "ghsa": "GHSA-7r39-x8rp-x2hf",
+      "cve": "CVE-2026-162279",
+      "severity": "critical",
+      "summary": "debug: Remote debugger cookie is not checked for some kinds of clients",
+      "url": "https://github.com/advisories/GHSA-7r39-x8rp-x2hf",
+      "packages": [
+        "rubygems/debug → 升级到 1.11.2"
+      ],
+      "is_new": true
+    },
+    {
+      "ghsa": "GHSA-wg5r-4h8f-3w25",
+      "cve": "CVE-2026-162280",
+      "severity": "critical",
+      "summary": "debug: Remote rdbg cookie can be bypassed by sending the unauthenticated '-' sentinel",
+      "url": "https://github.com/advisories/GHSA-wg5r-4h8f-3w25",
+      "packages": [
+        "rubygems/debug → 升级到 1.11.2"
+      ],
+      "is_new": true
+    },
+    {
+      "ghsa": "GHSA-rc5x-vh5v-473f",
+      "cve": "CVE-2026-64625",
+      "severity": "critical",
+      "summary": "AVideo has an incomplete fix for CVE-2026-45578: `execAsync()` re-wrapping in `sh -c \"…\"`",
+      "url": "https://github.com/advisories/GHSA-rc5x-vh5v-473f",
+      "packages": [
+        "composer/wwbn/avideo → 升级到 29.1.0"
+      ],
+      "is_new": true
+    },
+    {
+      "ghsa": "GHSA-764j-84wf-2r33",
+      "cve": "",
+      "severity": "critical",
+      "summary": "brotlic-sys has out-of-bounds write in bundled brotli C decoder",
+      "url": "https://github.com/advisories/GHSA-764j-84wf-2r33",
+      "packages": [
+        "rust/brotlic-sys → 升级到 0.2.3"
+      ],
+      "is_new": false
+    },
+    {
+      "ghsa": "GHSA-x524-jrqf-vwq6",
+      "cve": "",
+      "severity": "critical",
+      "summary": "Brotli4j has out-of-bounds write in bundled Brotli decoder (CVE-2026-111497)",
+      "url": "https://github.com/advisories/GHSA-x524-jrqf-vwq6",
+      "packages": [
+        "maven/com.aayushatharva.brotli4j:brotli4j → 升级到 1.24.0",
+        "maven/com.aayushatharva.brotli4j:all → 升级到 1.24.0",
+        "maven/com.aayushatharva.brotli4j:native-linux-x86_64 → 升级到 1.24.0"
+      ],
+      "is_new": false
+    },
+    {
+      "ghsa": "GHSA-8862-65x6-997w",
+      "cve": "CVE-2026-162250",
+      "severity": "high",
+      "summary": "ws: DoS via unaborted decompression after payload limit exceeded",
+      "url": "https://github.com/advisories/GHSA-8862-65x6-997w",
+      "packages": [
+        "npm/ws → 升级到 5.2.10",
+        "npm/ws → 升级到 6.2.9",
+        "npm/ws → 升级到 7.5.16"
+      ],
+      "is_new": true
+    },
+    {
+      "ghsa": "GHSA-25qv-j4h4-x525",
+      "cve": "CVE-2026-162251",
+      "severity": "high",
+      "summary": "ws: DoS via event loop blocking when parsing WebSocket frames",
+      "url": "https://github.com/advisories/GHSA-25qv-j4h4-x525",
+      "packages": [
+        "npm/ws → 升级到 5.2.10",
+        "npm/ws → 升级到 6.2.9",
+        "npm/ws → 升级到 7.5.16"
+      ],
+      "is_new": true
+    },
+    {
+      "ghsa": "GHSA-86xc-wrr9-xmmq",
+      "cve": "CVE-2026-162796",
+      "severity": "high",
+      "summary": "Puma: pumactl does not verify the TLS identity of SSL control servers",
+      "url": "https://github.com/advisories/GHSA-86xc-wrr9-xmmq",
+      "packages": [
+        "rubygems/puma → 升级到 7.2.2",
+        "rubygems/puma → 升级到 8.0.3"
+      ],
+      "is_new": true
+    },
+    {
+      "ghsa": "GHSA-r8xv-p3w3-58q4",
+      "cve": "CVE-2026-15977",
+      "severity": "high",
+      "summary": "SGLang: `/server_info` discloses the configured API keys (CVE-2026-15977)",
+      "url": "https://github.com/advisories/GHSA-r8xv-p3w3-58q4",
+      "packages": [
+        "pip/sglang → 升级到 1.0.0"
+      ],
+      "is_new": true
+    },
+    {
+      "ghsa": "GHSA-w7p6-25gg-jppr",
+      "cve": "CVE-2026-162252",
+      "severity": "high",
+      "summary": "ws: DoS via uncaught TypeError when parsing WebSocket frames",
+      "url": "https://github.com/advisories/GHSA-w7p6-25gg-jppr",
+      "packages": [
+        "npm/ws → 升级到 5.2.9",
+        "npm/ws → 升级到 6.2.8",
+        "npm/ws → 升级到 7.5.15"
+      ],
+      "is_new": true
+    },
+    {
+      "ghsa": "GHSA-rx28-c24h-x234",
+      "cve": "CVE-2026-162253",
+      "severity": "high",
+      "summary": "ws: Memory exhaustion DoS via retained backing buffers",
+      "url": "https://github.com/advisories/GHSA-rx28-c24h-x234",
+      "packages": [
+        "npm/ws → 升级到 5.2.9",
+        "npm/ws → 升级到 6.2.8",
+        "npm/ws → 升级到 7.5.15"
+      ],
+      "is_new": true
+    },
+    {
+      "ghsa": "GHSA-2xrw-5p2q-h55j",
+      "cve": "CVE-2026-162278",
+      "severity": "high",
+      "summary": "js-yaml: Uncontrolled Resource Consumption",
+      "url": "https://github.com/advisories/GHSA-2xrw-5p2q-h55j",
+      "packages": [
+        "npm/js-yaml → 升级到 3.15.3",
+        "npm/js-yaml → 升级到 4.3.3"
+      ],
+      "is_new": true
+    },
+    {
+      "ghsa": "GHSA-g8jf-9mcc-x4f2",
+      "cve": "CVE-2026-162295",
+      "severity": "high",
+      "summary": "kamal-proxy has no client connection timeouts, allowing denial of service via slow or idle connections",
+      "url": "https://github.com/advisories/GHSA-g8jf-9mcc-x4f2",
+      "packages": [
+        "go/github.com/basecamp/kamal-proxy → 升级到 0.10.2",
+        "rubygems/kamal"
+      ],
+      "is_new": true
+    },
+    {
+      "ghsa": "GHSA-j2f9-w8wh-9ww4",
+      "cve": "CVE-2022-28355",
+      "severity": "high",
+      "summary": "Scala.js: java.util.UUID.randomUUID() uses an insecure PRNG",
+      "url": "https://github.com/advisories/GHSA-j2f9-w8wh-9ww4",
+      "packages": [
+        "maven/org.scala-js:scalajs-library_2.13 → 升级到 1.10.0",
+        "maven/org.scala-js:scalajs-library_2.12 → 升级到 1.10.0",
+        "maven/org.scala-js:scalajs-library_2.11 → 升级到 1.10.0"
+      ],
+      "is_new": true
+    }
+  ],
+  "breaches": [
+    {
+      "name": "Vail Resorts",
+      "domain": "vail.com",
+      "date": "2026-12-01",
+      "added": "2026-12-30",
+      "count": 8945406,
+      "classes": "Dates of birth, Email addresses, Family members' names, Genders, Income levels",
+      "is_new": true
+    },
+    {
+      "name": "Leaked.cx",
+      "domain": "leaked.cx",
+      "date": "2026-12-27",
+      "added": "2026-12-28",
+      "count": 327296,
+      "classes": "Email addresses, Geographic locations, Passwords, Private messages, Usernames",
+      "is_new": false
+    },
+    {
+      "name": "Mouvement Réformateur",
+      "domain": "mr.be",
+      "date": "2026-12-25",
+      "added": "2026-12-28",
+      "count": 57678,
+      "classes": "Bank account numbers, Dates of birth, Email addresses, Names, Phone numbers",
+      "is_new": false
+    },
+    {
+      "name": "CCIJP",
+      "domain": "ccijp.fr",
+      "date": "2026-12-21",
+      "added": "2026-12-24",
+      "count": 84944,
+      "classes": "Dates of birth, Email addresses, Genders, Names, Nationalities",
+      "is_new": false
+    },
+    {
+      "name": "Stanley Black & Decker",
+      "domain": "stanleyblackanddecker.com",
+      "date": "2026-12-17",
+      "added": "2026-12-23",
+      "count": 4571203,
+      "classes": "Email addresses, Names, Phone numbers, Physical addresses, Support tickets",
+      "is_new": false
+    },
+    {
+      "name": "Nestlé",
+      "domain": "nestle.com",
+      "date": "2026-12-07",
+      "added": "2026-12-20",
+      "count": 1048287,
+      "classes": "Email addresses, Employers, Geographic locations, Job titles, Names",
+      "is_new": false
+    },
+    {
+      "name": "Fnatic",
+      "domain": "fnatic.com",
+      "date": "2026-12-11",
+      "added": "2026-12-12",
+      "count": 269727,
+      "classes": "Dates of birth, Email addresses, Geographic locations, Passwords, Purchases",
+      "is_new": false
+    },
+    {
+      "name": "BreachForums (breached.st)",
+      "domain": "breached.st",
+      "date": "2026-12-03",
+      "added": "2026-12-10",
+      "count": 330428,
+      "classes": "Display names, Email addresses, Usernames",
+      "is_new": false
+    },
+    {
+      "name": "DoorDash (2026)",
+      "domain": "doordash.com",
+      "date": "2026-10-22",
+      "added": "2026-12-07",
+      "count": 273905108,
+      "classes": "Email addresses, Names, Phone numbers, Physical addresses",
+      "is_new": false
+    },
+    {
+      "name": "LifeStance",
+      "domain": "lifestance.com",
+      "date": "2026-12-01",
+      "added": "2026-12-02",
+      "count": 1683676,
+      "classes": "Appointments, Customer feedback, Email addresses, Health insurance information, Names",
+      "is_new": false
+    }
+  ],
+  "news": [
+    {
+      "source": "BleepingComputer",
+      "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
+      "url": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Apache Software Foundation discloses breach, resets credentials",
+      "url": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
+      "url": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Coinbase says Christmas Day hack didn't affect customer funds",
+      "url": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
+      "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/"
+    },
+    {
+      "source": "BleepingComputer",
+      "title": "Red Hat takes Ansible Galaxy offline following security breach",
+      "url": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
+      "url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
+      "url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+      "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
+      "url": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
+      "url": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+      "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
+      "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html"
+    },
+    {
+      "source": "The Hacker News",
+      "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+      "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html"
+    }
+  ],
+  "errors": []
+}

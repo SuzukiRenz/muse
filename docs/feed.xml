@@ -7,6 +7,41 @@
 <language>zh-CN</language>
 <atom:link href="https://suzukirenz.github.io/muse/feed.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>🚨 漏洞与泄露简报 · 2026-12-31</title>
+<link>https://suzukirenz.github.io/muse/#security</link>
+<guid isPermaLink="false">muse-security-2026-12-31</guid>
+<pubDate>Thu, 31 Dec 2026 09:00:00 +0800</pubDate>
+<description>在野利用漏洞 15 个；高危公告 15 条；泄露事件 10 起。重点：Trellix / Trellix HX Console（CVE-2026-107105，修复期限 2027-01-02）；Broadcom / VMware vCenter（CVE-2026-149566，修复期限 2027-01-02）；Trellix / Trellix HX Console（CVE-2026-13403，修复期限 2027-01-02）</description>
+</item>
+<item>
+<title>⭐ GitHub 每日热榜 · 2026-12-31</title>
+<link>https://suzukirenz.github.io/muse/#trending</link>
+<guid isPermaLink="false">muse-trending-2026-12-31</guid>
+<pubDate>Thu, 31 Dec 2026 09:00:00 +0800</pubDate>
+<description>今日 Top 5：cursor/plugins（今日 +2,574）、0x0funky/agent-sprite-forge（今日 +2,326）、mattpocock/skills（今日 +1,689）、OpenBMB/VoxCPM（今日 +495）、pbakaus/impeccable（今日 +1,065）</description>
+</item>
+<item>
+<title>🔥 全网热点雷达 · 2026-12-31</title>
+<link>https://suzukirenz.github.io/muse/#radar</link>
+<guid isPermaLink="false">muse-radar-2026-12-31</guid>
+<pubDate>Thu, 31 Dec 2026 09:00:00 +0800</pubDate>
+<description>8 个平台热榜，关键词命中 7 条：怎么看《纽约时报》曝 Grok 秘密蒸馏 Claude 模型超一年，马斯克爆粗回应？；中国AI应该停止开源吗；澎湃评论年终策划︱正因为有了AI，才让我们重新认识了生命的壮丽；确保芯片基板供应：消息称英伟达将斥资 9 万亿韩元支持三星电机扩产；LG 将在 CES 2027 推出 LG Onspire，打造原生 AI 整车解决方案</description>
+</item>
+<item>
+<title>🤖 AI 生态日报 · 2026-12-31</title>
+<link>https://suzukirenz.github.io/muse/#ai</link>
+<guid isPermaLink="false">muse-ai-2026-12-31</guid>
+<pubDate>Thu, 31 Dec 2026 09:00:00 +0800</pubDate>
+<description>HN 头版 15 条、热门模型 10 个、论文 20 篇。HN 第一：Ask HN: Is requiring Full Disk Access for a coding test normal now?</description>
+</item>
+<item>
+<title>📦 星标 Release 雷达 · 2026-12-31</title>
+<link>https://suzukirenz.github.io/muse/#releases</link>
+<guid isPermaLink="false">muse-releases-2026-12-31</guid>
+<pubDate>Thu, 31 Dec 2026 09:00:00 +0800</pubDate>
+<description>近 7 天 59 个星标仓库发新版：yetone/magpie v0.1.8107、pengchujin/aerial-tv v2.40、openfilm/openfilm v0.6.3、525815266/YYB-Go-Enhanced v0.3.31、Wei-Shaw/sub2api v0.2.34</description>
+</item>
+<item>
 <title>🚨 漏洞与泄露简报 · 2026-12-30</title>
 <link>https://suzukirenz.github.io/muse/#security</link>
 <guid isPermaLink="false">muse-security-2026-12-30</guid>

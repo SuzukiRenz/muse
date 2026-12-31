@@ -7,6 +7,13 @@
 <language>zh-CN</language>
 <atom:link href="https://suzukirenz.github.io/muse/feeds/releases.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>📦 星标 Release 雷达 · 2026-12-31</title>
+<link>https://suzukirenz.github.io/muse/#releases</link>
+<guid isPermaLink="false">muse-releases-2026-12-31</guid>
+<pubDate>Thu, 31 Dec 2026 09:00:00 +0800</pubDate>
+<description>近 7 天 59 个星标仓库发新版：yetone/magpie v0.1.8107、pengchujin/aerial-tv v2.40、openfilm/openfilm v0.6.3、525815266/YYB-Go-Enhanced v0.3.31、Wei-Shaw/sub2api v0.2.34</description>
+</item>
+<item>
 <title>📦 星标 Release 雷达 · 2026-12-30</title>
 <link>https://suzukirenz.github.io/muse/#releases</link>
 <guid isPermaLink="false">muse-releases-2026-12-30</guid>

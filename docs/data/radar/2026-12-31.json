@@ -1,0 +1,504 @@
+{
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31 15:50",
+  "platforms": [
+    {
+      "id": "weibo",
+      "name": "微博热搜",
+      "icon": "🔴",
+      "items": [
+        {
+          "title": "跨年节目单",
+          "url": "https://s.weibo.com/weibo?q=%E8%B7%A8%E5%B9%B4%E8%8A%82%E7%9B%AE%E5%8D%95&t=31&band_rank=1&Refer=top",
+          "keywords": []
+        },
+        {
+          "title": "圣枪哥回归天霸",
+          "url": "https://s.weibo.com/weibo?q=%E5%9C%A3%E6%9E%AA%E5%93%A5%E5%9B%9E%E5%BD%92%E5%A4%A9%E9%9C%B8&t=31&band_rank=2&Refer=top",
+          "keywords": []
+        },
+        {
+          "title": "2026年这些声音值得收藏",
+          "url": "https://s.weibo.com/weibo?q=%232026%E5%B9%B4%E8%BF%99%E4%BA%9B%E5%A3%B0%E9%9F%B3%E5%80%BC%E5%BE%97%E6%94%B6%E8%97%8F%23&t=31&band_rank=3&Refer=top",
+          "keywords": []
+        },
+        {
+          "title": "跨年吃12颗葡萄许愿",
+          "url": "https://s.weibo.com/weibo?q=%E8%B7%A8%E5%B9%B4%E5%90%8312%E9%A2%97%E8%91%A1%E8%90%84%E8%AE%B8%E6%84%BF&t=31&band_rank=4&Refer=top",
+          "keywords": []
+        },
+        {
+          "title": "肖战田曦薇于适站位",
+          "url": "https://s.weibo.com/weibo?q=%23%E8%82%96%E6%88%98%E7%94%B0%E6%9B%A6%E8%96%87%E4%BA%8E%E9%80%82%E7%AB%99%E4%BD%8D%23&t=31&band_rank=5&Refer=top",
+          "keywords": []
+        },
+        {
+          "title": "湖南卫视跨年节目单",
+          "url": "https://s.weibo.com/weibo?q=%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%86%E8%B7%A8%E5%B9%B4%E8%8A%82%E7%9B%AE%E5%8D%95&t=31&band_rank=6&Refer=top",
+          "keywords": []
+        },
+        {
+          "title": "伊媒发布虚拟刺杀特朗普视频",
+          "url": "https://s.weibo.com/weibo?q=%23%E4%BC%8A%E5%AA%92%E5%8F%91%E5%B8%83%E8%99%9A%E6%8B%9F%E5%88%BA%E6%9D%80%E7%89%B9%E6%9C%97%E6%99%AE%E8%A7%86%E9%A2%91%23&t=31&band_rank=7&Refer=top",
+          "keywords": []
+        },
+        {
+          "title": "张萌老公觉得马天宇不下车是脚崴了",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%BC%A0%E8%90%8C%E8%80%81%E5%85%AC%E8%A7%89%E5%BE%97%E9%A9%AC%E5%A4%A9%E5%AE%87%E4%B8%8D%E4%B8%8B%E8%BD%A6%E6%98%AF%E8%84%9A%E5%B4%B4%E4%BA%86%23&t=31&band_rank=8&Refer=top",
+          "keywords": []
+        },
+        {
+          "title": "影石高管炮轰大疆",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%BD%B1%E7%9F%B3%E9%AB%98%E7%AE%A1%E7%82%AE%E8%BD%B0%E5%A4%A7%E7%96%86%23&t=31&band_rank=9&Refer=top",
+          "keywords": []
+        },
+        {
+          "title": "腾讯提出三大方向",
+          "url": "https://s.weibo.com/weibo?q=%23%E8%85%BE%E8%AE%AF%E6%8F%90%E5%87%BA%E4%B8%89%E5%A4%A7%E6%96%B9%E5%90%91%23&t=31&band_rank=10&Refer=top",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "id": "zhihu",
+      "name": "知乎热榜",
+      "icon": "🔵",
+      "items": [
+        {
+          "title": "小米 SU7 碰撞测试博主「原来是翔翔啊」获刑一年八个月，如何从法律角度解读？给汽车测评行业带来哪些警示？",
+          "url": "https://www.zhihu.com/question/2121887157921118014",
+          "keywords": []
+        },
+        {
+          "title": "如何评价清华近 10 届特奖公开论文核查报告：47.9% 有严重问题，23.6% 开源代码与正文矛盾？",
+          "url": "https://www.zhihu.com/question/2121661885879788240",
+          "keywords": []
+        },
+        {
+          "title": "动保组织称白虎宫百万吞咽功能受损，且伤害或不可逆，单从视频能判断出它目前的健康情况如何吗？",
+          "url": "https://www.zhihu.com/question/2121610130521453293",
+          "keywords": []
+        },
+        {
+          "title": "怎么看《纽约时报》曝 Grok 秘密蒸馏 Claude 模型超一年，马斯克爆粗回应？",
+          "url": "https://www.zhihu.com/question/2121886807457521907",
+          "keywords": [
+            "Claude"
+          ]
+        },
+        {
+          "title": "一对新人在海底捞办 40 桌婚宴只花 2.2 万元，酒店 20 桌就要 16 万元，年轻人的选择会改变婚宴行业吗？",
+          "url": "https://www.zhihu.com/question/2121530899040827200",
+          "keywords": []
+        },
+        {
+          "title": "《美顺与长生》原著被指美化「未成年女性远嫁傻子」情节？这类创作的合理边界该如何界定？",
+          "url": "https://www.zhihu.com/question/2120830475438666610",
+          "keywords": []
+        },
+        {
+          "title": "美国对古巴本土发起军事行动，传统避险货币日元反而大幅贬值，原因是啥？日本经济和产业结构发生了哪些变化？",
+          "url": "https://www.zhihu.com/question/2121588134894950310",
+          "keywords": []
+        },
+        {
+          "title": "反诈老陈自曝辞职后亏损百万，现在直播就几十块钱打赏，他是怎么从反诈顶流到如今直播无人问津的地步的？",
+          "url": "https://www.zhihu.com/question/2121876898439619745",
+          "keywords": []
+        },
+        {
+          "title": "《战锤 40k》动画《阿斯塔特 2》口碑不一，部分粉丝认为未达预期，你如何评价这部作品？",
+          "url": "https://www.zhihu.com/question/2121416132905152959",
+          "keywords": []
+        },
+        {
+          "title": "2627 赛季 NBA 常规赛火箭 105:106 勇士，如何评价这场比赛？",
+          "url": "https://www.zhihu.com/question/2121927099485262379",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "id": "bilibili-hot-search",
+      "name": "B站热搜",
+      "icon": "🩷",
+      "items": [
+        {
+          "title": "2027全国两会召开时间公布",
+          "url": "https://search.bilibili.com/all?keyword=2027%E5%85%A8%E5%9B%BD%E4%B8%A4%E4%BC%9A%E5%8F%AC%E5%BC%80%E6%97%B6%E9%97%B4%E5%85%AC%E5%B8%83",
+          "keywords": []
+        },
+        {
+          "title": "鸣潮哀莫西什实机演示",
+          "url": "https://search.bilibili.com/all?keyword=%E9%B8%A3%E6%BD%AE%E5%93%80%E8%8E%AB%E8%A5%BF%E4%BB%80%E5%AE%9E%E6%9C%BA%E6%BC%94%E7%A4%BA",
+          "keywords": []
+        },
+        {
+          "title": "今年最后一天进年报重温2026",
+          "url": "https://search.bilibili.com/all?keyword=%E4%BB%8A%E5%B9%B4%E6%9C%80%E5%90%8E%E4%B8%80%E5%A4%A9%E8%BF%9B%E5%B9%B4%E6%8A%A5%E9%87%8D%E6%B8%A92026",
+          "keywords": []
+        },
+        {
+          "title": "上海EDG.M vs 常山UUG KPL",
+          "url": "https://search.bilibili.com/all?keyword=%E4%B8%8A%E6%B5%B7EDG.M%20%E5%B8%B8%E5%B1%B1UUG",
+          "keywords": []
+        },
+        {
+          "title": "智谱GLM-5.5被曝3万亿参数",
+          "url": "https://search.bilibili.com/all?keyword=%E6%99%BA%E8%B0%B1GLM-5.5%E8%A2%AB%E6%9B%9D3%E4%B8%87%E4%BA%BF%E5%8F%82%E6%95%B0",
+          "keywords": []
+        },
+        {
+          "title": "格林离队后勇士首战表现如何",
+          "url": "https://search.bilibili.com/all?keyword=%E6%A0%BC%E6%9E%97%E7%A6%BB%E9%98%9F%E5%90%8E%E5%8B%87%E5%A3%AB%E9%A6%96%E6%88%98%E8%A1%A8%E7%8E%B0%E5%A6%82%E4%BD%95",
+          "keywords": []
+        },
+        {
+          "title": "假如全国大学校徽赛跑谁最快",
+          "url": "https://search.bilibili.com/all?keyword=%E5%81%87%E5%A6%82%E5%85%A8%E5%9B%BD%E5%A4%A7%E5%AD%A6%E6%A0%A1%E5%BE%BD%E8%B5%9B%E8%B7%91%E8%B0%81%E6%9C%80%E5%BF%AB",
+          "keywords": []
+        },
+        {
+          "title": "沈月的Vlog跨年午会",
+          "url": "https://search.bilibili.com/all?keyword=%E6%B2%88%E6%9C%88%E7%9A%84vlog%E8%B7%A8%E5%B9%B4%E5%8D%88%E4%BC%9A",
+          "keywords": []
+        },
+        {
+          "title": "中国AI应该停止开源吗",
+          "url": "https://search.bilibili.com/all?keyword=%E4%B8%AD%E5%9B%BDAI%E5%BA%94%E8%AF%A5%E5%81%9C%E6%AD%A2%E5%BC%80%E6%BA%90%E5%90%97",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "东北天然脆皮捏捏沉浸式体验",
+          "url": "https://search.bilibili.com/all?keyword=%E4%B8%9C%E5%8C%97%E5%A4%A9%E7%84%B6%E8%84%86%E7%9A%AE%E6%8D%8F%E6%8D%8F%E6%B2%89%E6%B5%B8%E5%BC%8F%E4%BD%93%E9%AA%8C",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "id": "douyin",
+      "name": "抖音热点",
+      "icon": "⚫",
+      "items": [
+        {
+          "title": "2027全国两会召开时间",
+          "url": "https://www.douyin.com/hot/2848925",
+          "keywords": []
+        },
+        {
+          "title": "2026年最后一天",
+          "url": "https://www.douyin.com/hot/2847170",
+          "keywords": []
+        },
+        {
+          "title": "节前消费市场热起来了",
+          "url": "https://www.douyin.com/hot/2848771",
+          "keywords": []
+        },
+        {
+          "title": "再见2026你好2027",
+          "url": "https://www.douyin.com/hot/2846455",
+          "keywords": []
+        },
+        {
+          "title": "我的2026年终总结",
+          "url": "https://www.douyin.com/hot/2848313",
+          "keywords": []
+        },
+        {
+          "title": "2027就要吃喝玩乐喜羊羊",
+          "url": "https://www.douyin.com/hot/2846386",
+          "keywords": []
+        },
+        {
+          "title": "听永乐大钟108响迎新年",
+          "url": "https://www.douyin.com/hot/2846249",
+          "keywords": []
+        },
+        {
+          "title": "勇士1分险胜火箭",
+          "url": "https://www.douyin.com/hot/2848564",
+          "keywords": []
+        },
+        {
+          "title": "外国大使游遍中国多地还想再去",
+          "url": "https://www.douyin.com/hot/2848890",
+          "keywords": []
+        },
+        {
+          "title": "2026这本书读到了结尾",
+          "url": "https://www.douyin.com/hot/2848199",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "id": "toutiao",
+      "name": "今日头条",
+      "icon": "📰",
+      "items": [
+        {
+          "title": "2027年全国两会召开时间公布",
+          "url": "https://www.toutiao.com/trending/7725362616503340584/",
+          "keywords": []
+        },
+        {
+          "title": "中方回应“特朗普签署中国汽车禁令”",
+          "url": "https://www.toutiao.com/trending/7725364479608753693/",
+          "keywords": []
+        },
+        {
+          "title": "八组数据感受中国经济脉动",
+          "url": "https://www.toutiao.com/trending/7725356668602617378/",
+          "keywords": []
+        },
+        {
+          "title": "策划小米SU7对撞测试博主获刑",
+          "url": "https://www.toutiao.com/trending/7725101579355324470/",
+          "keywords": []
+        },
+        {
+          "title": "31国发言仅一国完全支持美国",
+          "url": "https://www.toutiao.com/trending/7724346368914882594/",
+          "keywords": []
+        },
+        {
+          "title": "女子冬天穿裙子 里面套了两条棉裤",
+          "url": "https://www.toutiao.com/trending/7724965681624105482/",
+          "keywords": []
+        },
+        {
+          "title": "建行等多只红利股全年涨超30%",
+          "url": "https://www.toutiao.com/trending/7725361781769522728/",
+          "keywords": []
+        },
+        {
+          "title": "华为把手机电池做到了12100mAh",
+          "url": "https://www.toutiao.com/trending/7725272384244417051/",
+          "keywords": []
+        },
+        {
+          "title": "特朗普签公告对精炼铜征收15%关税",
+          "url": "https://www.toutiao.com/trending/7725330711690874409/",
+          "keywords": []
+        },
+        {
+          "title": "无人机把乌军逼入地下",
+          "url": "https://www.toutiao.com/trending/7725093240655282739/",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "id": "baidu",
+      "name": "百度热搜",
+      "icon": "🔍",
+      "items": [
+        {
+          "title": "跨年晚会节目单",
+          "url": "https://www.baidu.com/s?wd=%E8%B7%A8%E5%B9%B4%E6%99%9A%E4%BC%9A%E8%8A%82%E7%9B%AE%E5%8D%95",
+          "keywords": []
+        },
+        {
+          "title": "2026年最后一天 美国又“退群”了",
+          "url": "https://www.baidu.com/s?wd=2026%E5%B9%B4%E6%9C%80%E5%90%8E%E4%B8%80%E5%A4%A9+%E7%BE%8E%E5%9B%BD%E5%8F%88%E2%80%9C%E9%80%80%E7%BE%A4%E2%80%9D%E4%BA%86",
+          "keywords": []
+        },
+        {
+          "title": "中国人的文化生活蒸蒸日上",
+          "url": "https://www.baidu.com/s?wd=%E4%B8%AD%E5%9B%BD%E4%BA%BA%E7%9A%84%E6%96%87%E5%8C%96%E7%94%9F%E6%B4%BB%E8%92%B8%E8%92%B8%E6%97%A5%E4%B8%8A",
+          "keywords": []
+        },
+        {
+          "title": "姑姑20年前旧衣被侄女穿火了",
+          "url": "https://www.baidu.com/s?wd=%E5%A7%91%E5%A7%9120%E5%B9%B4%E5%89%8D%E6%97%A7%E8%A1%A3%E8%A2%AB%E4%BE%84%E5%A5%B3%E7%A9%BF%E7%81%AB%E4%BA%86",
+          "keywords": []
+        },
+        {
+          "title": "2027 你有哪些愿望",
+          "url": "https://www.baidu.com/s?wd=2027+%E4%BD%A0%E6%9C%89%E5%93%AA%E4%BA%9B%E6%84%BF%E6%9C%9B",
+          "keywords": []
+        },
+        {
+          "title": "2027年全国两会召开时间来了",
+          "url": "https://www.baidu.com/s?wd=2027%E5%B9%B4%E5%85%A8%E5%9B%BD%E4%B8%A4%E4%BC%9A%E5%8F%AC%E5%BC%80%E6%97%B6%E9%97%B4%E6%9D%A5%E4%BA%86",
+          "keywords": []
+        },
+        {
+          "title": "“你喜欢2026年吗”",
+          "url": "https://www.baidu.com/s?wd=%E2%80%9C%E4%BD%A0%E5%96%9C%E6%AC%A22026%E5%B9%B4%E5%90%97%E2%80%9D",
+          "keywords": []
+        },
+        {
+          "title": "100秒回顾2026超燃时刻",
+          "url": "https://www.baidu.com/s?wd=100%E7%A7%92%E5%9B%9E%E9%A1%BE2026%E8%B6%85%E7%87%83%E6%97%B6%E5%88%BB",
+          "keywords": []
+        },
+        {
+          "title": "张水华不希望再被叫最快女护士",
+          "url": "https://www.baidu.com/s?wd=%E5%BC%A0%E6%B0%B4%E5%8D%8E%E4%B8%8D%E5%B8%8C%E6%9C%9B%E5%86%8D%E8%A2%AB%E5%8F%AB%E6%9C%80%E5%BF%AB%E5%A5%B3%E6%8A%A4%E5%A3%AB",
+          "keywords": []
+        },
+        {
+          "title": "把每一天的小日子都过成好日子",
+          "url": "https://www.baidu.com/s?wd=%E6%8A%8A%E6%AF%8F%E4%B8%80%E5%A4%A9%E7%9A%84%E5%B0%8F%E6%97%A5%E5%AD%90%E9%83%BD%E8%BF%87%E6%88%90%E5%A5%BD%E6%97%A5%E5%AD%90",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "id": "thepaper",
+      "name": "澎湃新闻",
+      "icon": "🌊",
+      "items": [
+        {
+          "title": "大理通报“女孩在精神病专科医院住院期间被猥亵”：嫌疑人被公诉，涉事院长、民警等被立案审查",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34815844",
+          "keywords": []
+        },
+        {
+          "title": "【新年献词】我们大于孤独",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34811249",
+          "keywords": []
+        },
+        {
+          "title": "澎湃评论年终策划︱正因为有了AI，才让我们重新认识了生命的壮丽",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34808870",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "外卖补贴“十条”落地！平台不得强制商家、骑手承担补贴成本",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34816936",
+          "keywords": []
+        },
+        {
+          "title": "澎湃回声2026｜江西鄱阳高标准农田问题后续：整改见成效，种粮大户称晚稻亩产1300斤",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34815995",
+          "keywords": []
+        },
+        {
+          "title": "马宁任中国足协裁判委员会主任",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34816531",
+          "keywords": []
+        },
+        {
+          "title": "福建省委原常委、省纪委原书记魏晓奎被查",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34815302",
+          "keywords": []
+        },
+        {
+          "title": "言短意长｜县委书记的个人喜好，不能变成全县KPI",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34817928",
+          "keywords": []
+        },
+        {
+          "title": "普京与特朗普就乌克兰、古巴等问题进行电话交谈",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34819160",
+          "keywords": []
+        },
+        {
+          "title": "对平台内经营者进行不合理限制，美团外卖、淘宝闪购分别被罚200万",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34815375",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "id": "ithome",
+      "name": "IT之家",
+      "icon": "💻",
+      "items": [
+        {
+          "title": "iQOO 16R 手机现身跑分平台：185Hz 中屏、2 亿主摄，预计 1 月登场",
+          "url": "https://www.ithome.com/1/050/381.htm",
+          "keywords": []
+        },
+        {
+          "title": "最高降 60 元，2027 年 1 月 5 日起国内航线燃油附加费下调",
+          "url": "https://www.ithome.com/1/050/380.htm",
+          "keywords": []
+        },
+        {
+          "title": "阿维塔T09将搭载4D机械按摩座椅，按摩力度约为普通气袋按摩的5倍",
+          "url": "https://www.ithome.com/1/050/379.htm",
+          "keywords": []
+        },
+        {
+          "title": "确保芯片基板供应：消息称英伟达将斥资 9 万亿韩元支持三星电机扩产",
+          "url": "https://www.ithome.com/1/050/370.htm",
+          "keywords": [
+            "英伟达",
+            "芯片"
+          ]
+        },
+        {
+          "title": "LG 将在 CES 2027 推出 LG Onspire，打造原生 AI 整车解决方案",
+          "url": "https://www.ithome.com/1/050/367.htm",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "1980 元，深光 AF 55mm F2.0 富士 GFX 卡口中画幅镜头首销",
+          "url": "https://www.ithome.com/1/050/364.htm",
+          "keywords": []
+        },
+        {
+          "title": "Meta 被指借 AI 开展裁员，25 名前员工申请暂时复职却遭法院驳回",
+          "url": "https://www.ithome.com/1/050/363.htm",
+          "keywords": [
+            "AI"
+          ]
+        },
+        {
+          "title": "“对标苹果”：消息称 2027 年国产手机也要上 QLC 闪存",
+          "url": "https://www.ithome.com/1/050/354.htm",
+          "keywords": [
+            "苹果"
+          ]
+        },
+        {
+          "title": "安卓稳定版谷歌 Chrome 浏览器上线隐藏 Flag，可解锁彩色设置界面",
+          "url": "https://www.ithome.com/1/050/346.htm",
+          "keywords": []
+        },
+        {
+          "title": "众泰汽车股票收盘价首次低于 1 元：受短期市场情绪影响，整车复产按计划推进",
+          "url": "https://www.ithome.com/1/050/335.htm",
+          "keywords": []
+        }
+      ]
+    }
+  ],
+  "keywords": [
+    "绝区零",
+    "原神",
+    "米哈游",
+    "崩坏",
+    "GitHub",
+    "漏洞",
+    "Epic",
+    "英伟达",
+    "NVIDIA",
+    "苹果",
+    "iPhone",
+    "AI",
+    "人工智能",
+    "大模型",
+    "OpenAI",
+    "ChatGPT",
+    "Claude",
+    "Gemini",
+    "DeepSeek",
+    "芯片",
+    "黑客",
+    "泄露",
+    "Steam",
+    "游戏"
+  ],
+  "errors": []
+}

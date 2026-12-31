@@ -7,6 +7,13 @@
 <language>zh-CN</language>
 <atom:link href="https://suzukirenz.github.io/muse/feeds/security.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>🚨 漏洞与泄露简报 · 2026-12-31</title>
+<link>https://suzukirenz.github.io/muse/#security</link>
+<guid isPermaLink="false">muse-security-2026-12-31</guid>
+<pubDate>Thu, 31 Dec 2026 09:00:00 +0800</pubDate>
+<description>在野利用漏洞 15 个；高危公告 15 条；泄露事件 10 起。重点：Trellix / Trellix HX Console（CVE-2026-107105，修复期限 2027-01-02）；Broadcom / VMware vCenter（CVE-2026-149566，修复期限 2027-01-02）；Trellix / Trellix HX Console（CVE-2026-13403，修复期限 2027-01-02）</description>
+</item>
+<item>
 <title>🚨 漏洞与泄露简报 · 2026-12-30</title>
 <link>https://suzukirenz.github.io/muse/#security</link>
 <guid isPermaLink="false">muse-security-2026-12-30</guid>

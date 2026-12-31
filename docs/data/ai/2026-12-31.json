@@ -1,0 +1,305 @@
+{
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31 15:50",
+  "hn": [
+    {
+      "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
+      "url": "https://news.ycombinator.com/item?id=51090202",
+      "points": 1123,
+      "comments": 758
+    },
+    {
+      "title": "Ladybird is now available for Windows",
+      "url": "https://ladybird.org/posts/windows-alpha/",
+      "points": 1092,
+      "comments": 496
+    },
+    {
+      "title": "How LLMs work, an intuitive and visual guide",
+      "url": "https://www.jonathanlhuang.com/llms/",
+      "points": 952,
+      "comments": 200
+    },
+    {
+      "title": "Cryptographic Algorithm Transitions",
+      "url": "https://csrc.nist.gov/projects/crypto-transitions",
+      "points": 526,
+      "comments": 329
+    },
+    {
+      "title": "Shrooms.md – recreational drugs for your agent",
+      "url": "https://github.com/xraymemory/shrooms.md",
+      "points": 518,
+      "comments": 155
+    },
+    {
+      "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+      "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
+      "points": 463,
+      "comments": 118
+    },
+    {
+      "title": "Down the USB-C rabbit hole",
+      "url": "https://chuck.is/usb-c/",
+      "points": 401,
+      "comments": 236
+    },
+    {
+      "title": "RSS is the modern web at a more sensible pace",
+      "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
+      "points": 390,
+      "comments": 153
+    },
+    {
+      "title": "Vegetables are now half as nutritious than 60 years ago?",
+      "url": "https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html",
+      "points": 341,
+      "comments": 169
+    },
+    {
+      "title": "IBM ends U.S. visa sponsorship for most positions in its consulting division",
+      "url": "https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline",
+      "points": 323,
+      "comments": 267
+    },
+    {
+      "title": "Request Your Claude Data",
+      "url": "https://declauding.org/",
+      "points": 241,
+      "comments": 34
+    },
+    {
+      "title": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
+      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/",
+      "points": 200,
+      "comments": 70
+    },
+    {
+      "title": "ARMing Java: digging into an obscure hardware JVM",
+      "url": "https://fractalfir.github.io/generated_html/jazelle.html",
+      "points": 185,
+      "comments": 62
+    },
+    {
+      "title": "A rare portrait of the newsroom on the night the Titanic sank",
+      "url": "https://www.nytimes.com/interactive/2026/12/09/world/titanic-sinking-news-coverage-1912.html",
+      "points": 182,
+      "comments": 122
+    },
+    {
+      "title": "Computer, Please",
+      "url": "https://computerplease.dev/",
+      "points": 163,
+      "comments": 49
+    }
+  ],
+  "models": [
+    {
+      "name": "TelegramMessenger/TinyASR",
+      "url": "https://huggingface.co/TelegramMessenger/TinyASR",
+      "downloads": 0,
+      "likes": 3322,
+      "pipeline": "automatic-speech-recognition"
+    },
+    {
+      "name": "openbmb/MiniCPM-o-5_5",
+      "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
+      "downloads": 702,
+      "likes": 815,
+      "pipeline": "any-to-any"
+    },
+    {
+      "name": "FermionResearch/Neutrino-2",
+      "url": "https://huggingface.co/FermionResearch/Neutrino-2",
+      "downloads": 19361,
+      "likes": 1198,
+      "pipeline": "text-generation"
+    },
+    {
+      "name": "Qwen/Qwen4-35B-A3B",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "downloads": 620206,
+      "likes": 12557,
+      "pipeline": "image-text-to-text"
+    },
+    {
+      "name": "meta-models/Muse-Glimmer-1.5-30B",
+      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+      "downloads": 106653,
+      "likes": 2567,
+      "pipeline": "image-text-to-text"
+    },
+    {
+      "name": "sand-ai/MAGI-2",
+      "url": "https://huggingface.co/sand-ai/MAGI-2",
+      "downloads": 1113,
+      "likes": 650,
+      "pipeline": "text-to-video"
+    },
+    {
+      "name": "zai-org/GLM-5.4",
+      "url": "https://huggingface.co/zai-org/GLM-5.4",
+      "downloads": 23342,
+      "likes": 1442,
+      "pipeline": "image-text-to-text"
+    },
+    {
+      "name": "neuphonic/neutts-mini-1",
+      "url": "https://huggingface.co/neuphonic/neutts-mini-1",
+      "downloads": 19390,
+      "likes": 952,
+      "pipeline": "text-to-speech"
+    },
+    {
+      "name": "inclusionAI/Ling-3.3-flash",
+      "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+      "downloads": 6402,
+      "likes": 652,
+      "pipeline": "image-text-to-text"
+    },
+    {
+      "name": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "downloads": 60383,
+      "likes": 3273,
+      "pipeline": "image-text-to-text"
+    }
+  ],
+  "papers": [
+    {
+      "title": "PAMPA: Photos And Multilingual Polygon Annotations",
+      "url": "https://huggingface.co/papers/2612.48898",
+      "upvotes": 0
+    },
+    {
+      "title": "Soft-Matte Sky Purification for Low-Frequency Mottling in AI-Generated Images",
+      "url": "https://huggingface.co/papers/2612.46857",
+      "upvotes": 0
+    },
+    {
+      "title": "SkyCUA: Towards Real-Time Computer-Use Agents",
+      "url": "https://huggingface.co/papers/2612.48821",
+      "upvotes": 8
+    },
+    {
+      "title": "CineLong: Consistent Long-Horizon Multi-Shot Audio-Visual Generation",
+      "url": "https://huggingface.co/papers/2612.48799",
+      "upvotes": 7
+    },
+    {
+      "title": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
+      "url": "https://huggingface.co/papers/2612.47164",
+      "upvotes": 64
+    },
+    {
+      "title": "Learning Motion Correspondence for Generative Line-Art Inbetweening",
+      "url": "https://huggingface.co/papers/2612.47616",
+      "upvotes": 16
+    },
+    {
+      "title": "StreamingR2V: Towards Long and Interactive Reference-to-Video Generation",
+      "url": "https://huggingface.co/papers/2612.46912",
+      "upvotes": 8
+    },
+    {
+      "title": "VisionCoder: Reinforcing Physical Understanding by Reconstructing the World as Executable Code",
+      "url": "https://huggingface.co/papers/2612.48731",
+      "upvotes": 10
+    },
+    {
+      "title": "Instant-RUA: Less Reasoning through Skill and Program Reuse",
+      "url": "https://huggingface.co/papers/2612.46283",
+      "upvotes": 1
+    },
+    {
+      "title": "Omni Agents' Last Exam",
+      "url": "https://huggingface.co/papers/2612.48994",
+      "upvotes": 51
+    }
+  ],
+  "arxiv": [
+    {
+      "title": "AnthroVLA: Towards Human-Like Whole-Body Intelligence",
+      "url": "http://arxiv.org/abs/2612.49157v1"
+    },
+    {
+      "title": "Threat Protection Configuration for AI-Assisted Programming",
+      "url": "http://arxiv.org/abs/2612.49152v1"
+    },
+    {
+      "title": "Evaluating Compression Techniques for 3D Gaussian Splatting-based Immersive Scene Streaming over 5G/B5G Networks",
+      "url": "http://arxiv.org/abs/2612.49141v1"
+    },
+    {
+      "title": "Optimizing Differentially Private Inference for Heterogeneous Data Partitions",
+      "url": "http://arxiv.org/abs/2612.49124v1"
+    },
+    {
+      "title": "Understanding Hidden-State Structure for Latent Communication in Multi-Agent LLMs",
+      "url": "http://arxiv.org/abs/2612.49102v1"
+    },
+    {
+      "title": "Generic Identification in Tree-Shaped Structural Causal Models: A Complete Graphical Criterion",
+      "url": "http://arxiv.org/abs/2612.49087v1"
+    },
+    {
+      "title": "Meta-Rubrics: Learning to Discover Rubrics at Deployment for Efficient Task Adaptation",
+      "url": "http://arxiv.org/abs/2612.49083v1"
+    },
+    {
+      "title": "How Many Answers Should We Retry: The Limits of Re-optimization after Conformal Calibration",
+      "url": "http://arxiv.org/abs/2612.49050v1"
+    },
+    {
+      "title": "Return to the Rules: Black-Box LLMs Synthesizing Self-Evolving White-Box Decision Strategies on AI-Esport Bench",
+      "url": "http://arxiv.org/abs/2612.49047v1"
+    },
+    {
+      "title": "Asking or Confirming? How People and Simulated Users Answer AI Agents' Clarifying Questions",
+      "url": "http://arxiv.org/abs/2612.49042v1"
+    }
+  ],
+  "producthunt": [
+    {
+      "title": "Tencent Hy Hypa",
+      "url": "https://www.producthunt.com/products/hunyuan-a13b"
+    },
+    {
+      "title": "Bloodmotion",
+      "url": "https://www.producthunt.com/products/bloodmotion"
+    },
+    {
+      "title": "AI USB Hub",
+      "url": "https://www.producthunt.com/products/ai-usb-hub"
+    },
+    {
+      "title": "CPM-o Desktop",
+      "url": "https://www.producthunt.com/products/minicpm-4-0"
+    },
+    {
+      "title": "Wislet",
+      "url": "https://www.producthunt.com/products/wislet"
+    },
+    {
+      "title": "TapeREC - Cassette Memo",
+      "url": "https://www.producthunt.com/products/taperec-cassette-memo"
+    },
+    {
+      "title": "GitHub Copilot Automations for JetBrains",
+      "url": "https://www.producthunt.com/products/github-copilot"
+    },
+    {
+      "title": "Ideogram Canvas",
+      "url": "https://www.producthunt.com/products/ideogram"
+    },
+    {
+      "title": "Outpost",
+      "url": "https://www.producthunt.com/products/outpost-7"
+    },
+    {
+      "title": "Fumadocs Factory",
+      "url": "https://www.producthunt.com/products/fumadocs"
+    }
+  ],
+  "errors": []
+}
