@@ -1,0 +1,305 @@
+{
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01 16:00",
+  "hn": [
+    {
+      "title": "Grok 5",
+      "url": "https://spacexsi.com/news/grok-5",
+      "points": 928,
+      "comments": 650
+    },
+    {
+      "title": "Claude Sift Beacon Evidence",
+      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "points": 859,
+      "comments": 606
+    },
+    {
+      "title": "River-1-Base: 2.66T-parameter open-weight model",
+      "url": "https://river.ai/river-1-base",
+      "points": 801,
+      "comments": 193
+    },
+    {
+      "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
+      "url": "https://news.ycombinator.com/item?id=51139671",
+      "points": 507,
+      "comments": 371
+    },
+    {
+      "title": "The Last Shelf – A Project to Decentralize Anna's Archive",
+      "url": "https://thelastshelf.org/",
+      "points": 345,
+      "comments": 68
+    },
+    {
+      "title": "Ask HN: Good alternatives to Claude?",
+      "url": "https://news.ycombinator.com/item?id=51139409",
+      "points": 303,
+      "comments": 179
+    },
+    {
+      "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+      "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+      "points": 183,
+      "comments": 128
+    },
+    {
+      "title": "Home Assistant, beyond the light switch",
+      "url": "https://dr-knz.net/ha/",
+      "points": 159,
+      "comments": 83
+    },
+    {
+      "title": "Open Problems in History",
+      "url": "https://historyproblems.com/about",
+      "points": 152,
+      "comments": 46
+    },
+    {
+      "title": "Nice Plaintext Formats",
+      "url": "https://aartaka.me/plaintext-formats.html",
+      "points": 115,
+      "comments": 61
+    },
+    {
+      "title": "Optimus Gen 3 plays soccer [video]",
+      "url": "https://www.youtube.com/watch?v=QdqXwaX1sqg",
+      "points": 95,
+      "comments": 71
+    },
+    {
+      "title": "The $25B Eigenvector (2006) [pdf]",
+      "url": "https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf",
+      "points": 88,
+      "comments": 31
+    },
+    {
+      "title": "Humans will walk on the moon again before HS2 is finished",
+      "url": "https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished",
+      "points": 85,
+      "comments": 105
+    },
+    {
+      "title": "Keeping SSH keys off my laptop",
+      "url": "https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/",
+      "points": 85,
+      "comments": 25
+    },
+    {
+      "title": "Bliss lies on the other side of boredom",
+      "url": "https://www.henrikkarlsson.xyz/p/boredom",
+      "points": 84,
+      "comments": 6
+    }
+  ],
+  "models": [
+    {
+      "name": "TelegramMessenger/TinyASR",
+      "url": "https://huggingface.co/TelegramMessenger/TinyASR",
+      "downloads": 0,
+      "likes": 3831,
+      "pipeline": "automatic-speech-recognition"
+    },
+    {
+      "name": "openbmb/MiniCPM-o-5_5",
+      "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
+      "downloads": 3182,
+      "likes": 985,
+      "pipeline": "any-to-any"
+    },
+    {
+      "name": "Qwen/Qwen4-35B-A3B",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "downloads": 639930,
+      "likes": 12711,
+      "pipeline": "image-text-to-text"
+    },
+    {
+      "name": "sand-ai/MAGI-2",
+      "url": "https://huggingface.co/sand-ai/MAGI-2",
+      "downloads": 1919,
+      "likes": 697,
+      "pipeline": "text-to-video"
+    },
+    {
+      "name": "FermionResearch/Neutrino-2",
+      "url": "https://huggingface.co/FermionResearch/Neutrino-2",
+      "downloads": 21384,
+      "likes": 1253,
+      "pipeline": "text-generation"
+    },
+    {
+      "name": "neuphonic/neutts-mini-1",
+      "url": "https://huggingface.co/neuphonic/neutts-mini-1",
+      "downloads": 22587,
+      "likes": 1026,
+      "pipeline": "text-to-speech"
+    },
+    {
+      "name": "meta-models/Muse-Glimmer-1.5-30B",
+      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+      "downloads": 115570,
+      "likes": 2616,
+      "pipeline": "image-text-to-text"
+    },
+    {
+      "name": "inclusionAI/Ling-3.3-flash",
+      "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+      "downloads": 7607,
+      "likes": 674,
+      "pipeline": "image-text-to-text"
+    },
+    {
+      "name": "unsloth/Qwen4-35B-A3B-GGUF",
+      "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+      "downloads": 52172787,
+      "likes": 5472,
+      "pipeline": "image-text-to-text"
+    },
+    {
+      "name": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "downloads": 63506,
+      "likes": 3318,
+      "pipeline": "image-text-to-text"
+    }
+  ],
+  "papers": [
+    {
+      "title": "DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models",
+      "url": "https://huggingface.co/papers/2612.51192",
+      "upvotes": 23
+    },
+    {
+      "title": "Reflex-RUA: Fast and Cost-Effective Robot Use Agents via Co-Evolved Wrappers and Mixture-of-Policies",
+      "url": "https://huggingface.co/papers/2612.47935",
+      "upvotes": 10
+    },
+    {
+      "title": "Dropout Forcing: Unbiased Historical Regularization for Minute-Scale Video Generation",
+      "url": "https://huggingface.co/papers/2612.49296",
+      "upvotes": 6
+    },
+    {
+      "title": "webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction?",
+      "url": "https://huggingface.co/papers/2612.44359",
+      "upvotes": 11
+    },
+    {
+      "title": "In Search of Lost Consistency in Dataset Distillation",
+      "url": "https://huggingface.co/papers/2612.43762",
+      "upvotes": 1
+    },
+    {
+      "title": "Compiling Omni-Modality via Unified Programmatic Representation",
+      "url": "https://huggingface.co/papers/2612.48314",
+      "upvotes": 4
+    },
+    {
+      "title": "Zero Wrong Actions Is Not Robustness: Multi-Objective Search for Stale-State Handoffs in LLM Agents",
+      "url": "https://huggingface.co/papers/2612.45789",
+      "upvotes": 0
+    },
+    {
+      "title": "Force-guided flow matching unlocks transition-state kinetics for heterogeneous catalyst discovery",
+      "url": "https://huggingface.co/papers/2612.48191",
+      "upvotes": 4
+    },
+    {
+      "title": "pyKMC: A modular framework for adaptive kinetic Monte Carlo",
+      "url": "https://huggingface.co/papers/2612.36047",
+      "upvotes": 0
+    },
+    {
+      "title": "A Scale-Normalized Riemannian Descriptor Metric for Potential Energy Surface Exploration",
+      "url": "https://huggingface.co/papers/2612.33914",
+      "upvotes": 0
+    }
+  ],
+  "arxiv": [
+    {
+      "title": "Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior",
+      "url": "http://arxiv.org/abs/2612.51184v1"
+    },
+    {
+      "title": "Sapience: A Hybrid Architecture for Long-Context Reasoning and Continual Learning",
+      "url": "http://arxiv.org/abs/2612.51130v1"
+    },
+    {
+      "title": "LaFree World Model: Label-Free Pretraining for Action-Conditioned JEPA World Models",
+      "url": "http://arxiv.org/abs/2612.51122v1"
+    },
+    {
+      "title": "Understanding State Tracking in Multimodal LLMs: A Study of Final-State Sufficiency in Graph Reasoning",
+      "url": "http://arxiv.org/abs/2612.51117v1"
+    },
+    {
+      "title": "Modeling Longitudinal Patient States with an EHR World Model",
+      "url": "http://arxiv.org/abs/2612.51114v1"
+    },
+    {
+      "title": "Sign-Symmetric Perturbation Credit for RLVR: Reward-Free Neutrality and Conflict Reasoning Without CoT Grading",
+      "url": "http://arxiv.org/abs/2612.51113v1"
+    },
+    {
+      "title": "Forgetting Is the Easy Part: What Continual Learning Actually Requires, from Corrections to Shared Memory",
+      "url": "http://arxiv.org/abs/2612.51103v1"
+    },
+    {
+      "title": "Same Procedure, Different Rules: Continuous Error-Driven Adaptation Across Contexts",
+      "url": "http://arxiv.org/abs/2612.51092v1"
+    },
+    {
+      "title": "Understanding the Principles and Techniques of Efficient LLM Inference",
+      "url": "http://arxiv.org/abs/2612.51084v1"
+    },
+    {
+      "title": "Retrieve, Expand, Decide: A Modular Design Framework for Long-Term Memory Access",
+      "url": "http://arxiv.org/abs/2612.51072v1"
+    }
+  ],
+  "producthunt": [
+    {
+      "title": "Notion Custom Blocks",
+      "url": "https://www.producthunt.com/products/notion"
+    },
+    {
+      "title": "0security",
+      "url": "https://www.producthunt.com/products/0security"
+    },
+    {
+      "title": "blood-dav",
+      "url": "https://www.producthunt.com/products/blood-dav"
+    },
+    {
+      "title": "ActionMeshV2 by Meta",
+      "url": "https://www.producthunt.com/products/meta"
+    },
+    {
+      "title": "Unsloth Creative Studio",
+      "url": "https://www.producthunt.com/products/unsloth"
+    },
+    {
+      "title": "Murror: Practice Care",
+      "url": "https://www.producthunt.com/products/murror"
+    },
+    {
+      "title": "Stem Fission by Meta",
+      "url": "https://www.producthunt.com/products/meta"
+    },
+    {
+      "title": "Firecrawl People Search",
+      "url": "https://www.producthunt.com/products/extract-by-firecrawl"
+    },
+    {
+      "title": "Left on README",
+      "url": "https://www.producthunt.com/products/left-on-readme"
+    },
+    {
+      "title": "Ideogram Canvas",
+      "url": "https://www.producthunt.com/products/ideogram"
+    }
+  ],
+  "errors": []
+}

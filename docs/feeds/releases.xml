@@ -7,6 +7,13 @@
 <language>zh-CN</language>
 <atom:link href="https://suzukirenz.github.io/muse/feeds/releases.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>📦 星标 Release 雷达 · 2027-01-01</title>
+<link>https://suzukirenz.github.io/muse/#releases</link>
+<guid isPermaLink="false">muse-releases-2027-01-01</guid>
+<pubDate>Fri, 01 Jan 2027 09:00:00 +0800</pubDate>
+<description>近 7 天 61 个星标仓库发新版：aimod-cc/Agent2API v3.8.0、yetone/magpie v0.1.8185、BigPizzaV3/CodexPlusPlus v2.9.30、ultraworkers/claw-code v0.1.385、router-for-me/CLIProxyAPI v8.2.0</description>
+</item>
+<item>
 <title>📦 星标 Release 雷达 · 2026-12-31</title>
 <link>https://suzukirenz.github.io/muse/#releases</link>
 <guid isPermaLink="false">muse-releases-2026-12-31</guid>

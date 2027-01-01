@@ -7,6 +7,41 @@
 <language>zh-CN</language>
 <atom:link href="https://suzukirenz.github.io/muse/feed.xml" rel="self" type="application/rss+xml"/>
 <item>
+<title>🚨 漏洞与泄露简报 · 2027-01-01</title>
+<link>https://suzukirenz.github.io/muse/#security</link>
+<guid isPermaLink="false">muse-security-2027-01-01</guid>
+<pubDate>Fri, 01 Jan 2027 09:00:00 +0800</pubDate>
+<description>在野利用漏洞 15 个；高危公告 13 条；泄露事件 10 起。重点：Halo Service Solutions / HaloPSA（CVE-2026-160777，修复期限 2027-01-03）；Trellix / Trellix HX Console（CVE-2026-107105，修复期限 2027-01-02）；Broadcom / VMware vCenter（CVE-2026-149566，修复期限 2027-01-02）</description>
+</item>
+<item>
+<title>⭐ GitHub 每日热榜 · 2027-01-01</title>
+<link>https://suzukirenz.github.io/muse/#trending</link>
+<guid isPermaLink="false">muse-trending-2027-01-01</guid>
+<pubDate>Fri, 01 Jan 2027 09:00:00 +0800</pubDate>
+<description>今日 Top 5：0x0funky/agent-sprite-forge（今日 +1,260）、mattpocock/skills（今日 +1,489）、KeygraphHQ/shannon（今日 +207）、opendatalab/MinerU（今日 +968）、soxoj/maigret（今日 +152）</description>
+</item>
+<item>
+<title>🔥 全网热点雷达 · 2027-01-01</title>
+<link>https://suzukirenz.github.io/muse/#radar</link>
+<guid isPermaLink="false">muse-radar-2027-01-01</guid>
+<pubDate>Fri, 01 Jan 2027 09:00:00 +0800</pubDate>
+<description>8 个平台热榜，关键词命中 13 条：安徽卫视跨年主持人演员观众都是AI；怎样看待腾讯「新年全员信」表扬各大事业群，唯独 PCG 缺席，强调 AI 时代将组织重构、减少管理层级？；如何评价 DeepSeek Harness 理科学习插件 DSH-Grind？；如何防御AI攻击支付机构；跨年晚会纯AI零真人</description>
+</item>
+<item>
+<title>🤖 AI 生态日报 · 2027-01-01</title>
+<link>https://suzukirenz.github.io/muse/#ai</link>
+<guid isPermaLink="false">muse-ai-2027-01-01</guid>
+<pubDate>Fri, 01 Jan 2027 09:00:00 +0800</pubDate>
+<description>HN 头版 15 条、热门模型 10 个、论文 20 篇。HN 第一：Grok 5</description>
+</item>
+<item>
+<title>📦 星标 Release 雷达 · 2027-01-01</title>
+<link>https://suzukirenz.github.io/muse/#releases</link>
+<guid isPermaLink="false">muse-releases-2027-01-01</guid>
+<pubDate>Fri, 01 Jan 2027 09:00:00 +0800</pubDate>
+<description>近 7 天 61 个星标仓库发新版：aimod-cc/Agent2API v3.8.0、yetone/magpie v0.1.8185、BigPizzaV3/CodexPlusPlus v2.9.30、ultraworkers/claw-code v0.1.385、router-for-me/CLIProxyAPI v8.2.0</description>
+</item>
+<item>
 <title>🚨 漏洞与泄露简报 · 2026-12-31</title>
 <link>https://suzukirenz.github.io/muse/#security</link>
 <guid isPermaLink="false">muse-security-2026-12-31</guid>
