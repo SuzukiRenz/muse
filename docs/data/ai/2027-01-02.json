@@ -1,0 +1,305 @@
+{
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02 15:39",
+  "hn": [
+    {
+      "title": "River-1-Base: 2.66T-parameter open-weight model",
+      "url": "https://river.ai/river-1-base",
+      "points": 1107,
+      "comments": 267
+    },
+    {
+      "title": "TRELLIS.3",
+      "url": "https://microsoft.github.io/TRELLIS.3/",
+      "points": 779,
+      "comments": 248
+    },
+    {
+      "title": "What if the bottleneck is software demand, not supply?",
+      "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
+      "points": 569,
+      "comments": 499
+    },
+    {
+      "title": "Ask HN: What career will you switch to when AI replaces developers?",
+      "url": "https://news.ycombinator.com/item?id=51146328",
+      "points": 515,
+      "comments": 1021
+    },
+    {
+      "title": "Ask HN: What tools are you using to avoid AI lock in?",
+      "url": "https://news.ycombinator.com/item?id=51147014",
+      "points": 478,
+      "comments": 434
+    },
+    {
+      "title": "Stewart Brand has died",
+      "url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
+      "points": 403,
+      "comments": 63
+    },
+    {
+      "title": "Tell HN: Travis CI shutting down by July 2027",
+      "url": "https://news.ycombinator.com/item?id=51150413",
+      "points": 380,
+      "comments": 99
+    },
+    {
+      "title": "The frustrations of Show HN in the AI age",
+      "url": "https://timjansen.id/p/feed/post/21",
+      "points": 357,
+      "comments": 220
+    },
+    {
+      "title": "Newer Claude seems more willing to implement user tracking",
+      "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+      "points": 293,
+      "comments": 106
+    },
+    {
+      "title": "174 new Polymarket accounts bet 18.6x normal before the Iran strike",
+      "url": "https://www.petervijeh.com/projects/iran-strike",
+      "points": 240,
+      "comments": 139
+    },
+    {
+      "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
+      "url": "https://ooopsie.dev/",
+      "points": 223,
+      "comments": 101
+    },
+    {
+      "title": "Vim flaw allows Linux, macOS command execution when opening files",
+      "url": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh",
+      "points": 220,
+      "comments": 62
+    },
+    {
+      "title": "The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader",
+      "url": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/",
+      "points": 215,
+      "comments": 70
+    },
+    {
+      "title": "Detecting speech without AI in just 18 KiB of C",
+      "url": "https://arxiv.org/abs/2612.49265",
+      "points": 207,
+      "comments": 32
+    },
+    {
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "points": 191,
+      "comments": 89
+    }
+  ],
+  "models": [
+    {
+      "name": "TelegramMessenger/TinyASR",
+      "url": "https://huggingface.co/TelegramMessenger/TinyASR",
+      "downloads": 284439,
+      "likes": 4320,
+      "pipeline": "automatic-speech-recognition"
+    },
+    {
+      "name": "openbmb/MiniCPM-o-5_5",
+      "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
+      "downloads": 6204,
+      "likes": 1116,
+      "pipeline": "any-to-any"
+    },
+    {
+      "name": "Qwen/Qwen4-35B-A3B",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "downloads": 657885,
+      "likes": 12894,
+      "pipeline": "image-text-to-text"
+    },
+    {
+      "name": "sand-ai/MAGI-2",
+      "url": "https://huggingface.co/sand-ai/MAGI-2",
+      "downloads": 3198,
+      "likes": 770,
+      "pipeline": "text-to-video"
+    },
+    {
+      "name": "neuphonic/neutts-mini-1",
+      "url": "https://huggingface.co/neuphonic/neutts-mini-1",
+      "downloads": 24637,
+      "likes": 1119,
+      "pipeline": "text-to-speech"
+    },
+    {
+      "name": "unsloth/Qwen4-35B-A3B-GGUF",
+      "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+      "downloads": 53237403,
+      "likes": 5570,
+      "pipeline": "image-text-to-text"
+    },
+    {
+      "name": "FermionResearch/Neutrino-2",
+      "url": "https://huggingface.co/FermionResearch/Neutrino-2",
+      "downloads": 22745,
+      "likes": 1343,
+      "pipeline": "text-generation"
+    },
+    {
+      "name": "meta-models/Muse-Glimmer-1.5-30B",
+      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+      "downloads": 120281,
+      "likes": 2700,
+      "pipeline": "image-text-to-text"
+    },
+    {
+      "name": "Lightricks/LTX-2.5",
+      "url": "https://huggingface.co/Lightricks/LTX-2.5",
+      "downloads": 3978334,
+      "likes": 18500,
+      "pipeline": "image-to-video"
+    },
+    {
+      "name": "riverai-org/River-1-Base",
+      "url": "https://huggingface.co/riverai-org/River-1-Base",
+      "downloads": 15,
+      "likes": 440,
+      "pipeline": "text-generation"
+    }
+  ],
+  "papers": [
+    {
+      "title": "Successful, but Lucky: Policy-Free Physical Health Checks and Repair for Robot Demonstrations",
+      "url": "https://huggingface.co/papers/2612.36489",
+      "upvotes": 0
+    },
+    {
+      "title": "MatDuet: Agentic Procedural Material Extraction from Generative Video Models",
+      "url": "https://huggingface.co/papers/2612.49288",
+      "upvotes": 1
+    },
+    {
+      "title": "ACGaussian: Atlas-Compressed Object Semantics for 3D Gaussian Splatting",
+      "url": "https://huggingface.co/papers/2612.41929",
+      "upvotes": 0
+    },
+    {
+      "title": "Remembering Can Cause Forgetting, and Should: Retrieval-Induced Inhibition Against Proactive Interference in LLMs",
+      "url": "https://huggingface.co/papers/2612.48018",
+      "upvotes": 1
+    },
+    {
+      "title": "ABForge: Advancing Experimental Reasoning in LLMs from Verification Targets to Controlled Ablation Design",
+      "url": "https://huggingface.co/papers/2612.49973",
+      "upvotes": 28
+    },
+    {
+      "title": "MetaEnv: Learning to Build an Agent-Native World",
+      "url": "https://huggingface.co/papers/2612.39189",
+      "upvotes": 47
+    },
+    {
+      "title": "ReconViaGen-Agent: Enhancing Open-Weight VLMs for Editable Scene Reconstruction",
+      "url": "https://huggingface.co/papers/2612.48539",
+      "upvotes": 35
+    },
+    {
+      "title": "ARM-FAT: Adaptive veRtex Mixup Federated Adversarial Training Against Adversarial Attacks",
+      "url": "https://huggingface.co/papers/2612.51060",
+      "upvotes": 2
+    },
+    {
+      "title": "PAVE: Paired Asymmetric Views for Efficient and Unified Medical Image Representation Learning",
+      "url": "https://huggingface.co/papers/2612.49350",
+      "upvotes": 1
+    },
+    {
+      "title": "Serbian Parliament 2013-2022: 2,150.7 Hours of Speech with the Time of Every Word and Every Letter",
+      "url": "https://huggingface.co/papers/2612.49429",
+      "upvotes": 2
+    }
+  ],
+  "arxiv": [
+    {
+      "title": "Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior",
+      "url": "http://arxiv.org/abs/2612.51184v1"
+    },
+    {
+      "title": "Sapience: A Hybrid Architecture for Long-Context Reasoning and Continual Learning",
+      "url": "http://arxiv.org/abs/2612.51130v1"
+    },
+    {
+      "title": "LaFree World Model: Label-Free Pretraining for Action-Conditioned JEPA World Models",
+      "url": "http://arxiv.org/abs/2612.51122v1"
+    },
+    {
+      "title": "Understanding State Tracking in Multimodal LLMs: A Study of Final-State Sufficiency in Graph Reasoning",
+      "url": "http://arxiv.org/abs/2612.51117v1"
+    },
+    {
+      "title": "Modeling Longitudinal Patient States with an EHR World Model",
+      "url": "http://arxiv.org/abs/2612.51114v1"
+    },
+    {
+      "title": "Sign-Symmetric Perturbation Credit for RLVR: Reward-Free Neutrality and Conflict Reasoning Without CoT Grading",
+      "url": "http://arxiv.org/abs/2612.51113v1"
+    },
+    {
+      "title": "Forgetting Is the Easy Part: What Continual Learning Actually Requires, from Corrections to Shared Memory",
+      "url": "http://arxiv.org/abs/2612.51103v1"
+    },
+    {
+      "title": "Same Procedure, Different Rules: Continuous Error-Driven Adaptation Across Contexts",
+      "url": "http://arxiv.org/abs/2612.51092v1"
+    },
+    {
+      "title": "Understanding the Principles and Techniques of Efficient LLM Inference",
+      "url": "http://arxiv.org/abs/2612.51084v1"
+    },
+    {
+      "title": "Retrieve, Expand, Decide: A Modular Design Framework for Long-Term Memory Access",
+      "url": "http://arxiv.org/abs/2612.51072v1"
+    }
+  ],
+  "producthunt": [
+    {
+      "title": "Metal",
+      "url": "https://www.producthunt.com/products/metal-3"
+    },
+    {
+      "title": "Spotyum",
+      "url": "https://www.producthunt.com/products/spotyum"
+    },
+    {
+      "title": "ZipTwig",
+      "url": "https://www.producthunt.com/products/ziptwig"
+    },
+    {
+      "title": "DevRevenue",
+      "url": "https://www.producthunt.com/products/devrevenue"
+    },
+    {
+      "title": "Claude Live Translation",
+      "url": "https://www.producthunt.com/products/claude"
+    },
+    {
+      "title": "Skope",
+      "url": "https://www.producthunt.com/products/skope-4"
+    },
+    {
+      "title": "Kelvin",
+      "url": "https://www.producthunt.com/products/kelvin-2"
+    },
+    {
+      "title": "Grumbo",
+      "url": "https://www.producthunt.com/products/grumbo"
+    },
+    {
+      "title": "Sturdy",
+      "url": "https://www.producthunt.com/products/sturdy-2"
+    },
+    {
+      "title": "Omi TeamUp",
+      "url": "https://www.producthunt.com/products/omi-teamup"
+    }
+  ],
+  "errors": []
+}

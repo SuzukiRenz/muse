@@ -10,14 +10,15 @@
 公告时，会另开一个 Issue 做升级提醒。
 
 <!-- SECURITY:START -->
-最新一期：[2027-01-01](reports/security/2027-01-01.md)
+最新一期：[2027-01-02](reports/security/2027-01-02.md)
 
 - 🚨 近 7 天 KEV 在野利用漏洞：**15** 个
-- 🔐 近 48 小时 critical / high 公告：**13** 条
-- 💧 近 30 天新收录泄露事件：**10** 起
+- 🔐 近 48 小时 critical / high 公告：**0** 条
+- 💧 近 30 天新收录泄露事件：**9** 起
 
 历史简报：
 
+- [2027-01-02](reports/security/2027-01-02.md)
 - [2027-01-01](reports/security/2027-01-01.md)
 - [2026-12-31](reports/security/2026-12-31.md)
 - [2026-12-30](reports/security/2026-12-30.md)
@@ -35,18 +36,19 @@
 GitHub Trending 每日热榜 Top 20。
 
 <!-- TRENDING:START -->
-最新一期：[2027-01-01](reports/trending/2027-01-01.md)
+最新一期：[2027-01-02](reports/trending/2027-01-02.md)
 
 今日 Top 5：
 
-1. [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge)（Python，今日 +1,260）
-2. [mattpocock/skills](https://github.com/mattpocock/skills)（Shell，今日 +1,489）
-3. [KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon)（TypeScript，今日 +207）
-4. [opendatalab/MinerU](https://github.com/opendatalab/MinerU)（Python，今日 +968）
-5. [soxoj/maigret](https://github.com/soxoj/maigret)（Python，今日 +152）
+1. [physicsdolphin/nv-uefi-unlocker](https://github.com/physicsdolphin/nv-uefi-unlocker)（Rust，今日 +1,564）
+2. [mattpocock/skills](https://github.com/mattpocock/skills)（Shell，今日 +1,051）
+3. [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)（TypeScript，今日 +909）
+4. [t8y2/motty](https://github.com/t8y2/motty)（Go，今日 +124）
+5. [AlexsJones/llmfit](https://github.com/AlexsJones/llmfit)（Rust，今日 +45）
 
 历史热榜：
 
+- [2027-01-02](reports/trending/2027-01-02.md)
 - [2027-01-01](reports/trending/2027-01-01.md)
 - [2026-12-31](reports/trending/2026-12-31.md)
 - [2026-12-30](reports/trending/2026-12-30.md)
@@ -64,13 +66,14 @@ GitHub Trending 每日热榜 Top 20。
 微博 / 知乎 / B站 / 抖音 / 头条 / 百度 / 澎湃 / IT之家热榜聚合，关键词命中高亮。
 
 <!-- RADAR:START -->
-最新一期：[2027-01-01](reports/radar/2027-01-01.md)
+最新一期：[2027-01-02](reports/radar/2027-01-02.md)
 
 - 🔥 聚合平台：**8** 个
-- 🎯 关键词命中：**13** 条
+- 🎯 关键词命中：**11** 条
 
 历史雷达：
 
+- [2027-01-02](reports/radar/2027-01-02.md)
 - [2027-01-01](reports/radar/2027-01-01.md)
 - [2026-12-31](reports/radar/2026-12-31.md)
 - [2026-12-30](reports/radar/2026-12-30.md)
@@ -88,13 +91,14 @@ GitHub Trending 每日热榜 Top 20。
 Hacker News 头版、HuggingFace 热门模型与每日论文、arXiv cs.AI、Product Hunt 新品。
 
 <!-- AI:START -->
-最新一期：[2027-01-01](reports/ai/2027-01-01.md)
+最新一期：[2027-01-02](reports/ai/2027-01-02.md)
 
 - 🟠 Hacker News 头版：**15** 条
 - 🤗 热门模型：**10** 个 · 每日论文：**10** 篇
 
 历史日报：
 
+- [2027-01-02](reports/ai/2027-01-02.md)
 - [2027-01-01](reports/ai/2027-01-01.md)
 - [2026-12-31](reports/ai/2026-12-31.md)
 - [2026-12-30](reports/ai/2026-12-30.md)
@@ -112,18 +116,19 @@ Hacker News 头版、HuggingFace 热门模型与每日论文、arXiv cs.AI、Pro
 星标仓库近 7 天发布的新版本汇总。
 
 <!-- RELEASES:START -->
-最新一期：[2027-01-01](reports/releases/2027-01-01.md)
+最新一期：[2027-01-02](reports/releases/2027-01-02.md)
 
-- 📦 近 7 天发新版：**61** 个（星标共 255 个）
+- 📦 近 7 天发新版：**61** 个（星标共 256 个）
 
-- [aimod-cc/Agent2API](https://github.com/aimod-cc/Agent2API/releases/tag/v3.8.0) v3.8.0（2027-01-01）
-- [yetone/magpie](https://github.com/yetone/magpie/releases/tag/v0.1.8185) v0.1.8185（2027-01-01）
-- [BigPizzaV3/CodexPlusPlus](https://github.com/BigPizzaV3/CodexPlusPlus/releases/tag/v2.9.30) v2.9.30（2027-01-01）
-- [ultraworkers/claw-code](https://github.com/ultraworkers/claw-code/releases/tag/v0.1.385) v0.1.385（2027-01-01）
-- [router-for-me/CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI/releases/tag/v8.2.0) v8.2.0（2027-01-01）
+- [yetone/magpie](https://github.com/yetone/magpie/releases/tag/v0.1.8264) v0.1.8264（2027-01-02）
+- [pengchujin/aerial-tv](https://github.com/pengchujin/aerial-tv/releases/tag/v2.42) v2.42（2027-01-02）
+- [Thysrael/Horizon](https://github.com/Thysrael/Horizon/releases/tag/v2.2.0) v2.2.0（2027-01-02）
+- [ultraworkers/claw-code](https://github.com/ultraworkers/claw-code/releases/tag/v0.1.395) v0.1.395（2027-01-02）
+- [game1024/OpenSpeedy](https://github.com/game1024/OpenSpeedy/releases/tag/3.6.2) 3.6.2（2027-01-02）
 
 历史雷达：
 
+- [2027-01-02](reports/releases/2027-01-02.md)
 - [2027-01-01](reports/releases/2027-01-01.md)
 - [2026-12-31](reports/releases/2026-12-31.md)
 - [2026-12-30](reports/releases/2026-12-30.md)
